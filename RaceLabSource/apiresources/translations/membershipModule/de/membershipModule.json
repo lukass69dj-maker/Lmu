@@ -1,0 +1,8 @@
+{
+  "manageMembership": {
+    "currentPlan": "{{name}} Mitgliedschaft aktiv",
+    "currentPlanExpires": "Deine aktuelle Mitgliedschaft läuft ab am: {{date}}",
+    "currentPlanRenews": "Deine aktuelle Mitgliedschaft erneuert sich am: {{date}}",
+    "manageMembershipBtnLabel": "Mitgliedschaft verwalten"
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "discordBtnLabel": "discord server",
+  "helpOnDiscord": "We helpen je verder op onze discord server:",
+  "moduleInformation": "Extra hulp nodig of voorstellen?",
+  "topics": {
+    "FIRST_STEPS": {
+      "accContent": [
+        "Wat moet ik in ACC veranderen om de app volledig compatibel te maken?",
+        "De volgende instellingen zijn cruciaal om de app probleemloos te laten werken.",
+        "Om ACC in Windowed (fullscreen) modus te laten werken, volg de volgende stappen:",
+        "Start ACC",
+        "Kies <strong>options</strong>",
+        "Kies <strong>video</strong>",
+        "Zet FULLSCREEN op <strong>DISABLED</strong>",
+        "En ten slotte moet je jouw telemetriegegevens inschakelen:",
+        "Open jouw verkenner",
+        "Navigeer naar het volgende pad:",
+        "Open het bestand en pas de inhoud aan naar volgende gegevens:",
+        "Als ACC actief was, stop dan met het spel en herstart racelab"
+      ],
+      "f1Content": [
+        "Wat moet ik veranderen in F1 om de app volledig compatibel te maken?",
+        "De volgende instellingen zijn cruciaal om de app probleemloos te laten werken.",
+        "Om F1 in Windowed (fullscreen) modus te draaien, volg de volgende stappen:",
+        "Start het F1 spel",
+        "Kies <strong>Game options</strong>",
+        "Kies <strong>Settings</strong>",
+        "Kies <strong>Graphics Settings</strong>",
+        "Kies <strong>Video Mode</strong>",
+        "Stel <strong>Display Mode</strong> in op <strong>Windowed (Fullscreen)</strong>",
+        "En ten slotte moet je jouw telemetriegegevens inschakelen:",
+        "Start het F1 spel",
+        "Kies <strong>Game options</strong>",
+        "Kies <strong>Settings</strong>",
+        "Kies <strong>Telemetry Settings</strong>",
+        "Stel <strong>UDP Format</strong> naar de laatste UDP versie. Als je F1 23 speelt dan stel je de UDP versie in op <strong>2022</strong>",
+        "Stel <strong>UDP Rate</strong> in op <strong>60Hz</strong>"
+      ],
+      "iRacingContent": [
+        "Wat moet ik in iRacing veranderen om de app volledig compatibel te maken?",
+        "De volgende instellingen zijn cruciaal om de app probleemloos te laten werken.",
+        "In iRacing moet je de Windowed en Borderless modus inschakelen. Dit kan je vinden in het spel op de <strong>graphics</strong> tab. Vink <strong>Full Screen</strong> en de <strong>Border</strong> opties uit. (Visueel zal je geen verschil zien. De windowed borderless modus ziet er exact hetzelfde uit als de fullscreen modus. Zorg ervoor dat je iRacing herstart na deze wijziging.)",
+        "Stel de <strong>Max Cars</strong> in op <strong>63</strong> (dit heeft geen invloed op de prestaties, deze instellingen zijn puur voor het aantal piloten waarvan iRacing de data zal ontvangen)",
+        "Als je problemen hebt met standen en de posities van de piloten, zorg er dan voor dat je de netwerkbandbreedte instelt in de accountinstellingen van iRacing. Je kan het vinden op de iRacing website onder de <i>account</i>-pagina. Stel <i>Connection Type</i> in op 1Mbit/sec."
+      ],
+      "title": "Eerste stappen",
+      "rfactor2Content": [
+        "Wat moet ik aanpassen in Rfavtor2 om de app bruikbaar te maken?",
+        "De volgende instellingen zijn cruciaal om de app te laten werken zonder problemen.",
+        "Download het dll bestand:",
+        "Kopieer het bestand naar je steam map op de volgende locatie:",
+        "Start het Rfactor2 spel",
+        "Klik op het instellingen icoon",
+        "Controleer dat je de GAMEPLAY tab hebt aangeklikt",
+        "In de PLUGINS afdeling, schakel <strong>rFactor2SharedMemoryMapPlugin.dll</strong> in",
+        "Ga naar de GRAPHICS sectie",
+        "In de DISPLAY sectie, kies voor <strong>borderless</strong> als video mode",
+        "Herstart Rfactor2"
+      ],
+      "assettocorsa": {
+        "title": "Wat moet ik doen om Racelabapps te verbinden met Assetto Corsa?",
+        "step1": {
+          "title": "Racelab Library Plugin Installation",
+          "content": "Download de AC plugin hier:",
+          "content2": "Kopieer en plak het in de volgende folder op je computer:"
+        },
+        "step2": {
+          "titl": "In-Game Instelling: Zet Plugin aan",
+          "content": "Open Assetto Corsa en klik op 'Main Menu':",
+          "content2": "Klik op het opties menu:",
+          "content3": "Klik op het algemene submenu:",
+          "content4": "Zet RacelabLib plugin aan:",
+          "content5": "Start Assetto Corsa opnieuw op"
+        }
+      },
+      "lmu": {
+        "title": "Wat moet ik aanpassen in Le Mans Ultimate om de app volledig compatibel te maken?",
+        "copyToSteamFolder": "Kopieer het bestand naar je Steam-map op de volgende locatie:",
+        "saveAndStartGame": "Zorg ervoor dat het bestand is opgeslagen en start daarna het spel.",
+        "subtitle": "De volgende instellingen zijn cruciaal om de app probleemloos te laten werken.",
+        "findAndEdit": "Zoek het volgende bestand en open het voor bewerking:",
+        "downloadDll": "Download het dll-bestand:",
+        "addRacelabPlugin": "Voeg de racelab plugin als volgt toe aan het bestand:",
+        "goToGraphicsMenu": "klik op het grafisch menu",
+        "clickOnSettingsMenu": "klik op het instellingen-icoon",
+        "restartGame": "herstart het spel",
+        "windowModeToBorderless": "stel venster modus in op borderless",
+        "verticalSyncToVideo": "stel verticalSync in op video",
+        "removeRfactor2Plugin": "Belangrijk! Controleer of 'rFactor2SharedMemoryMapPlugin64' in je configuratiebestand staat.",
+        "downloadCustomPluginConfig": "(optioneel) Als je dit bestand niet hebt, kun je het downloaden via de volgende link:",
+        "removeRfactor2PluginOption1": "Als het er niet in staat, is geen actie nodig",
+        "removeRfactor2PluginOption2": "Als het aanwezig is, moet je het uitschakelen door Enable = 0 in te stellen of het volledig te verwijderen"
+      },
+      "ams2Content": [
+        "Wat moet ik aanpassen in AMS2 om de app volledig compatibel te maken?",
+        "Stel Borderless modus in bij de grafische instellingen",
+        "Klik op het menu 'Options'",
+        "Klik op de optie 'Graphics & Performance'",
+        "Stel 'Window Mode' in op 'Borderless'",
+        "Stel de UDP- en Shared Memory-instellingen in op het volgende",
+        "Klik op het menu 'Options'",
+        "Klik op de optie 'System'",
+        "Stel 'Used Shared Memory' in op 'Project CARS 2'",
+        "Stel 'UDP Frequency' in op 'Off'",
+        "Stel 'UDP Protocol Version' in op 'Project CARS 2'"
+      ]
+    },
+    "HOW_MUCH_RESOURCES_WE_USE": {
+      "contents": [
+        "Hoeveel resources/CPU gebruikt deze applicatie?",
+        "De applicatie wordt gebouwd met de focus om efficiënt te zijn voor je CPU, geheugen en GPU.",
+        "We weten allemaal hoe zwaar iRacing al is, en het is essentieel om een overlay-applicatie te hebben die zo min mogelijk middelen gebruikt",
+        "Momenteel gebruikt de applicatie niet meer dan 1-5% CPU op een gemiddelde CPU (i5-i7)",
+        "Exacte meting is gedaan op een AMD 3950 CPU",
+        "<strong>Het uitvoeren van 3 overlays</strong> (stand, relatieve posities, geavanceerd paneel) gebruikt op dit moment <strong>1,5% van de CPU</strong>."
+      ],
+      "title": "Hoeveel resources/CPU gebruikt deze applicatie?"
+    },
+    "HOW_TO_CONFIGURE": {
+      "contents": [
+        "Hoe configureer ik de overlays?",
+        "Elke overlay is aanpasbaar. Dit betekent dat je kan bepalen welke informatie zichtbaar is op de overlay.",
+        "Elke overlay toont een voorbeeld bovenaan de pagina om je het beste idee te geven van hoe jouw wijzigingen de overlay hebben beïnvloed. Het gemarkeerde gebied is waar het voorbeeld zich op de pagina bevindt:",
+        "Elke overlay heeft een aanpasbaar paneel waar je het gedrag van de overlay kunt wijzigen. Het aanpassingspaneel bevindt zich aan de onderkant van de overlaypagina. <br /> Laten we een voorbeeld nemen met de <strong>Relatieve posities</strong> Het gemarkeerde gebied is waar je jouw wijzigingen op de overlay kunt toepassen:",
+        "De configuratie is meestal onderverdeeld in verschillende tabbladen om het gemakkelijker te maken om te vinden wat je zoekt.",
+        "Elke keer dat je een configuratie wijzigt, wordt deze onmiddellijk toegepast op alle overlayvensters die je momenteel hebt geopend. Dit betekent dat je jouw overlays niet hoeft te sluiten en opnieuw te openen, je kan ze direct wijzigen."
+      ],
+      "title": "Hoe kan ik de overlays configureren?"
+    },
+    "HOW_TO_REPORT_BUG": {
+      "contents": [
+        "Hoe kan ik een bug melden?",
+        "Ga naar onze discord-server:",
+        "racelab discord-server",
+        "Zoek het kanaal <strong>#report-bug</strong> en stuur ons jouw bevindingen. Probeer alstublieft specifiek te zijn."
+      ],
+      "title": "Hoe kan ik een bug melden?"
+    },
+    "HOW_TO_SEND_SUGGESTIONS": {
+      "contents": [
+        "Hoe kan ik mijn ideeën/suggesties sturen?",
+        "De eenvoudigste manier is om onze discord-server te gebruiken:",
+        "racelab discord-server",
+        "Zoek het kanaal <strong>#suggestions</strong> en plaats je idee/suggestie.",
+        "We geloven in de kracht van de gemeenschap, deel alsjeblieft je ideeën om de applicatie te verbeteren die we graag gebruiken."
+      ],
+      "title": "Hoe kan ik mijn ideeën/suggesties sturen?"
+    },
+    "HOW_TO_UPDATE_THE_APP": {
+      "contents": [
+        "Hoe update ik RacelabApps?",
+        "Er zijn in wezen twee manieren om de applicatie bij te werken. Automatisch of handmatig.",
+        "<i>Automatische updates:</i> wanneer er een nieuwe versie beschikbaar is, downloadt de applicatie deze op de achtergrond. Zodra de update gereed is, zie je een meldingsbalk bovenaan de applicatie, die aangeeft dat er een update beschikbaar is. Zodra je op de downloadknop in de meldingsbalk klikt, begint de toepassing zichzelf te updaten.",
+        "<i>Handmatige updates:</i> Gebruik de RaceLab-webpagina en klik op de downloadknop:",
+        "link"
+      ],
+      "title": "Hoe kan ik de app updaten?"
+    },
+    "HOW_TO_USE_OVERLAYS": {
+      "hotToUseOverlayAsStreamer": [
+        "Hoe gebruik ik overlays als Streamer?",
+        "Klik op het menu <strong>Overlay</strong>",
+        "Kies een overlay (bijv.: <strong>Relatieve posities</strong>)",
+        "Kopieer de browser-URL die wordt weergegeven op de overlay-pagina. In ons voorbeeld is dat het volgende:",
+        "Als je een dual-streaming-configuratie gebruikt, kan je eenvoudig het <strong>localhost</strong>-gedeelte wijzigen in het IP-adres van jouw pc. Als het IP-adres van je niet-streaming-pc bijvoorbeeld <strong>192.168.1.15</strong> is, betekent dit dat je de overlay in jouw streaming-pc moet laden met de volgende URL:",
+        "Als je OBS of een vergelijkbare streamingtoepassing gebruikt, kan je eenvoudig een nieuwe browserbron toevoegen en de eerder gekopieerde browser-URL erin plakken",
+        "Start je spel (deelnemen aan een sessie)",
+        "Zodra het spel wordt geladen, verschijnt de overlay op het scherm."
+      ],
+      "howToUseLayouts": [
+        "Hoe gebruik ik <strong>lay-outs</strong>?",
+        "Lay-outs zijn een geweldige manier om je overlays te ordenen en een set overlays te gebruiken wanneer je in verschillende sessies racet. Lay-outs geeft je de dynamiek om te bepalen welke overlay in verschillende sessies moet worden weergegeven. De volgende stappen zijn slechts een korte introductie. Lay-outs zijn complex en beschikken over tal van functies. We raden je aan de functie zelf te verkennen en/of de video over lay-outs en het gebruik ervan te bekijken.",
+        "link naar video",
+        "Klik op het menu <strong>Lay-outs</strong>",
+        "Een lay-out maken of openen vanuit de lay-outlijst",
+        "Instellen op welke schermindeling moet worden weergegeven",
+        "Stel de resolutie van dat scherm in",
+        "Voeg vanuit de lijst met overlays de overlays toe en verplaats ze in de lay-outeditor.",
+        "Klik op de knop 'layout openen' om het transparante lay-outvenster te openen",
+        "Start je spel (deelnemen aan een sessie)",
+        "Zodra het spel wordt geladen, verschijnt de lay-out op het scherm. Lay-outs zijn niet verplaatsbaar, ze zijn altijd vergrendeld."
+      ],
+      "howToUseOverlays": [
+        "Hoe gebruik ik overlays",
+        "Er zijn twee manieren om overlays te gebruiken. Ofwel via <strong>losstaande</strong> individuele overlays of via de <strong>layout</strong> functie."
+      ],
+      "howToUseStandaloneOverlays": [
+        "Hoe gebruik ik <strong>zelfstandige</strong> overlays?",
+        "Klik op het menu <strong>Overlay</strong>",
+        "Kies een overlay (bijv.: <strong>Relatieve posities</strong>)",
+        "Klik op de open overlay-knop om het transparante venster te openen met de overlay erin",
+        "Start je spel (deelnemen aan een sessie)",
+        "Zodra het spel wordt geladen, verschijnt de overlay op het scherm. Je kan op de overlay klikken en ze met jouw muis slepen om deze op de gewenste positie te plaatsen",
+        "Vergrendel de overlaypositie met de knop (vergrendelen/ontgrendelen)."
+      ],
+      "title": "Hoe overlays gebruiken?"
+    },
+    "HOW_TO_USE_VR_INTEGRATION": {
+      "credits": ["De volledige credits voor de VR-native applicatie gaan naar:"],
+      "editMode": [
+        "Bewerkingsmodus",
+        "Beweeg naar links - rechts - omhoog - omlaag",
+        "Klik en houd de linkermuisknop ingedrukt om het venster links rechts op en neer op het iRacing HUD-vlak te verplaatsen. Houd de linkerknop ingedrukt en klik op de middelste knop (muiswiel) om jouw verplaatsing en dieptewijzigingen opnieuw in te stellen.",
+        "Klik op de middelste knop (muiswiel) om jouw verplaatsing en dieptewijzigingen opnieuw in te stellen.",
+        "Verplaats dichterbij - verder",
+        "Houd de linkerknop ingedrukt in de vertaalmodus en houd de rechterknop ingedrukt, de rand verandert in ORANJE. Je kan de diepte van de overlay in het iRacing-vlak bewerken.",
+        "Beweeg vervolgens de muis omhoog en omlaag om de overlay heen en weer te bewegen.",
+        "Om te resetten, hou je in de verplaatsmodus de linkermuisknop ingedrukt en klik je op de middelste knop, het zal de vertaling en de diepte opnieuw instellen.",
+        "Rotatie",
+        "Modus Rotatie bewerken Om de modus Rotatie bewerken te openen, hou je de middelste muisknop ingedrukt, de rand verandert in ROZE.",
+        "Hou de middelste knop ingedrukt en beweeg de muis om de afwijking en de hoogte van de overlay te wijzigen.",
+        "Je kan jouw rotatie resetten door met de rechtermuisknop te klikken terwijl je de middelste knop ingedrukt houdt."
+      ],
+      "howToUseIt": [
+        "Hoe te gebruiken",
+        "VR-modus activeren",
+        "Eerst moet je de VR-modus activeren.",
+        "VR-modus is momenteel een algemene instelling. Wat betekent dat zodra je het inschakelt, het ook actief is voor de andere overlays. Later zullen we het een stuk meer aanpasbaar maken.",
+        "Eerste keer",
+        "Na het uitvoeren en de eerste keer verschijnen de overlays in het midden van de weergave.",
+        "Bewerkingsmodus",
+        "Om de overlay-vensters te bewerken, drukt u tweemaal op TAB om naar de bewerkingsmodus te gaan.",
+        "Wanneer je naar de bewerkingsmodus van een overlay gaat, wordt er een gele rand omheen weergegeven.",
+        "Om het volgende venster te selecteren, druk je op TAB. De app verlaat de bewerkingsmodus wanneer je op TAB drukt in het laatste overlay-venster."
+      ],
+      "howToUseOverlaysInVr": ["Hoe gebruik ik overlays in VR?", "Korte uitleg met een video:"],
+      "installation": [
+        "Installatie",
+        "Er is maar 1 vereiste:",
+        "Zorg ervoor dat de volgende software op jouw pc is geïnstalleerd voordat je de VR-modus gebruikt:"
+      ],
+      "tips": [
+        "Tips",
+        "Kwaliteit in VR",
+        "Om de beste kwaliteit in VR te krijgen, stel je de instellingen voor 'lettergrootte' voor de overlay op het maximum in."
+      ],
+      "title": "Hoe gebruik ik overlays in VR?"
+    },
+    "WHAT_KEYBOARD_SHORTCUTS_AVAILABLE": {
+      "contents": [
+        "Welke sneltoetsen heeft de app?",
+        "Je kan de snelkoppelingen en sneltoetsen vinden en wijzigen op de instellingenpagina voor toets- en knopbindingen:",
+        "link"
+      ],
+      "title": "Welke sneltoetsen heeft de app?"
+    }
+  }
+}

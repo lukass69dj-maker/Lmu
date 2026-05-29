@@ -1,0 +1,22 @@
+{
+  "addSocialLoginLabel": "aggiungi un altro metodo di accesso",
+  "connectedSocialLoginsTitle": "accessi social collegati",
+  "linkProviderBtnLabel": "Collega {{provider}}",
+  "logoutBtnLabel": "disconnetti",
+  "messages": {
+    "socialLoginLinked": "Il tuo account social è stato collegato con successo.",
+    "socialLoginLinkedTitle": "Collegato",
+    "socialLoginUnlinkFailed": "Impossibile scollegare {{provider}}. Riprova.",
+    "socialLoginUnlinkFailedTitle": "Scollegamento non riuscito",
+    "socialLoginUnlinked": "{{provider}} è stato scollegato dal tuo account.",
+    "socialLoginUnlinkedTitle": "Scollegato"
+  },
+  "unlinkBtnLabel": "Scollega",
+  "unlinkBtnTitle": "Scollega questo accesso social",
+  "unlinkCancelBtnLabel": "Annulla",
+  "unlinkConfirmBtnLabel": "Rimuovi",
+  "unlinkConfirmLabel": "Scollegare?",
+  "currentLoginBadgeLabel": "Attuale",
+  "steamNotVerifiedBadgeLabel": "Non verificato",
+  "steamNotVerifiedTooltip": "Collega con Steam per verificare"
+}

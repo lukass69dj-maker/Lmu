@@ -1,0 +1,32 @@
+{
+  "main": {
+    "pageTitle": "geef racelab abonnement",
+    "sectionchoosegift": "Kies een abonnement",
+    "paymentinfo": {
+      "title": "Belangrijke informatie",
+      "content": "Alle Racelab cadeau's zijn eenmalige betaling - je zal maar een keer hoeven te betalen en er zullen niet meer betaling volgen."
+    },
+    "sectionchooseuser": "kies een gebruiker",
+    "period": {
+      "xyear": "[num] jaar",
+      "xmonths": "[num] maanden",
+      "xlifetime": "levenslang"
+    },
+    "infotext": "U kunt een van uw Racelab-gebruikers een Racelab-lidmaatschap cadeau doen: met een eenmalige betaling kunt u 3 maanden, 6 maanden of een heel jaar cadeau doen. Wij brengen uw vriend op de hoogte van uw geschenk in de vorm van een grote aankondiging op zijn dashboardscherm."
+  },
+  "result": {
+    "success": {
+      "message": "Je hebt [packageName] aan racelab gegeven to [giftedUser]",
+      "submessage": "We laten het hen weten en voegen dit onmiddellijk toe aan hun bestaande lidmaatschap. Bedankt voor het schenken van Racelab Pro!"
+    },
+    "cancelled": {
+      "message": "Uh-oh, het lijkt erop dat dit niet zal werken!",
+      "submessage": "Als je vragen hebt, stuur dan een e-mail naar support@racelab.app of zoek ons op Discord voor hulp!"
+    }
+  },
+  "giftnotification": {
+    "closeButtonLabel": "accepteren en sluiten",
+    "messsage": "Je hebt [giftedPackage] aan PRO Racelab abonnement gekregen van [giftedUserName]",
+    "submesssage": "Je vriend <span>[giftedUserName]</span> heeft je [giftedPackage] aan Racelab abonnement gegeven. <br /> Vanwege dit, hebben we je PRO abonnement geactiveerd en kan je nu al beginnen! <br /> Je kan nu je abonnement gegevens vinden op de lidmaatschap pagina."
+  }
+}

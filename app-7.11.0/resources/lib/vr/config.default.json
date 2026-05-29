@@ -1,0 +1,39 @@
+{
+  "openxr": {
+    "enabled": true
+  },
+  "overlays": [
+    {
+      "enabled": true,
+      "id": "default_inputtelemetry",
+      "uri": "http://localhost:8080/ui/#/overlays/inputtelemetry",
+      "pose": {
+        "position": [0.012003884, -0.09200038, -0.53002936],
+        "orientation": [-0.12000005, -0.009999618, 0]
+      },
+      "physicalSize": {
+        "dimension": "Height",
+        "length": 0.041999236
+      },
+      "alpha": 1
+    },
+    {
+      "enabled": true,
+      "id": "default_relative",
+      "uri": "http://localhost:8080/ui/#/overlays/relative",
+      "pose": {
+        "position": [0.012003884, -0.09200038, -0.53002936],
+        "orientation": [-0.12000005, -0.009999618, 0]
+      },
+      "physicalSize": {
+        "dimension": "Height",
+        "length": 0.041999236
+      },
+      "alpha": 1
+    }
+  ],
+  "mouseInvertY": false,
+  "mouseMovePositionSensitivity": 0.001,
+  "mouseMoveRotationSensitivity": 0.01,
+  "mouseWheelAlphaDelta": 0.05
+}

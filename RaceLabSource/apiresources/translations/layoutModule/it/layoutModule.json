@@ -1,0 +1,73 @@
+{
+  "layoutEditor": {
+    "backToLayoutsBtnLabel": "Layout",
+    "screenOptions": "schermo {{num}}"
+  },
+  "layoutListItem": {
+    "badges": {
+      "allCars": "tutte le auto",
+      "allCategories": "tutte le categorie",
+      "allGameModes": "tutte le modalità di gioco",
+      "allSeries": "tutte le serie",
+      "allSessions": "tutte le sessioni"
+    }
+  },
+  "newLayoutLabel": "nuovo layout",
+  "openDemoLayoutsBtnLabel": "demo",
+  "openDemoLayoutsSubTitle": "apri in modalità demo overlay",
+  "openLayoutsBtnLabel": "apri layout",
+  "openLayoutsSubTitle": "apri in modalità overlay",
+  "editTags": {
+    "addNew": "Aggiungi un nuovo tag:",
+    "title": "Tag"
+  },
+  "publishLayoutForm": {
+    "hasBeenPublishedBefore": "<b>Attenzione: </b>Questo layout è stato pubblicato in precedenza. Il caricamento sovrascriverà tutti i dati precedentemente caricati.",
+    "publishNote": "<b>Attenzione: </b>Pubblicando questo layout, verrà elencato con il tuo nome utente e un link al tuo profilo Racelab.",
+    "uploadLayout": "Carica layout",
+    "noOverlaysError": "Questo layout non ha overlay. Aggiungi almeno un overlay prima di pubblicare."
+  },
+  "publishLayout": {
+    "title": "Pubblica il layout per la community",
+    "viewInCommunityLayouts": "Visualizza nei layout della community",
+    "selectLayoutToUpload": "Seleziona il layout che vuoi caricare"
+  },
+  "layoutsPage": {
+    "off": "Off",
+    "typeToFilter": "digita per filtrare",
+    "autoOpen": "Apertura automatica",
+    "becomePro": "Diventa membro Pro",
+    "autoLayoutSelection": "Selezione automatica layout",
+    "generatingPreviews": "Attendere, generazione anteprime dei layout",
+    "layoutActivationModeTooltip": "Imposta la selezione layout su auto per selezionare il layout più adatto in base alle tue regole di attivazione. Impostalo su manuale se vuoi decidere tu quale layout attivare.",
+    "autoOpenTooltip": "Apre automaticamente l'overlay Layout all'avvio di Racelab",
+    "closeLayouts": "Ferma layout",
+    "manual": "Manuale",
+    "openLayouts": "Avvia layout",
+    "disabledProOnlyTooltip": "Pulsante disabilitato, questa è una funzione pro."
+  },
+  "editDescription": {
+    "title": "Descrizione",
+    "text": "Descrivi il tuo layout e cosa ti ha ispirato. Cosa rende questo design unico o particolarmente adatto alle tue esigenze? Concentrati solo sui dettagli del layout — evita link, promozioni esterne o contenuti non correlati. L'uso improprio può comportare la cancellazione."
+  },
+  "previewGenerator": {
+    "publishing": "Pubblicazione"
+  },
+  "layoutMetaVertical": {
+    "all": "Tutto"
+  },
+  "layoutPublishedPage": {
+    "title": "Fatto!",
+    "communityLayoutLink": "Visualizza nei Layout della community",
+    "yourLayoutsLink": "Vai ai tuoi layout",
+    "message": "Grazie per aver condiviso il tuo layout con la community 🤝."
+  },
+  "communityLayoutListItem": {
+    "unknown": "sconosciuto",
+    "madeBy": "Creato da"
+  },
+  "layoutSessionTypes": {
+    "screenTitle": "Il tuo schermo",
+    "streamingTitle": "Stream"
+  }
+}

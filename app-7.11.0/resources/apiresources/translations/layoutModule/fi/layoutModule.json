@@ -1,0 +1,73 @@
+{
+  "layoutEditor": {
+    "backToLayoutsBtnLabel": "Ulkoasut",
+    "screenOptions": "näyttö {{num}}"
+  },
+  "layoutListItem": {
+    "badges": {
+      "allCars": "kaikki autot",
+      "allCategories": "kaikki kategoriat",
+      "allGameModes": "kaikki pelimuodot",
+      "allSeries": "kaikki sarjat",
+      "allSessions": "kaikki sessiot"
+    }
+  },
+  "newLayoutLabel": "uusi ulkoasu",
+  "openDemoLayoutsBtnLabel": "demo",
+  "openDemoLayoutsSubTitle": "avaa infolaatikon demo-tilassa",
+  "openLayoutsBtnLabel": "avaa ulkoasut",
+  "openLayoutsSubTitle": "avaa infolaatikko-tilassa",
+  "editTags": {
+    "addNew": "Lisää uusi tagi:",
+    "title": "Tagit"
+  },
+  "publishLayoutForm": {
+    "hasBeenPublishedBefore": "<b>Huomaa: </b>Tämä ulkoasu on julkaistu aiemmin. Lataaminen korvaa kaikki aiemmin ladatut tiedot.",
+    "publishNote": "<b>Huomaa: </b>Julkaisemalla tämän ulkoasun se listataan käyttäjänimelläsi ja linkillä Racelab-profiiliisi.",
+    "uploadLayout": "Lataa ulkoasu",
+    "noOverlaysError": "Tässä ulkoasussa ei ole infolaatikoita. Lisää vähintään yksi infolaatikko ennen julkaisua."
+  },
+  "publishLayout": {
+    "title": "Julkaise ulkoasu yhteisölle",
+    "viewInCommunityLayouts": "Katso yhteisön ulkoasuissa",
+    "selectLayoutToUpload": "Valitse ulkoasu jonka haluat ladata"
+  },
+  "layoutsPage": {
+    "off": "Pois",
+    "typeToFilter": "kirjoita suodattaaksesi",
+    "autoOpen": "Avaa automaattisesti",
+    "becomePro": "Liity Pro-jäseneksi",
+    "autoLayoutSelection": "Automaattinen ulkoasun valinta",
+    "generatingPreviews": "Odotathan, ulkoasujen esikatselua luodaan",
+    "layoutActivationModeTooltip": "Aseta ulkoasun valinta automaattiseksi, jolloin se valitsee parhaiten sopivan ulkoasun aktivointisääntöjesi perusteella. Aseta manuaaliseksi, jos haluat itse päättää minkä ulkoasun aktivoit.",
+    "autoOpenTooltip": "Avaa Layouts-infolaatikon automaattisesti kun Racelab käynnistyy",
+    "closeLayouts": "Pysäytä ulkoasut",
+    "manual": "Manuaalinen",
+    "openLayouts": "Käynnistä ulkoasut",
+    "disabledProOnlyTooltip": "Painike on poissa käytöstä, tämä on Pro-ominaisuus."
+  },
+  "editDescription": {
+    "title": "Kuvaus",
+    "text": "Kerro ulkoasustasi ja sen taustalla olevasta inspiraatiosta. Mikä tekee tästä mallista uniikin tai erityisen sopivan tarpeisiisi? Keskity vain ulkoasua koskeviin yksityiskohtiin — vältä linkkejä, ulkoista mainontaa ja muuta asiaankuulumatonta sisältöä. Väärinkäyttö voi johtaa poistamiseen."
+  },
+  "previewGenerator": {
+    "publishing": "Julkaistaan"
+  },
+  "layoutMetaVertical": {
+    "all": "Kaikki"
+  },
+  "layoutPublishedPage": {
+    "title": "Onnistui!",
+    "communityLayoutLink": "Katso yhteisön ulkoasuissa",
+    "yourLayoutsLink": "Mene ulkoasuihisi",
+    "message": "Kiitos kun jaoit ulkoasusi yhteisölle 🤝."
+  },
+  "communityLayoutListItem": {
+    "unknown": "tuntematon",
+    "madeBy": "Tekijä"
+  },
+  "layoutSessionTypes": {
+    "screenTitle": "Sinun näyttösi",
+    "streamingTitle": "Stream"
+  }
+}

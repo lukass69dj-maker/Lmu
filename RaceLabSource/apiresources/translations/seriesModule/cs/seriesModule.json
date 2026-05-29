@@ -1,0 +1,66 @@
+{
+  "friendsLapTimes": {
+    "showBestLaptimesFilter": {
+      "best0": "B0",
+      "best0Tooltip": "Nezahrnout do seznamu nejl. čas na kolo",
+      "best1": "B1",
+      "best1Tooltip": "zahrnout do seznamu nejlepší čas kola",
+      "best3": "B3",
+      "best3Tooltip": "zahrnout do seznamu 3 nejlepší časy na kolo",
+      "best5": "B5",
+      "best5Tooltip": "zahrnout do seznamu 5 nejlepších časů kol"
+    },
+    "tableColumns": {
+      "delta": "Delta",
+      "friendsDelta": "Delta přátel",
+      "iRating": "iRating",
+      "laptime": "Čas na kolo",
+      "name": "Jméno"
+    },
+    "title": "přátelé"
+  },
+  "lapTimeTypes": {
+    "qualiLaptimeAverage": "prům. čas kola v kvalifikaci",
+    "qualiLaptimeBest": "nejl. čas kola v kvalifikaci",
+    "raceLaptimeAverage": "prům. čas kola v závodě",
+    "raceLaptimeBest": "nejl. čas kola v závodě"
+  },
+  "paceGraph": {
+    "averagePace": "Prům. tempo",
+    "badPace": "Špatné tempo",
+    "fastPace": "Rychlé tempo",
+    "noPace": "Žádné tempo",
+    "offPace": "Mimo tempo"
+  },
+  "raceStatsTab": {
+    "mostRacesTable": {
+      "columns": {
+        "races": "Závody"
+      }
+    },
+    "mostWinsTable": {
+      "columns": {
+        "irating": "iRating",
+        "name": "Jméno",
+        "wins": "Vítězství"
+      }
+    },
+    "overallIncidentsTable": {
+      "columns": {
+        "incidents": "Inc."
+      }
+    },
+    "positionsGainedTable": {
+      "columns": {
+        "gained": "Získal"
+      }
+    },
+    "top5HypeTable": {
+      "columns": {
+        "top5": "Top5"
+      }
+    }
+  },
+  "thisWeekIsOnlyForPro": "Údaje z tohoto týdne vyžadují úroveň člena Pro.",
+  "requireProMembership": "vyžaduje pro členství"
+}

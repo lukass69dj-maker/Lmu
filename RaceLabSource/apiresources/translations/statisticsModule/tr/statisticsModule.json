@@ -1,0 +1,35 @@
+{
+  "calendar": {
+    "toolip": "{{date}} - {{raceCount}} Yarışlar"
+  },
+  "gainedAndLostIratingGraph": {
+    "gainedLabel": "kazanılmış",
+    "lostLabel": "kayıp"
+  },
+  "goodAndBadStats": {
+    "bestCar": "En İyi Araba",
+    "bestQualy": "En iyi Sıralama",
+    "bestResult": "En iyi Sonuç",
+    "bestTrack": "En iyi Pist",
+    "leastIncidents": "en az inc.",
+    "mostIncidents": "çoğu inc.",
+    "mostPositionsGained": "çoğu poz. kazanılmış",
+    "mostPositionsLost": "çoğu poz. kayıp",
+    "worstCar": "en kötü araba",
+    "worstQualy": "en kötü sıralama",
+    "worstResult": "en kötü sonuç",
+    "worstTrack": "en kötü pist"
+  },
+  "iratingChartGraphTitle": "iRating",
+  "raceStats": {
+    "averageFinish": "Avaraj Bitiş",
+    "averageStart": "Avaraj Başlangıç",
+    "poles": "Pol",
+    "races": "Yarışlar",
+    "top5": "İlk 5",
+    "win": "Kazanma",
+    "winPercent": "Kazanma %",
+    "wins": "Kazanmalar"
+  },
+  "weeklyIratingChangesGraphTitle": "Haftalık iRating Değişimi"
+}

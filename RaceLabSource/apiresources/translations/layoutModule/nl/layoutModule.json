@@ -1,0 +1,73 @@
+{
+  "layoutEditor": {
+    "backToLayoutsBtnLabel": "Layouts",
+    "screenOptions": "scherm {{num}}"
+  },
+  "layoutListItem": {
+    "badges": {
+      "allCars": "Alle voertuigen",
+      "allCategories": "Alle categorieën",
+      "allGameModes": "Alle spelmodi",
+      "allSeries": "Alle series",
+      "allSessions": "Alle sessies"
+    }
+  },
+  "newLayoutLabel": "nieuwe layout",
+  "openDemoLayoutsBtnLabel": "Demo",
+  "openDemoLayoutsSubTitle": "Open overlay in demo mode",
+  "openLayoutsBtnLabel": "Open layouts",
+  "openLayoutsSubTitle": "Openen in overlay modus",
+  "editTags": {
+    "addNew": "Voeg een nieuwe tag toe:",
+    "title": "Tags"
+  },
+  "publishLayoutForm": {
+    "hasBeenPublishedBefore": "<b>Let op: </b>Deze lay-out is eerder gepubliceerd. Uploaden overschrijft alle eerder geüploade gegevens.",
+    "publishNote": "<b>Let op: </b>Door deze lay-out te publiceren, wordt deze vermeld met je gebruikersnaam en een link naar je Racelab-profiel.",
+    "uploadLayout": "Lay-out uploaden",
+    "noOverlaysError": "Deze lay-out heeft geen overlays. Voeg minimaal één overlay toe voordat je publiceert."
+  },
+  "publishLayout": {
+    "title": "Lay-out publiceren naar de community",
+    "viewInCommunityLayouts": "Bekijk in community lay-outs",
+    "selectLayoutToUpload": "Selecteer de lay-out die je wilt uploaden"
+  },
+  "layoutsPage": {
+    "off": "Uit",
+    "typeToFilter": "typ om te filteren",
+    "autoOpen": "Automatisch openen",
+    "becomePro": "Word Pro-lid",
+    "autoLayoutSelection": "Automatische lay-outselectie",
+    "generatingPreviews": "Even geduld, voorbeelden voor lay-outs worden gegenereerd",
+    "layoutActivationModeTooltip": "Stel lay-outselectie in op automatisch om de best passende lay-out te selecteren op basis van je activatieregels. Stel in op handmatig als je zelf wilt bepalen welke lay-out je wilt activeren.",
+    "autoOpenTooltip": "Opent de lay-out overlay automatisch wanneer Racelab start",
+    "closeLayouts": "Lay-outs stoppen",
+    "manual": "Handmatig",
+    "openLayouts": "Lay-outs starten",
+    "disabledProOnlyTooltip": "Knop is uitgeschakeld, dit is een Pro-functie."
+  },
+  "editDescription": {
+    "title": "Beschrijving",
+    "text": "Beschrijf je lay-out en de inspiratie erachter. Wat maakt dit ontwerp uniek of bijzonder geschikt voor jouw behoeften? Richt je alleen op lay-outspecifieke details — vermijd links, externe promoties of niet-gerelateerde inhoud. Misbruik kan leiden tot verwijdering."
+  },
+  "previewGenerator": {
+    "publishing": "Publiceren"
+  },
+  "layoutMetaVertical": {
+    "all": "Alles"
+  },
+  "layoutPublishedPage": {
+    "title": "Gelukt!",
+    "communityLayoutLink": "Bekijk in community lay-outs",
+    "yourLayoutsLink": "Ga naar je lay-outs",
+    "message": "Bedankt voor het delen van je lay-out met de community."
+  },
+  "communityLayoutListItem": {
+    "unknown": "onbekend",
+    "madeBy": "Gemaakt door"
+  },
+  "layoutSessionTypes": {
+    "screenTitle": "Jouw scherm",
+    "streamingTitle": "Stream"
+  }
+}

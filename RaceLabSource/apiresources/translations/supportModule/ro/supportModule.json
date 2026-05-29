@@ -1,0 +1,248 @@
+{
+  "discordBtnLabel": "server discord",
+  "helpOnDiscord": "Te putem ajuta pe serverul de discord:",
+  "moduleInformation": "Ai nevoie de ajutor sau ai sugestii?",
+  "topics": {
+    "FIRST_STEPS": {
+      "accContent": [
+        "Ce trebuie să schimb în ACC ca să fac aplicația compatibilă?",
+        "Următoarele setări sunt necesare pentru a face aplicația să meargă fără probleme.",
+        "ACC să ruleze in modul windowed(fullscreen). Urmează pașii:",
+        "Deschide ACC",
+        "Alege <strong>options</strong>",
+        "Alege <strong>video</strong>",
+        "Setează FULLSCREEN pe <strong>DISABLED</strong>",
+        "În final, pornește-ți telemetria:",
+        "Deschide file explorer",
+        "Mergi la adresa următoare:",
+        "Deschide fișierul și schimbă conținutul cu următorul:",
+        "Fii sigur ca ACC este închis, si redeschide si RaceLab"
+      ],
+      "f1Content": [
+        "Ce trebuie sa modific în F1 ca să fac aplicația compatibilă?",
+        "Următoarele setări sunt necesare pentru a face aplicația să meargă fără probleme.",
+        "F1 să ruleze in modul windowed(fullscreen). Urmează pașii:",
+        "Deschide F1",
+        "Alege <strong>Game Options</strong>",
+        "Alege <strong>Settings</strong>",
+        "Alege <strong>Graphics Settings</strong>",
+        "Alege <strong>Video Mode</strong>",
+        "Setează <strong>Display Mods</strong> ca <strong>Windowed(fullscreen)</strong>",
+        "În final, pornește-ți telemetria:",
+        "Deschide F1",
+        "Alege <strong>Game options</strong>",
+        "Alege <strong>Settings</strong>",
+        "Alege <strong>Telemetry Settings</strong>",
+        "Setează <strong>UDP Format</strong> cu ultima versiune. Dacă joci F1 2023, atunci setează versiunea UDP <strong>2022</strong> sau <strong>2023</strong>",
+        "Setează <strong>UDP Rate</strong> ca <strong>60Hz</strong>"
+      ],
+      "iRacingContent": [
+        "Ce trebuie sa modific în iRacing ca să fac aplicația compatibilă?",
+        "Următoarele setări sunt necesare pentru a face aplicația să meargă fără probleme.",
+        "Setează iRacing în modurile windowed și borderless. Le poți găsi în joc sub fila <strong>Graphics</strong>. Deselectează <strong>Full Screen</strong> și <strong>Border</strong>. (vizual nu este nici o diferență. Windowed borderless arată exact la fel ca modul fullscreen. Redeschide iRacing după această modificare.)",
+        "Setează <strong>Max Cars</strong> la <strong>63</strong> (nu va avea nici un impact de performanță. Această setare este doar pentru a alege de la câți piloți sa preiei date de la iRacing)",
+        "În cazul în care experimentezi probleme cu clasamentul și pozițiile piloților, fii sigur că setezi viteza internetului tău in pagina \"account settings\" din iRacing. O poți găsi pe site-ul iRacing la pagina <i>Account</i>. Setează <i>Connection Type</i> la 1Mbit/sec."
+      ],
+      "title": "Primii pași",
+      "rfactor2Content": [
+        "Ce trebuie să schimb în Rfactor2 pentru a face aplicația compatibilă?",
+        "Următoarele setări sunt necesare pentru a face aplicația să funcționeze fără probleme.",
+        "Descarcă fișierul dll:",
+        "Copiază fișierul in folder-ul steam de la adresa următoare:",
+        "Deschide Rfactor2",
+        "Click pe icon-ul de setări",
+        "Fi sigur că ești în tab-ul GAMEPLAY",
+        "În secțiunea PLUGINS, pune <strong>rFactor2SharedMemoryMapPlugin.dll</strong> pe \"on\"",
+        "Mergi la secțiunea GRAPHICS",
+        "În secțiunea DISPLAY alege modul video <strong>borderless</strong>",
+        "Restartează Rfactor2"
+      ],
+      "assettocorsa": {
+        "title": "Ce trebuie să fac să conectez Racelab cu Assetto Corsa?",
+        "step1": {
+          "title": "Instalare Racelab Library Plugin",
+          "content": "Descarcă plugin-ul AC aici:",
+          "content2": "Dezarhivează și copiază-l în următorul folder din calculatorul tău:"
+        },
+        "step2": {
+          "content": "Deschide Assetto Corsa și dă click pe 'Main Menu':",
+          "content2": "Click pe meniul options:",
+          "content3": "Click pe submeniul general:",
+          "content4": "Activează plugin RacelabLib:",
+          "content5": "Restartează Assetto Corsa",
+          "titl": "Setare In-Game: Enable Plugin"
+        }
+      },
+      "lmu": {
+        "title": "Ce trebuie modificat în Le Mans Ultimate pentru a face aplicația compatibilă?",
+        "copyToSteamFolder": "Copiază fișierul în folderul steam de la adresa următoare:",
+        "subtitle": "Următoarele setări sunt necesare pentru ca aplicația să funcționeze fără probleme.",
+        "downloadDll": "Descarcă fișierul dll:",
+        "findAndEdit": "Găsește și deschide următorul fișier pentru a-l modifica:",
+        "addRacelabPlugin": "Adaugă plugin-ul racelab astfel:",
+        "saveAndStartGame": "Salvează fișierul, apoi deschide jocul.",
+        "restartGame": "redeschide jocul",
+        "goToGraphicsMenu": "click pe meniul graphics",
+        "clickOnSettingsMenu": "click pe setări",
+        "windowModeToBorderless": "setează modul de afișare pe borderless",
+        "verticalSyncToVideo": "setează Vertical Sync pe video",
+        "removeRfactor2Plugin": "Important! Verifică dacă \"rFactor2SharedMemoryMapPlugin64\" apare în fișierul de configurare.",
+        "removeRfactor2PluginOption1": "Dacă nu există, nu mai e nevoie să faci nimic",
+        "downloadCustomPluginConfig": "(opțional) Dacă nu ai acest fișier, îl poți descărca de aici:",
+        "removeRfactor2PluginOption2": "Dacă apare, trebuie să o dezactivezi prin \"Enable = 0\" sau să o ștergi de tot"
+      },
+      "ams2Content": [
+        "Ce trebuie să schimb în AMS2 pentru a face aplicația compatibilă pe deplin?",
+        "Setează modul Borderless în setările grafice",
+        "Click pe meniul \"Options\"",
+        "Click pe opțiunea \"Graphics & Performance\"",
+        "Setează \"Window Mode\" pe \"Borderless\"",
+        "Setează UPD și Shared Memory după cum urmează",
+        "Click pe meniul \"Options\"",
+        "Click pe opțiunea \"System\"",
+        "Setează 'Used Shared Memory' pe 'Project CARS 2'",
+        "Setează \"UDP Frequency\" pe \"Off\"",
+        "Setează 'UDP Protocol Version' pe 'Project CARS 2'"
+      ]
+    },
+    "HOW_MUCH_RESOURCES_WE_USE": {
+      "contents": [
+        "Ce resurse/CPU folosește aplicația?",
+        "Aplicația este contruită cu scopul de a fi eficientă cu CPU, GPU și memoria.",
+        "Cu toții știm deja cât de greoi este iRacing și este esențial ca aplicația să consume minimul posibil de resurse",
+        "Momentan aplicația nu utilizează mai mulde de 1-5% din CPU (i5-i7)",
+        "Calculele au fost făcute pe un CPU AMD Ryzen 9 3950",
+        "<strong>Folosind 3 overlay-uri</strong> (Clasament, Poziții Relative, Panou Avansat) este <strong>utilizat 1.5% din CPU</strong> în acest moment."
+      ],
+      "title": "Câte resurse/CPU utilizează aplicația?"
+    },
+    "HOW_TO_CONFIGURE": {
+      "contents": [
+        "Cum configurez overlay-urile?",
+        "Orice overlay este confiburabil. Asta înseamnă că poți schimba ce informație este vizibilă pe panou.",
+        "Fiecare overlay va arăta un preview in partea de sus a paginii pentru a-ți da o idee despre cum va fi schimbat overlay-ul. Partea evidențiată este locația preview-ului pe pagină:",
+        "Orice overlay are un tabel de modificare unde poți schimba comportamentul acestuia. Tabelul pentru modificări este situat în partea de jos a paginii overlay-ului. <br /> Avem un exemplu cu <strong>Pozițiile Relative</strong>. Zona evidențiată este locul unde poți alege modificările overlay-ului:",
+        "Configurarea este de obicei separată un mai multe pagini pentru a fi mai ușor să găsești ceea ce cauți.",
+        "De fiecare dată când aduci o modificare, va fi aplicată imediat overlay-urilor deschise. Asta înseamnă că nu trebuie redeschise overlay-urile."
+      ],
+      "title": "Cum modific overlay-urile?"
+    },
+    "HOW_TO_REPORT_BUG": {
+      "contents": [
+        "Cum pot raporta un bug?",
+        "Mergi pe serverul nostru de discord:",
+        "server discord RaceLab",
+        "Caută canalul <strong>#report-bug</strong> si doar trimite-ne ce ai găsit. Te rugăm să fii specific."
+      ],
+      "title": "Cum pot raporta un bug?"
+    },
+    "HOW_TO_SEND_SUGGESTIONS": {
+      "contents": [
+        "Cum vă pot trimite ideile/sugestiile mele?",
+        "Cea mai ușoară modalitate este să folosești serverul nostru de discord:",
+        "server discord RaceLab",
+        "Caută canalul <strong>#suggestions</strong> și scrie-ne acolo idea/sugestia ta.",
+        "Credem în puterea comunității și vom vedea ideile tale de a îmbunătăți aplicația."
+      ],
+      "title": "Cum vă pot trimite ideile/sugestiile mele?"
+    },
+    "HOW_TO_UPDATE_THE_APP": {
+      "contents": [
+        "Cum pot actualiza RaceLab?",
+        "Există două modalități de a actualiza aplicația. Automat sau manual.",
+        "<i>Actualizare automată:</i> De fiecare dată când o nouă versiune este valabilă, aplicația o va descărca în fundal. Când este gata, vei vedea o notificare in partea de sus a aplicației, care va menționa ca un update este valabil. Când apeși pe butonul de download, aplicația se va actualiza singură.",
+        "<i>Actualizare manuală:</i> Folosind pagina web RaceLab, apăsați pe butonul download:",
+        "link"
+      ],
+      "title": "Cum pot actualiza RaceLab?"
+    },
+    "HOW_TO_USE_OVERLAYS": {
+      "hotToUseOverlayAsStreamer": [
+        "Cum pot folosi overlay-uri ca Streamer?",
+        "Click pe meniul <strong>Overlay</strong>",
+        "Alege un overlay (ex: <strong>Poziții Relative</strong>)",
+        "Copiază link-ul arătat în pagina overlay-ului . Vedeți următorul exemplu:",
+        "Dacă folosești 2 PC-uri pentru streaming, poți schimba partea <strong>localhost</strong> din adresă cu adresa PC-ului tău. De exemplu, dacă adresa PC-ului de pe care folosești sim-ul și RaceLab este <strong>192.168.1.15</strong>, atunci va trebui doar sa încarci overlay-ul pe PC-ul de streaming cu următorul link:",
+        "Dacă folosești OBS sau altă aplicație similară, poți adăuga un browser source si să pui link-ul de browser copiat mai devreme acolo",
+        "Deschide jocul (intră într-o sesiune)",
+        "Imediat după ce se încarcă jocul, overlay-ul va apărea pe ecran."
+      ],
+      "howToUseLayouts": [
+        "Cum folosesc <strong>presetări</strong>?",
+        "Overlay-urile sunt o modalitate excelentă de a-ți organiza panourile și a le folosi când te întreci in diferite sesiuni. Presetările îți dau dinamica de a defini ce panou ar trebui să apară în diferite sesiuni. Următorii pași sunt doar o simplă introducere. Presetările sunt complexe și cu multe opțiuni, așa că vă sugerăm să explorați această opțiune singuri și/sau să vizualizați tutorialul video despre presetări și cum să le folosiți.",
+        "link către video",
+        "Click pe meniul <strong>Presetări</strong>",
+        "Crează sau deschide o presetare din listă",
+        "Setează care presetare ar trebui să apară",
+        "Setează rezoluția presetării",
+        "Din lista overlay-urilor, adaugă și mută-le in editorul de presetări.",
+        "Dă click pe \"deschide presetare\" pentru a deschide fereastra transparentă",
+        "Deschide jocul (intră într-o sesiune)",
+        "După ce se încarcă jocul, presetarea va apărea pe ecran. Acestea nu se pot muta, fiind blocate în acea poziție."
+      ],
+      "howToUseOverlays": [
+        "Cum folosesc overlay-uri",
+        "Există două feluri de a folosi overlay-urile. Folosind overlay-uri <strong>individuale</strong> sau folosind opțiunea de <strong>presetare</strong>."
+      ],
+      "howToUseStandaloneOverlays": [
+        "Cum folosesc overlay-uri <strong>individuale</strong>?",
+        "Click pe meniul <strong>Overlay</strong>",
+        "Alege un overlay (ex: <strong>Poziții Relative</strong>)",
+        "Click pe butonul deschide overlay pentru a-l deschide într-o fereastră transparentă",
+        "Deschide jocul (intră într-o sesiune)",
+        "După ce se încarcă jocul, overlay-ul va apărea pe ecran. Poți da click pe overlay și să-l repoziționezi unde vrei",
+        "Blochează poziția overlay-ului folosind butonul blocat/deblocat."
+      ],
+      "title": "Cum folosesc overlay-uri?"
+    },
+    "HOW_TO_USE_VR_INTEGRATION": {
+      "credits": ["Mulțumiri creatorului aplicației native pentru VR:"],
+      "editMode": [
+        "Mod editare",
+        "Mișcă-te stânda - dreapta - sus - jos",
+        "Ține apăsat click stângapentru a translata stânga-dreapta-sus-jos pe HUD-ul Iracing. În timp ce ții apăsat click stânga, poți da click pe rotiță pentru a reseta poziția și adâncimea modificărilor.",
+        "Click cu rotița pentru a reseta translația și adâncimea modificărilor.",
+        "Mișcă mai aproape/departe",
+        "Ținând apăsat click stânga în modul Translație, ține apăsat click dreapta. Marginea se va schimba în PORTOCALIU și vei putea schimba adâncimea overlay-ului în planul iRacing.",
+        "După aceasta mișcă mouse-ul în sus și în jos pentru a muta overlay-ul înainte sau înapoi.",
+        "Pentru a reseta, în modul Translație, ține apăsat click stânga și mijloc (rotița), fiind resetată translația și adâncimea.",
+        "Rotație",
+        "Editează Modul Rotație Pentru a intra în modul Editare Rotație, ține apăsată rotița, iar marginea se va schimba în ROZ.",
+        "Ținând apăsat btonul din mijloc, mișcați mouse-ul pentru a schimba poziționarea overlay-ului.",
+        "Poți reseta rotația apăsând click dreapta în timp ce ții deja apăsat butonul din mijloc (rotița) de la mouse."
+      ],
+      "howToUseIt": [
+        "Cum să îl folosești",
+        "Activează modul VR",
+        "În primul rând trebuie activat modul VR.",
+        "Momentan modul VR este o setare globală, ceea ce înseamnă că din momentul în care este pornit, va fi activ pentru toate overlay-urile. Asta se va schimba (în bine) în viitor.",
+        "Prima deschidere",
+        "După prima folosire, overlay-urile vor apărea în centrul FOV-ului.",
+        "Mod Editare",
+        "Pentru a edita ferestrele Overlay-urilor, apasă de două ori TAB (mod editare).",
+        "Când intri în modul de editare al unui overlay, o margine galbenă va apărea în jurul lui.",
+        "Pentru a alege următoarea fereastră, apasă TAB. Aplicația va ieși din modul de editare când apeși TAB pe ultimul overlay."
+      ],
+      "howToUseOverlaysInVr": ["Cum folosesc overlay-uri în VR?", "Un video scurt explicativ:"],
+      "installation": [
+        "Instalare",
+        "Există o singură cerință:",
+        "Asigură-te că următorul program este instalat în pc înainte de a folosi modul VR:"
+      ],
+      "tips": [
+        "Sfaturi",
+        "Calitatea în VR",
+        "Pentru a avea cea mai buna calitate în VR, setează \"dim. font\" pentru overlay la maxim."
+      ],
+      "title": "Cum folosesc overlay-uri în VR?"
+    },
+    "WHAT_KEYBOARD_SHORTCUTS_AVAILABLE": {
+      "contents": [
+        "Ce scurtături (macro-uri) are aplicația?",
+        "Poți găsi și schimba scurtăturile din pagina setări -> macro-uri:",
+        "link"
+      ],
+      "title": "Ce scurtături (macro-uri) are aplicația?"
+    }
+  }
+}

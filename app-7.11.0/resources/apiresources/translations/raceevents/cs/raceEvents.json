@@ -1,0 +1,147 @@
+{
+  "standingsTab": {
+    "title": "Standings",
+    "subtitle": "Rychle skoč na pohled jiných jezdců"
+  },
+  "standingsTable": {
+    "pov": "POV",
+    "p": "P",
+    "fastestLap": "Nejrychlejší kolo",
+    "driver": "Jezdec"
+  },
+  "lapSpyTable": {
+    "driver": "Jezdec",
+    "best5Laps": "Nejlepších 5 kol",
+    "laps": "Kola",
+    "fastestLap": "Nejrychlejší kolo",
+    "lastLap": "Poslední kolo",
+    "last5Avg": "Prům. posl. 5",
+    "lap": "Kolo",
+    "lapTime": "Čas kola",
+    "deltaToBest": "Delta k nejlepšímu"
+  },
+  "lapSpyTab": {
+    "title": "Lap Spy",
+    "subtitle": "Procházej kola ostatních"
+  },
+  "eventsTable": {
+    "observingYourself": {
+      "line1": "Pozoruješ sám sebe.",
+      "detail": "Své události uvidíš v záložce <link>Personal</link>."
+    },
+    "events": "Události",
+    "startRacing": "Začni závodit",
+    "minor": "menší",
+    "majorCrash": "velká (havárie?)",
+    "orAdjustFilterIn": "nebo uprav filtr v",
+    "overtakes": "předjetí",
+    "flag": "Vlajka:",
+    "unknownDriver": "Neznámý jezdec",
+    "settings": "Nastavení",
+    "selectDriverMessage": "Pro zobrazení událostí <span>vyber jezdce</span>.",
+    "noEventsFound": "Žádné události nenalezeny.",
+    "offTrack": "Mimo trať",
+    "reviewMark": "Review Mark",
+    "incidentPoints": "Incidenční body",
+    "incident": "Incident",
+    "position": "Pozice:",
+    "radio": "rádio",
+    "finishedBestLap": "Dokončeno nejlepší kolo",
+    "pit": "Pit",
+    "entered": "vjel",
+    "exited": "vyjel",
+    "slowDown": "Slow Down",
+    "lap": "Kolo"
+  },
+  "raceEventsOverlay": {
+    "personal": "Personal",
+    "lapSpy": "Lap Spy",
+    "opponents": "Soupeři",
+    "referenceCar": "Referenční auto",
+    "standings": "Standings"
+  },
+  "welcomeDialog": {
+    "ok": "OK",
+    "disableFeature": "Vypnout funkci",
+    "title": "Vítej v Race Events!",
+    "moveResizeMessage": "Toto okno si <b1>posuň/uprav velikost</b1> podle sebe, <b2>zapamatuje</b2> si svou velikost a polohu.",
+    "reviewMarks": "<b>Review Marks:</b> Chceš si zapamatovat konkrétní moment během závodu, abys ho později zhlédl? Přejdi na <button>Key Bindings</button> a vytvoř bind pro <b2>Create Review Mark</b2>.",
+    "intro": "Toto okno ti pomůže najít klíčové momenty tvé session. Může se automaticky zobrazovat/skrývat při vstupu do/opuštění kokpitu.",
+    "disableAutoOpen": "<b>Vypnout auto otevření:</b> Raději otevíráš/zavíráš ručně? Nastav klávesovou zkratku v <button>Key Bindings</button> pro otevření tohoto okna.",
+    "autoOpenClose": "Auto otevření/zavření <span>tohoto okna při vstupu/opuštění kokpitu</span>",
+    "settings": "Nastavení"
+  },
+  "driverSelect": {
+    "selectAll": "Vybrat vše",
+    "placeholder": "Vyber jezdce"
+  },
+  "statusBar": {
+    "sessionTime": "Čas session",
+    "autoScroll": "Auto scroll",
+    "autoScrollTooltip": "Automaticky posouvat dolů při přidání nových událostí",
+    "selectDriver": "Vyber jezdce",
+    "seekLeadTimeTooltip": "Kolik sekund před událostí má začít přehrávání",
+    "selectSubjectDriverTooltip": "Při skoku na událost automaticky vybrat hlavního jezdce události",
+    "replayerTime": "Čas replayeru"
+  },
+  "settingsDrawer": {
+    "autoOpenClose": "Auto otevření/zavření",
+    "autoOpenCloseDescription": "Automaticky otevírá/zavírá okno Race Events, když vstoupíš/opustíš kokpit a zobrazí se replayer. Výchozí hodnota je <b>true</b>.",
+    "invertTableDescription": "Zobrazit nejnovější události nahoře.",
+    "autoOpenCloseHint": "<b>Tip:</b> Pro manuální otevření/zavření použij Key Bindings.",
+    "selectEventTypesDescription": "Vyber typy událostí, které chceš vidět",
+    "autoOpen": "Auto otevření",
+    "invertTable": "Otočit tabulku",
+    "filter": "Filtr",
+    "general": "Obecné"
+  },
+  "carClassSelect": {
+    "placeholder": "Vyber třídu auta"
+  },
+  "eventDescriptions": {
+    "incident": {
+      "title": "Incident",
+      "description": "Zobrazí se při incidentech, ať už jde o havárii nebo menší chybu."
+    },
+    "position": {
+      "title": "Pozice",
+      "description": "Zobrazí se při změně tvé pozice v závodě"
+    },
+    "radio": {
+      "description": "Zobrazí se, když jezdci vysílají rádiem",
+      "title": "Rádio"
+    },
+    "incidentPoints": {
+      "description": "Zobrazí se, když ti přibude incidenční bod",
+      "title": "Incidenční body"
+    },
+    "overtake": {
+      "description": "Zobrazí se, když předjedeš nebo jsi předjet jiným jezdcem",
+      "title": "Předjetí"
+    },
+    "offTrack": {
+      "title": "Mimo trať",
+      "description": "Zobrazí se, když vyjedeš mimo trať (ne nutně incident)"
+    },
+    "personalFastestLap": {
+      "title": "Osobní nejrychlejší kolo",
+      "description": "Zobrazí se, když zajedeš nové osobní nejrychlejší kolo v session"
+    },
+    "flag": {
+      "title": "Vlajka",
+      "description": "Zobrazí změny vlajek během session"
+    },
+    "reviewMark": {
+      "title": "Review Mark",
+      "description": "Manuální značka, kterou si vytvoříš během jízdy pomocí klávesové zkratky"
+    },
+    "pitEntry": {
+      "title": "Vjezd/výjezd z boxů",
+      "description": "Zobrazí se, když auto vjíždí nebo vyjíždí z boxů"
+    },
+    "slowdown": {
+      "title": "Slowdown",
+      "description": "Zobrazí slowdown penalizace udělené stewardy"
+    }
+  }
+}

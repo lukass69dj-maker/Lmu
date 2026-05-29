@@ -1,0 +1,8 @@
+{
+  "manageMembership": {
+    "currentPlan": "{{name}} plan aktif",
+    "currentPlanExpires": "Mevcut planınızın süresi doluyor: {{date}}",
+    "currentPlanRenews": "Mevcut planınızın ödeme tarihi:{{date}}",
+    "manageMembershipBtnLabel": "Üyeliği Yönet"
+  }
+}

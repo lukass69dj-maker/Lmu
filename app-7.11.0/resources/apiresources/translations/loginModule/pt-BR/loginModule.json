@@ -1,0 +1,24 @@
+{
+  "cantSignIn": "não consegue fazer sign in?",
+  "clickHere": "Clique aqui",
+  "errors": {
+    "severNotRunning": {
+      "hint1": "De tempos em tempos, os aplicativos de antivírus podem começar a bloquear o aplicativo. Tente adicionar o RaceLab à whitelist do seu aplicativo antivírus. O aplicativo de antivírus às vezes também tem uma seção de 'proteção ao vivo', onde o aplicativo também pode ser bloqueado. Certifique-se de colocar o RaceLab na lista de permissões também.",
+      "hint2": "RaceLab está usando a porta {{number}}, que é essencial para a aplicação funcionar corretamente. Algumas vezes, outras aplicações podem usar a mesma porta o que causará conflitos com o RaceLab quando você tentar iniciá-lo.",
+      "hint3": "Como verificar se a porta {{number}} é usada? Abra o 'Resource Manager' nas janelas, vá para a guia 'Network' e verifique a seção 'listening ports'. Percorra a lista para verificar se a porta {{number}} está lá e você verá qual aplicativo está usando.",
+      "info": "RaceLab não pôde iniciar corretamente",
+      "restartAfterDone": "Por favor, reinicie o RaceLab após essas alterações para verificar se o problema é solucionado",
+      "subInfo": "Por favor, certifique-se de checar o seguinte"
+    }
+  },
+  "linkLabel": "link",
+  "signInBtnLabel": "sign in",
+  "troubleShootSteps": {
+    "info": "Tente o seguinte para resolver o problema:",
+    "step1": "certifique que você não está executando nenhuma aplicação na porta <strong>{{port}}</strong>. Se você não sabe como checar, verifique o seguinte:",
+    "step2": "certifique-se que você tem o chrome instalado",
+    "step3": "tente baixar a última versão através do website do racelab.app:",
+    "step4": "se você ainda está encontrando problemas, por favor nos contate diretamente através do nosso canal do discord:",
+    "stepsCompletedBtnLabel": "passos concluídos"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "cantSignIn": "Giriş yapamıyor musunuz?",
+  "clickHere": "Buraya tıkla",
+  "errors": {
+    "severNotRunning": {
+      "hint1": "Zaman zaman anti-virüs uygulamaları uygulamayı engellemeye başlayabilir. Lütfen anti-virüs uygulamanızın beyaz listesine RaceLab'ı eklemeyi deneyin. Anti-virüs uygulamasında bazen uygulamanın engellenebileceği bir 'canlı koruma' bölümü de bulunur. Orada da RaceLab'ı beyaz listeye eklediğinizden emin olun.",
+      "hint2": "RaceLab, uygulamanın düzgün çalışması için gerekli olan {{number}} bağlantı noktasını kullanıyor. Bazen diğer uygulamalar, başlatmaya çalıştığınızda RaceLab ile çakışacak aynı bağlantı noktasını kullanabilir.",
+      "hint3": "{{number}} bağlantı noktasının kullanılıp kullanılmadığı nasıl kontrol edilir? Pencerelerde 'Kaynak Yöneticisi'ni açın, 'Ağ' sekmesine gidin ve 'dinleme bağlantı noktaları' bölümünü kontrol edin. {{number}} bağlantı noktasının orada olup olmadığını kontrol etmek için listeyi gözden geçirin ve hangi uygulamanın onu kullandığını göreceksiniz.",
+      "info": "RaceLab düzgün başlatılamadı",
+      "restartAfterDone": "Sorunu çözüp çözmediğinizi görmek için lütfen bu değişikliklerden sonra RaceLab'ı yeniden başlatın",
+      "subInfo": "Lütfen aşağıdakileri kontrol ettiğinizden emin olun"
+    }
+  },
+  "linkLabel": "bağlantı",
+  "signInBtnLabel": "Giriş yapın",
+  "troubleShootSteps": {
+    "info": "Sorunu çözmek için aşağıdekileri deneyin:",
+    "step1": "<strong>{{port}}</strong> bağlantı noktasında herhangi bir uygulama çalıştırmadığınızdan emin olun. Nasıl kontrol edeceğinizi bilmiyorsanız, lütfen aşağıdakilere bir göz atın:",
+    "step2": "Chrome'un kuruluğu olduğundan emin olun",
+    "step3": "En son sürümü racelab.app web sayfasından indirmeyi deneyin:",
+    "step4": "Hala sorun yaşıyorsanız, lütfen discord kanalınmızdan bizimle iletişime geçin:",
+    "stepsCompletedBtnLabel": "Adımlar tamamlandı"
+  }
+}

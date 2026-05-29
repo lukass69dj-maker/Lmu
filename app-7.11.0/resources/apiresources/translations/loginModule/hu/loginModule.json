@@ -1,0 +1,24 @@
+{
+  "cantSignIn": "nem tudsz bejelentkezni?",
+  "clickHere": "Kattints ide",
+  "linkLabel": "link",
+  "signInBtnLabel": "bejelentkezés",
+  "troubleShootSteps": {
+    "info": "A probléma megoldásához próbáld meg a következőket:",
+    "step1": "győződj meg arról, hogy semmilyen alkalmazást nem futtatsz a <strong>{{port}}</strong> porton. Ha nem tudod, hogyan ellenőrizheted, tekintsd meg az alábbiakat:",
+    "step2": "győződj meg róla, hogy a Chrome telepítve van",
+    "step3": "próbáld meg a legfrissebb verziót telepíteni a racelab.app weboldalról:",
+    "step4": "ha a probléma nem oldódott meg, kérlek, vedd fel velünk a kapcsolatot a discord csatornánkon:",
+    "stepsCompletedBtnLabel": "lépések befejezve"
+  },
+  "errors": {
+    "severNotRunning": {
+      "hint1": "Megtörténhet hogy a vírusirtó blokkolja az applikációt. Próbáld hozzáadni a Racelab applikációt a kivételek közé. Némely antivírus szoftvernek van egy úgynevezett \"live mode/élő védelem\" módja, ami ugyancsak blokkolhatja Racelab applikáció működését. Bizonyosodj meg róla hogy Racelab hozzá van adva a kivételek közé ott is.",
+      "hint3": "Hogyan tudom ellenőrizni hogy a {{number}}-as port használva van-e? Nyisd meg az 'Erőforrás kezelő (Resource Manager)'-t windows-ban. Menj a 'Hálózat (Network)' fülre és görgess le a 'listening ports' részhez. Ellenőrizd hogy van-e olyan applikáció a listában ami a {{number}} portot használja.",
+      "hint2": "Racelab applikáció a {{number}}-as portot használja, ami elengedhetetlen ahhoz hogy az applikáció működni tudjon. Megeshet hogy már van egy olyan alkalmazás ami ezt a portot használja és ezért nem tud Racelab elindulni (mivel két applikáció nem tudja ugyanazt a portot használni).",
+      "info": "Racelab nem tudott elindulni",
+      "restartAfterDone": "Indítsd újra Racelab-ot a változtatások után",
+      "subInfo": "Kérlek, győződj meg róla, hogy az alábbiakat ellenőrizted"
+    }
+  }
+}

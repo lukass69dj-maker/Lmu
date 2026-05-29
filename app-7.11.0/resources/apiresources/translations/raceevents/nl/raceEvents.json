@@ -1,0 +1,147 @@
+{
+    "standingsTab": {
+        "title": "Standen",
+        "subtitle": "Spring snel naar het gezichtspunt van andere rijders"
+    },
+    "standingsTable": {
+        "pov": "POV",
+        "p": "P",
+        "fastestLap": "Snelste ronde",
+        "driver": "Rijder"
+    },
+    "lapSpyTable": {
+        "driver": "Rijder",
+        "best5Laps": "Beste 5 rondes",
+        "laps": "Rondes",
+        "fastestLap": "Snelste ronde",
+        "lastLap": "Laatste ronde",
+        "last5Avg": "Gem. laatste 5",
+        "lap": "Ronde",
+        "lapTime": "Rondetijd",
+        "deltaToBest": "Delta tot beste"
+    },
+    "lapSpyTab": {
+        "title": "Lap Spy",
+        "subtitle": "Bekijk rondes van anderen"
+    },
+    "eventsTable": {
+        "observingYourself": {
+            "line1": "Je observeert jezelf.",
+            "detail": "Zie je events op het tabblad <link>Persoonlijk</link>."
+        },
+        "events": "Events",
+        "startRacing": "Begin te racen",
+        "minor": "klein",
+        "majorCrash": "groot (crash?)",
+        "orAdjustFilterIn": "of pas filter aan in",
+        "overtakes": "inhaalacties",
+        "flag": "Vlag:",
+        "unknownDriver": "Onbekende rijder",
+        "settings": "Instellingen",
+        "selectDriverMessage": "Kies een <span>rijder</span> om zijn events te zien.",
+        "noEventsFound": "Geen events gevonden.",
+        "offTrack": "Buiten de baan",
+        "reviewMark": "Review Mark",
+        "incidentPoints": "Incidentpunten",
+        "incident": "Incident",
+        "position": "Positie:",
+        "radio": "radio",
+        "finishedBestLap": "Snelste ronde gereden",
+        "pit": "Pit",
+        "entered": "ingekomen",
+        "exited": "vertrokken",
+        "slowDown": "Snelheid minderen",
+        "lap": "Ronde"
+    },
+    "raceEventsOverlay": {
+        "personal": "Persoonlijk",
+        "lapSpy": "Lap Spy",
+        "opponents": "Tegenstanders",
+        "referenceCar": "Referentiewagen",
+        "standings": "Standen"
+    },
+    "welcomeDialog": {
+        "ok": "OK",
+        "disableFeature": "Functie uitschakelen",
+        "title": "Welkom bij Race Events!",
+        "moveResizeMessage": "<b1>Verplaats/verklein</b1> dit venster naar jouw voorkeur, het <b2>onthoudt</b2> de grootte en positie.",
+        "reviewMarks": "<b>Review Marks:</b> Wil je een specifiek moment tijdens je race onthouden om later te bekijken? Ga naar <button>Toetsbindingen</button> en maak een binding aan voor <b2>Review Mark aanmaken</b2>.",
+        "intro": "Dit venster helpt je om sleutelmomenten in je sessie te vinden. Het kan automatisch worden weergegeven/verborgen wanneer je de cockpit in-/uitstapt.",
+        "disableAutoOpen": "<b>Automatisch openen uitschakelen:</b> Liever handmatig openen/sluiten? Stel een toetsbinding in bij <button>Toetsbindingen</button> om dit venster te openen.",
+        "autoOpenClose": "Automatisch openen/sluiten <span>wanneer je de cockpit in-/uitstapt</span>",
+        "settings": "Instellingen"
+    },
+    "driverSelect": {
+        "selectAll": "Alles selecteren",
+        "placeholder": "Selecteer rijder"
+    },
+    "statusBar": {
+        "sessionTime": "Sessietijd",
+        "autoScroll": "Automatisch scrollen",
+        "autoScrollTooltip": "Scrol automatisch naar beneden wanneer nieuwe events worden toegevoegd",
+        "selectDriver": "Selecteer rijder",
+        "seekLeadTimeTooltip": "Hoeveel seconden voor het event de weergave moet starten",
+        "selectSubjectDriverTooltip": "Selecteer bij het navigeren naar een event automatisch de betrokken rijder",
+        "replayerTime": "Replayer tijd"
+    },
+    "settingsDrawer": {
+        "autoOpenClose": "Automatisch openen/sluiten",
+        "autoOpenCloseDescription": "Opent/sluit het Race Events-venster automatisch wanneer je de cockpit in-/uitstapt en de replayer zichtbaar is. Standaard <b>aan</b>.",
+        "invertTableDescription": "Toon nieuwste events bovenaan.",
+        "autoOpenCloseHint": "<b>Tip:</b> Gebruik toetsbindingen om handmatig te openen/sluiten.",
+        "selectEventTypesDescription": "Selecteer de eventtypes die je wilt zien",
+        "autoOpen": "Automatisch openen",
+        "invertTable": "Tabel omkeren",
+        "filter": "Filter",
+        "general": "Algemeen"
+    },
+    "carClassSelect": {
+        "placeholder": "Selecteer wagenklasse"
+    },
+    "eventDescriptions": {
+        "incident": {
+            "title": "Incident",
+            "description": "Toont wanneer er incidenten optreden, of het nu een crash is of een kleinere fout."
+        },
+        "position": {
+            "title": "Positie",
+            "description": "Toont wanneer je raceposite wijzigt"
+        },
+        "radio": {
+            "description": "Toont wanneer rijders via radio communiceren",
+            "title": "Radio"
+        },
+        "incidentPoints": {
+            "description": "Toont wanneer je incidentteller toeneemt",
+            "title": "Incidentpunten"
+        },
+        "overtake": {
+            "description": "Toont wanneer je een andere rijder inhaalt of ingehaald wordt",
+            "title": "Inhaalactie"
+        },
+        "offTrack": {
+            "title": "Buiten de baan",
+            "description": "Toont wanneer je buiten de baan rijdt (niet noodzakelijk een incident)"
+        },
+        "personalFastestLap": {
+            "title": "Persoonlijke snelste ronde",
+            "description": "Toont wanneer je een nieuw persoonlijk record neerzet in de sessie"
+        },
+        "flag": {
+            "title": "Vlag",
+            "description": "Toont vlagwijzigingen tijdens de sessie"
+        },
+        "reviewMark": {
+            "title": "Review Mark",
+            "description": "Handmatige markering die je tijdens het rijden kunt aanmaken via een toetsbinding"
+        },
+        "pitEntry": {
+            "title": "Pit in-/uitgang",
+            "description": "Toont wanneer een wagen de pits in- of uitrijdt"
+        },
+        "slowdown": {
+            "title": "Snelheid minderen",
+            "description": "Toont door de stewards opgelegde vertraging-straf"
+        }
+    }
+}

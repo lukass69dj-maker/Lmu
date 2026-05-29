@@ -1,0 +1,73 @@
+{
+  "layoutEditor": {
+    "backToLayoutsBtnLabel": "レイアウト",
+    "screenOptions": "スクリーン {{num}}"
+  },
+  "layoutListItem": {
+    "badges": {
+      "allCars": "全ての車",
+      "allCategories": "全てのカテゴリー",
+      "allGameModes": "全てのゲームモード",
+      "allSeries": "全てのシリーズ",
+      "allSessions": "全てのセッション"
+    }
+  },
+  "newLayoutLabel": "新しいレイアウト",
+  "openDemoLayoutsBtnLabel": "デモ",
+  "openDemoLayoutsSubTitle": "デモオーバーレイモードで開く",
+  "openLayoutsBtnLabel": "オープンレイアウト",
+  "openLayoutsSubTitle": "オーバーレイモードで開く",
+  "editTags": {
+    "addNew": "新しいタグを追加：",
+    "title": "タグ"
+  },
+  "publishLayoutForm": {
+    "hasBeenPublishedBefore": "<b>注意：</b>このレイアウトは過去に公開されています。アップロードすると、以前のデータがすべて上書きされます。",
+    "publishNote": "<b>注意：</b>このレイアウトを公開すると、あなたのユーザー名とRacelabプロフィールへのリンクと共にリストに表示されます。",
+    "uploadLayout": "レイアウトをアップロード",
+    "noOverlaysError": "このレイアウトにはオーバーレイがありません。公開する前に少なくとも1つのオーバーレイを追加してください。"
+  },
+  "publishLayout": {
+    "title": "コミュニティにレイアウトを公開",
+    "viewInCommunityLayouts": "コミュニティレイアウトで見る",
+    "selectLayoutToUpload": "アップロードするレイアウトを選択"
+  },
+  "layoutsPage": {
+    "off": "オフ",
+    "typeToFilter": "絞り込みを入力",
+    "autoOpen": "自動オープン",
+    "becomePro": "Proメンバーになる",
+    "autoLayoutSelection": "レイアウト自動選択",
+    "generatingPreviews": "しばらくお待ちください。レイアウトのプレビューを生成中です",
+    "layoutActivationModeTooltip": "レイアウト選択を自動に設定すると、有効化ルールに基づいて最適なレイアウトが選ばれます。手動に設定すると、有効にするレイアウトを自分で選べます。",
+    "autoOpenTooltip": "Racelabの起動時にレイアウトオーバーレイを自動的に開きます",
+    "closeLayouts": "レイアウト停止",
+    "manual": "手動",
+    "openLayouts": "レイアウト開始",
+    "disabledProOnlyTooltip": "このボタンは無効です。Proメンバー限定の機能です。"
+  },
+  "editDescription": {
+    "title": "説明",
+    "text": "レイアウトの説明とインスピレーションを入力してください。このデザインの特長や使いやすさについて教えてください。レイアウト固有の内容のみ記載してください。リンク、外部プロモーション、無関係なコンテンツは含めないでください。不正使用は削除される場合があります。"
+  },
+  "previewGenerator": {
+    "publishing": "公開中"
+  },
+  "layoutMetaVertical": {
+    "all": "すべて"
+  },
+  "layoutPublishedPage": {
+    "title": "完了！",
+    "communityLayoutLink": "コミュニティレイアウトで見る",
+    "yourLayoutsLink": "マイレイアウトへ",
+    "message": "コミュニティにレイアウトを提供していただきありがとうございます 🤝。"
+  },
+  "communityLayoutListItem": {
+    "unknown": "不明",
+    "madeBy": "作成者"
+  },
+  "layoutSessionTypes": {
+    "screenTitle": "自分の画面",
+    "streamingTitle": "配信"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "gopromodule": {
+    "content": "Få ekstra funktioner og tilpasningsmuligheder med et pro medlemskab. Du støtter samtidig holdet til at udvikle flere fede funktioner i fremtiden.",
+    "title": "Støt appen, bliv pro medlem!"
+  },
+  "rlroadmap": {
+    "title": "racelab roadmap",
+    "description": "Send din feedback og dine feature-ideer! Bliv involveret via vores udviklings-roadmap."
+  },
+  "giftmembership": {
+    "title": "Give Racelab medlemskab i gave",
+    "description": "Giv 3 måneder, 6 måneder eller 1 år til en af dine venner med den nye gave funktion",
+    "giftButtonLabel": "Giv medlemskab"
+  }
+}

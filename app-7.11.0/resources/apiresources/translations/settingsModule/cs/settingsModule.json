@@ -1,0 +1,397 @@
+{
+  "appSettingsPage": {
+    "enableHardwareAcceleration": "zapnout hardwarovou akceleraci",
+    "enableHardwareAccelerationTooltip": "Pokud ti overlays nejsou průhledné (mají úplně černé pozadí), doporučujeme vypnout hardwarovou akceleraci",
+    "notifications": {
+      "resetCache": {
+        "content": "Cache aplikace byla vymazána. Restartuj prosím RaceLab.",
+        "title": "Nastavení"
+      }
+    },
+    "startMinimized": "spustit minimalizovaně",
+    "startWithWindows": "spustit s Windows"
+  },
+  "connectionSettingsPage": {
+    "info1": "Toto je port pro připojení k závodnímu simulátoru.",
+    "info2": "Téměř každý závodní simulátor specifikuje port, ke kterému se RaceLab může připojit. Toto je číslo, které musíš zadat, aby se aplikace mohla připojit k simulátoru.",
+    "info3": "Tuto hodnotu obvykle najdeš v nabídce sim-u nebo na konkrétním místě v souborovém systému.",
+    "info4": "Pokud si nejsi jistý, kde tato hodnota je, podívej se na stránku podpory – první kroky, kde tuto hodnotu pro vybraný sim najdeš.",
+    "linkLabel": "odkaz",
+    "notifications": {
+      "simCommandPassChanged": {
+        "content": "Nastavení 'commandPasswordKey' bylo změněno. Pro použití této změny musíš RaceLab restartovat.",
+        "title": "Nastavení"
+      },
+      "simConnPassChanged": {
+        "content": "Nastavení 'connectionPassword' bylo změněno. Pro použití této změny musíš RaceLab restartovat.",
+        "title": "Nastavení"
+      },
+      "simPortChanged": {
+        "content": "Nastavení portu připojení bylo změněno. Pro použití této změny musíš RaceLab restartovat.",
+        "title": "Nastavení"
+      }
+    }
+  },
+  "keyAndButtonBindingsPage": {
+    "buttonBindings": {
+      "lockUnlockOverlays": "Zamknout/odemknout overlays",
+      "openCloseNamedOverlay": "Otevřít/zavřít overlay {{name}}",
+      "showHideOverlaysAndLayouts": "Zobrazit/skrýt overlays a layouts",
+      "toggleVr": "Přepnout VR",
+      "cycledeltabarcomparisonmode": "cyklovat režim porovnání delta baru",
+      "recenterVr": "Vystředit VR",
+      "toggleVrDescription": "Zapínání a vypínání VR režimu",
+      "recenterVrDescription": "Vystředit pozici HMD",
+      "overlaySetCycleNext": "Další overlay set",
+      "overlaySetCycleNextDescription": "Cyklovat overlay sety",
+      "overlaySetX": "Overlay Set {{name}}",
+      "overlaySetXDescription": "Aktivovat Overlay Set {{name}}",
+      "overlaySetCyclePreviousDescription": "Cyklovat overlay sety v opačném pořadí",
+      "overlaySetCyclePrevious": "Předchozí overlay set",
+      "pressAnyButton": "Stiskni libovolné tlačítko / klávesu… 👀",
+      "chooseButton": "Klikni na detekované tlačítko/klávesu pro potvrzení:",
+      "bindingExistsToast": {
+        "title": "Klávesová zkratka",
+        "content": "Tlačítko je už přiřazeno k tomuto příkazu"
+      },
+      "assign": "Přiřadit",
+      "resetGForceMeter": "Resetovat G Force Meter",
+      "resetGForceMeterDescription": "Vymaže hodnoty G Force Meteru"
+    },
+    "resetButtonBindingsBtnLabel": "resetovat přiřazená tlačítka",
+    "restartNeededAlert": "Pro aktivaci všech nových zkratek prosím restartuj Racelab!"
+  },
+  "overlaySettingsPage": {
+    "livePositionsInputTitle": "live pozice",
+    "livePositionsOffInformation": "Pozice se změní pouze tehdy, když překročíš startovní/cílovou čáru. Tato možnost nevyžaduje, aby byl počet aut nastaven na 63, i když to vřele doporučujeme.",
+    "livePositionsOffTitle": "Live pozice vypnuty:",
+    "livePositionsOnInformation": "Live pozice ti umožní vidět změny pozic okamžitě během závodu. Znamená to, že nemusíš čekat, abys viděl svou pozici po předjetí. Aby to fungovalo správně, musíš nastavit počet aut v iRacingu na 63.",
+    "livePositionsOnTitle": "Live pozice zapnuty:",
+    "nativeSimRelativesOffInformation": "Použij toto, pokud chceš použít Racelab výpočet relative času. Některé simy mají relative timing v telemetrii a dokážou říct, jak daleko od sebe dvě auta jsou, jiné ne. Racelab má vlastní implementaci pro relative timing pro případ, že sim takovou metriku nemá. Není to ani dobrá ani špatná volba, ale je dobré vědět, že relative timing ze simu a z Racelabu se nikdy 100% neshodují. Není to tím, že by Racelab byl nepřesný, ale samotnou povahou relative timingu. Není to přesná metrika jako metry nebo kg. Je to výpočet založený na mnoha proměnných, jehož výsledkem je metrika 'relativní vzdálenost v sekundách'.",
+    "nativeSimRelativesOffTitle": "Native Relative Timings vypnuto:",
+    "nativeSimRelativesOnInformation": "Použij toto, pokud chceš použít relative výpočet ze simu (pokud je k dispozici).",
+    "nativeSimRelativesOnTitle": "Native Relative Timings zapnuto:",
+    "nativeSimRelativesTitle": "Native Relative Timings",
+    "notifications": {
+      "resetOverlayPositions": {
+        "content": "Pozice overlays byly resetovány na výchozí konfiguraci.",
+        "title": "Nastavení"
+      },
+      "resetOverlaySettings": {
+        "content": "Nastavení overlays byla resetována na výchozí konfiguraci.",
+        "title": "Nastavení"
+      },
+      "resetVrSettings": {
+        "content": "Konfigurace VR byla resetována na výchozí konfiguraci.",
+        "title": "Nastavení"
+      }
+    },
+    "resetOverlayPositionsBtnLabel": "resetovat pozice overlays",
+    "resetOverlaySettingsBtnLabel": "resetovat nastavení overlays",
+    "resetVrSettingsBtnLabel": "resetovat nastavení VR",
+    "telemetryRecordingInputTitle": "nahrávání telemetrie",
+    "telemetryRecordingOffInformation": "Na naše servery nebude odeslána žádná telemetrie, neuvidíš telemetrii svého nejrychlejšího kola napříč sessions a tvoji přátelé také neuvidí žádnou tvoji telemetrii.",
+    "telemetryRecordingOffTitle": "Nahrávání telemetrie vypnuto:",
+    "telemetryRecordingOnInformation": "Telemetrie tvého nejrychlejšího kola se odešle na naše servery, aby ji bylo možné kdykoli načíst a sdílet ji s přáteli (pomocí funkce porovnání input telemetrie).",
+    "telemetryRecordingOnTitle": "Nahrávání telemetrie zapnuto:",
+    "addOverlay": "Přidat overlay"
+  },
+  "streamingPage": {
+    "instruction": {
+      "enableChatRoles": "povolit <strong>chat:read</strong>, <strong>chat:edit</strong>",
+      "generateToken": "Vygenerovat token",
+      "generateTokenBtn": "Vygenerovat token",
+      "restartRacelab": "RESTARTOVAT RaceLab",
+      "setAccessTokenHere": "zde nastav přístupový token",
+      "setChannelNameHere": "nastav název kanálu (vše malými písmeny)",
+      "title": "Pokyny pro získání přístupového tokenu"
+    },
+    "twitchAccessTokenInput": "Twitch přístupový token",
+    "twitchChannelNameInput": "Název Twitch kanálu"
+  },
+  "tabs": {
+    "appSettings": "Nastavení aplikace",
+    "friends": "Přátelé",
+    "keyAndButtonBindings": "klávesy a tlačítka",
+    "streaming": "Streamování"
+  },
+  "driverTagsPage": {
+    "savedDriversTitle": "moji uložení jezdci",
+    "lockedFeatureNotificationText": "Free uživatelé mohou uložit až 5 jezdců. Pokud chceš uložit více jezdců, staň se Pro členem.",
+    "youHaventSavedAnyDriversText": "Vypadá to, že sis ještě neuložil žádné jezdce.",
+    "clickToLearnHowToGetStarted": "Klikni na tlačítko níže a zjisti, jak s touto funkcí začít...",
+    "recentlySeenDriversTitle": "nedávno viděno",
+    "haventRacedWithAnyoneRecently": "Vypadá to, že jsi nedávno s nikým nezávodil.",
+    "whenYouJoinAllDriversWillAppear": "Až se připojíš do session, v tomto seznamu se objeví všichni jezdci.",
+    "startTypingToFilter": "začni psát pro filtrování…",
+    "cannotAddMoreDrivers": "Ve free členství nemůžeš přidat víc jezdců",
+    "refreshListButtonLabel": "Obnovit seznam",
+    "addDriverButtonLabel": "přidat jezdce",
+    "deleteButtonLabel": "smazat",
+    "cancelButtonLabel": "zrušit",
+    "editButtonLabel": "upravit",
+    "saveButtonLabel": "uložit",
+    "deleteNoteWarningMessage": "Opravdu chceš smazat tuto poznámku? Po smazání ji nelze obnovit",
+    "deleteDriverWarningMessage": "Opravdu chceš smazat tohoto jezdce? Po smazání ho nelze obnovit",
+    "notesSectionLabel": "Poznámky",
+    "gettingStartedButtonLabel": "začít s uloženými jezdci"
+  },
+  "vrSettingsPage": {
+    "settings": "Nastavení",
+    "reset": "Resetovat konfiguraci VR",
+    "resetAll": "Resetovat vše",
+    "title": "Nastavení VR",
+    "download": "Stáhnout",
+    "subText": "Nakonfiguruj overlays zobrazené ve tvém VR headsetu.",
+    "notInstalled": "<strong>RacelabVR</strong> není nainstalovaný. Jde o samostatnou aplikaci potřebnou pro zapnutí VR funkcí.",
+    "overlaysX": "Overlays {{name}}",
+    "overlays": "Overlays",
+    "setX": "Set {{name}}",
+    "tab": {
+      "advancedSettings": "Pokročilá nastavení",
+      "keyBindings": "Key Bindings"
+    },
+    "createNewSet": "Vytvořit nový Set",
+    "selectOverlay": "Vybrat overlay",
+    "duplicateSet": "Duplikovat Set",
+    "advancedSettings": {
+      "welcomeOverlayTitle": "Zobrazit uvítací overlay",
+      "welcomeOverlayDescription": "Zobrazí uvítací overlay při startu VR. Po několika sekundách automaticky zmizí. Pomáhá novým uživatelům potvrdit, že RacelabVR běží, zvlášť pokud overlays nejsou na začátku vidět.",
+      "performanceAndScaling": "Výkon a škálování",
+      "fpsLimit": "FPS limit",
+      "worldLockedPositionsTitle": "Použít World Locked Positions (OpenXR)",
+      "worldLockedPositionsDescription": "Tato vlastnost je ve výchozím stavu true. Nastavení na false slouží jako workaround pro Varjo Base v4.4 a vyšší, kde je bug způsobující, že se world-locked overlays zobrazují na špatné pozici nebo vůbec.\n\nPři nastavení na false bude OpenXR API vrstva každý frame převádět world-relative pozice na head-relative pozice a odesílat overlays jako head-locked.",
+      "fpsLimitDescription": "Limituje FPS vykreslování overlay. Neovlivňuje FPS hry.",
+      "mouse": "Myš",
+      "resolutionScale": "Rozlišení",
+      "resolutionScaleDescription": "Ovládá faktor škálování rozlišení overlay. Hodnota 1 znamená bez škálování. Zvýšení této hodnoty škáluje šířku i výšku, čímž se kvadraticky zvyšuje celkový počet pixelů — což výrazně zvyšuje využití VRAM. Zvyšování této hodnoty nad 1 je užitečné hlavně pro uživatele Varjo headsetů, protože Varjo provádí škálování overlays nekvalitně. Na ostatních headsetech může zvýšení této hodnoty zlepšit ostrost textu a hran, ale obecně se kvůli vysokému využití VRAM nedoporučuje.",
+      "invertYAxis": "Otočit osu Y",
+      "positionSensitivity": "Citlivost pozice",
+      "enableOpenXRDescription": "Zapnout podporu OpenXR",
+      "invertYAxisDescription": "Otočit osu Y pro ovládání myší (pozicování overlays)",
+      "positionSensitivityDescription": "Citlivost myši pro pozicování overlays",
+      "rotationSensitivity": "Citlivost rotace",
+      "rotationSensitivityDescription": "Citlivost myši pro rotaci overlays",
+      "mouseWheelDelta": "Krok kolečka myši",
+      "mouseWheelDeltaDescription": "Citlivost vstupu z kolečka myši (úprava průhlednosti)",
+      "enableOpenXR": "Zapnout OpenXR"
+    },
+    "typeToFilter": "filtrovat psaním…",
+    "disable": "Vypnout",
+    "delete": "Smazat",
+    "enable": "Zapnout",
+    "gazeBasedTransparency": "Průhlednost podle pohledu",
+    "edit": "Upravit",
+    "gazeBasedTransparencySettings": {
+      "start": "Start",
+      "end": "Konec",
+      "title": "Vzdálenost Start/Konec [m]",
+      "minimumOpacity": "Minimální průhlednost",
+      "description": "Overlays se stávají průhlednějšími, když se díváš dál od nich. Nastav, ve které vzdálenosti to začíná a končí. Průhlednost se interpoluje mezi start a end body a v end vzdálenosti dosáhne minimální alfa. Vzdálenost je míra, jak daleko je overlay mimo střed tvého pohledu, promítnutá ve 3D prostoru.",
+      "minimumOpacityDescription": "Nastavuje, jak průhledné jsou overlays při plném zeslabení podle vzdálenosti. 0 -> plně průhledné (neviditelné)."
+    },
+    "emptyDescription": "Zatím nebyly přidány žádné overlays.",
+    "addSample": "Přidat ukázku",
+    "empty": "Prázdné",
+    "overlaySetActive": "Tento Set je <strong>aktivní</strong>",
+    "overlaySetsDescription": "Vytvoř více overlay setů a snadno mezi nimi přepínej i během závodu. Aktivuj je zde nebo pomocí <strong className=\"text-white/80\">key bindings</strong>.",
+    "activate": "Aktivovat",
+    "disabled": "vypnuto",
+    "overlaySets": "Overlay Sets",
+    "autoStartVr": {
+      "title": "Auto Start VR",
+      "description": "Automaticky spustí VR aplikaci při startu Racelabu. Znamená to, že budeš mít automaticky všechny dříve nastavené overlays v VR headsetu, aniž bys musel manuálně mačkat VR tlačítko v Racelabu."
+    },
+    "addOverlay": "Přidat overlay",
+    "gettingStartedBtnLabel": "Začínáme s VR"
+  },
+  "keyBindingsSettingsPage": {
+    "initializingDevices": "inicializace zařízení…",
+    "tabs": {
+      "overlayToggles": "Overlay přepínače",
+      "misc": "Různé",
+      "vr": "VR"
+    },
+    "title": "Key Bindings",
+    "bindings": "Bindings",
+    "subtitle": "Přiřaď důležité funkce k volantu, button boxům, klávesnici nebo jakémukoli jinému vstupnímu zařízení.",
+    "stoppedDescription": "Externí komponenta key bindings přestala běžet. Bindings nebudou fungovat, dokud ji nerestartuješ.",
+    "resetAll": "Resetovat vše",
+    "stoppedTitle": "Pozor:",
+    "devices": "Zařízení",
+    "noInputDevicesFound": "Žádná vstupní zařízení nenalezena. K dispozici jsou jen klávesové zkratky.",
+    "noDevices": "Žádná zařízení",
+    "searchPlaceholder": "hledat…",
+    "restart": "Restartovat"
+  },
+  "raceevents": {
+    "title": "Race Events",
+    "enable": {
+      "title": "Zapnout Race Events",
+      "text": "Zapne nebo vypne funkci Race Events. Pokud je vypnutá, okno bude skryto a všechno zpracování na pozadí se zastaví."
+    },
+    "subText": "Nakonfiguruj základní nastavení",
+    "position": "Pozice",
+    "gettingStartedBtnLabel": "Začínáme",
+    "autoOpen": {
+      "text": "Otevírá okno Race Events, když jsi v režimu pozorovatele, a zavírá ho, když jezdíš.",
+      "title": "Auto otevření a zavření"
+    },
+    "welcomeDialog": {
+      "title": "Zobrazit uvítací dialog",
+      "text": "Při dalším otevření okna Race Events se znovu zobrazí uvítací dialog."
+    },
+    "size": "Velikost",
+    "windowPosition": {
+      "title": "Pozice okna"
+    },
+    "resetPosition": "Resetovat"
+  },
+  "gamebox": {
+    "folderDoesNotExist": "Složka neexistuje",
+    "couldNotFindGameFolder": "Nelze najít složku hry",
+    "error": "Chyba",
+    "gameNotDetected": "Hra nedetekována",
+    "setupComplete": "nastavení dokončeno",
+    "instructions": "Pokyny",
+    "setupIncomplete": "nastavení nedokončeno",
+    "gameRequiresManualSetup": "Hra vyžaduje manuální nastavení"
+  },
+  "gameSetupSettingsPage": {
+    "help": "Pomoc",
+    "title": "Nastavení hry",
+    "subText": "Nakonfiguruj hry, aby Racelab mohl přijímat data a zobrazovat overlays"
+  },
+  "configureButton": {
+    "documentation": "Dokumentace",
+    "openFolder": "Otevřít složku",
+    "recheck": "Znovu zkontrolovat konfiguraci",
+    "configure": "Konfigurovat"
+  },
+  "checkTag": {
+    "tooltip": "Manuální krok. Racelab nemůže automaticky detekovat stav tohoto kroku. Klikni na tag pro více informací. Po dokončení ho můžeš ignorovat."
+  },
+  "toolsManagerSettingsPage": {
+    "title": "Správce nástrojů",
+    "subText": "Nech RaceLab, aby se za tebe postaral o spouštění a zavírání nástrojů třetích stran.",
+    "readGuide": "Přečíst návod",
+    "quickAdd": {
+      "label": "detekované nástroje - rychlé přidání"
+    },
+    "apps": {
+      "label": "aplikace ({{count}})",
+      "description": "Aplikace v tomto seznamu spouští a zavírá RaceLab podle plánu, který nastavíš.",
+      "addBtn": "Přidat",
+      "emptyTitle": "Zatím nejsou nastaveny žádné aplikace",
+      "emptyDescription": "Klikni na \"Přidat\" pro manuální přidání, nebo použij rychlé přidání výše, pokud byly nějaké nástroje detekovány.",
+      "freeLimitNotice": "{{count}} / {{limit}} ve verzi Free.",
+      "freeLimitTooltip": "Uživatelé Free mohou nakonfigurovat až {{limit}} aplikací. Přejdi na Pro pro neomezený počet.",
+      "upgradeForUnlimited": "Přejít na Pro pro neomezený počet"
+    },
+    "closeWhileDriving": {
+      "label": "zavřít při jízdě ({{count}})",
+      "description": "Aplikace v tomto seznamu se automaticky zavřou, jakmile se spustí jakýkoli sim.",
+      "addBtn": "Přidat",
+      "emptyTitle": "Zatím nejsou nastaveny žádné aplikace k zavření při jízdě",
+      "emptyDescription": "Užitečné pro aplikace, které by neměly běžet, když je sim spuštěný."
+    },
+    "card": {
+      "statusRunning": "Běží",
+      "statusStopped": "Zastaveno",
+      "statusNotRunning": "Neběží",
+      "triggerLabel": "Spouštěč",
+      "triggerCloseOnSim": "Zavřít při spuštění jakéhokoli simu",
+      "startLabel": "Start",
+      "stopLabel": "Stop",
+      "simsLabel": "Simy",
+      "instancesCount": "{{count}} instancí",
+      "actionStart": "Spustit",
+      "actionStop": "Zastavit",
+      "actionCloseNow": "Zavřít nyní",
+      "actionNotRunning": "Neběží",
+      "actionEdit": "Upravit",
+      "actionDelete": "Smazat",
+      "actionDrag": "Přetáhni pro změnu pořadí",
+      "delayBefore": "před spuštěním",
+      "delayAfter": "po spuštění",
+      "delayTooltip": "Prodlevy automatického spuštění nastavené pro tuto aplikaci"
+    },
+    "editDialog": {
+      "addTitle": "přidat aplikaci",
+      "editTitle": "upravit aplikaci",
+      "tabGeneral": "Obecné",
+      "tabAdvanced": "Pokročilé",
+      "name": "Název",
+      "namePlaceholder": "Název nástroje",
+      "enabled": "Zapnuto",
+      "executablePath": "Cesta ke spustitelnému souboru",
+      "executablePathPlaceholder": "Cesta ke spustitelnému souboru",
+      "btnBrowse": "Procházet",
+      "btnFromRunning": "Z běžících...",
+      "autoStart": "Auto spuštění",
+      "autoStop": "Auto zastavení",
+      "simFilter": "Filtr simů (prázdné = všechny simy)",
+      "cancel": "Zrušit",
+      "save": "Uložit",
+      "arguments": "Argumenty",
+      "argumentsPlaceholder": "Argumenty příkazové řádky (volitelné)",
+      "workingDirectory": "Pracovní adresář",
+      "workingDirectoryPlaceholder": "Ponech prázdné pro použití adresáře spustitelného souboru",
+      "terminationMode": "Režim ukončení",
+      "terminationModeHelp": "Doporučujeme Graceful, protože umožňuje nástroji se čistě ukončit. Pokud nástroj nereaguje, Force a Force by name udělají svou práci.",
+      "sendCloseTwice": "Poslat signál zavření dvakrát",
+      "sendCloseTwiceHelp": "Některé nástroje se při prvním signálu zavření jen minimalizují do tray. Zapni toto, aby se po prodlevě poslal druhý signál zavření.",
+      "secondCloseDelay": "Prodleva před druhým zavřením (sekundy)",
+      "autoMinimize": "Auto-minimalizovat okno",
+      "autoMinimizeHelp": "Minimalizuje okno nástroje po jeho otevření.",
+      "autoMinimizeDelay": "Prodleva minimalizace (sekundy)",
+      "stopFlash": "Zastavit blikání v hlavním panelu",
+      "stopFlashHelp": "Vymaže blikání v hlavním panelu po minimalizaci.",
+      "stopFlashDelay": "Prodleva zastavení blikání (sekundy)",
+      "preStartDelay": "Prodleva před spuštěním (ms)",
+      "preStartDelayHelp": "Před spuštěním aplikace počkat tuto dobu. Užitečné, pokud závisí na něčem, co se musí spustit dřív.",
+      "postStartDelay": "Prodleva po spuštění (ms)",
+      "postStartDelayHelp": "Po spuštění počkat tuto dobu, než se spustí další aplikace. Užitečné pro nástroje, které potřebují chvíli na inicializaci.",
+      "protectedError": "RaceLab nemůže spravovat sám sebe - vyber jinou aplikaci."
+    },
+    "closeDialog": {
+      "addTitle": "přidat aplikaci k zavření při jízdě",
+      "editTitle": "upravit aplikaci k zavření při jízdě",
+      "description": "Tato aplikace se automaticky zavře, jakmile se spustí jakýkoli sim.",
+      "namePlaceholder": "Název aplikace",
+      "appToClose": "Aplikace k zavření",
+      "appToClosePlaceholder": "Cesta ke spustitelnému souboru nebo jen MyApp.exe",
+      "appToCloseHelp": "Hledá se podle názvu image. Plná cesta není potřeba.",
+      "terminationModeHelp": "Doporučujeme Graceful. Použij Force nebo Force by name, pokud aplikace nereaguje.",
+      "protectedError": "RaceLab nemůže zavřít sám sebe - vyber jinou aplikaci."
+    },
+    "startupMode": {
+      "manual": "Manuálně",
+      "withRacelab": "S RaceLabem",
+      "withSim": "Se simem"
+    },
+    "shutdownMode": {
+      "manual": "Manuálně (nechat běžet)",
+      "withRacelab": "S RaceLabem",
+      "withSim": "Se simem"
+    },
+    "terminationMode": {
+      "graceful": "Graceful (signál procesu)",
+      "forceTree": "Force",
+      "forceByName": "Force by name"
+    },
+    "picker": {
+      "title": "vyber běžící proces",
+      "searchPlaceholder": "Hledat podle názvu nebo cesty...",
+      "loading": "Načítání procesů...",
+      "loadError": "Nepodařilo se vypsat procesy: {{error}}",
+      "noMatches": "Žádné odpovídající procesy.",
+      "instancesCount": "{{count}} instancí",
+      "pidLabel": "pid {{pid}}",
+      "pathNotAccessible": "Cesta nedostupná (systémový proces)",
+      "showSystemProcesses": "Zobrazit systémové procesy (bez cesty)",
+      "filteredCount": "{{filtered}} z {{total}}",
+      "cancel": "Zrušit"
+    }
+  }
+}

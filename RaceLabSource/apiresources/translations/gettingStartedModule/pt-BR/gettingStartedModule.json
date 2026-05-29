@@ -1,0 +1,87 @@
+{
+    "drivertags": {
+        "section1Title": "acompanhe seus adversários",
+        "section1Content": "O novo recurso Driver Tags permite marcar seus adversários para reconhecimento rápido e fácil. Talvez você tenha encontrado um piloto agressivo com uma conexão ruim e queira se lembrar disso caso o encontre novamente — ou talvez tenha tido uma batalha incrível com alguém e queira marcá-lo como piloto limpo ou até como amigo. Agora você pode — e verá essas tags nas suas sobreposições conforme as atualizações chegam, começando pelas classificações.",
+        "section2Title": "como adicionar pilotos",
+        "section2Content": "Cada vez que você entra em uma sessão, os pilotos com quem você competiu aparecem na lista de \"vistos recentemente\". Clicar em \"Adicionar piloto\" salva esse piloto em \"Meus pilotos salvos\", onde você pode adicioná-lo com tags e anotações.",
+        "section2HighlightedMsg": "As tags que você atribuir são armazenadas localmente e não serão compartilhadas com ninguém — a menos que você esteja transmitindo!",
+        "section3Title": "como gerenciar seus pilotos marcados",
+        "section3Content": "Depois que os pilotos estiverem na sua lista de \"pilotos salvos\", você pode adicionar quantas tags quiser. Essas tags aparecerão nas suas sobreposições para que você identifique facilmente esses pilotos. Você também pode adicionar notas de texto a qualquer piloto para registrar informações específicas ou incidentes."
+    },
+    "statbot": {
+        "section1Title": "construa uma conexão",
+        "section1Content": "Desenvolvido especialmente para streamers, o novo recurso StatBot permite que seu público se sinta ainda mais conectado a você. Eles podem digitar uma série de perguntas predefinidas no seu chat e o StatBot as responderá com estatísticas em tempo real — e suas respostas podem variar do seu percentual de pódios até seu nível de combustível atual e temperatura da pista.",
+        "section1HighlightedMsg": "você precisará garantir que sua conta da Twitch esteja vinculada para que esse recurso funcione",
+        "section2Title": "personalize seu statbot",
+        "section2Content": "Ao criar o StatBot, nosso objetivo foi dar a você o máximo de controle possível; por isso você pode personalizar tudo que ele faz. Você pode ativar e desativar comandos individuais específicos, e pode até restringir certos comandos para estarem disponíveis apenas para seus inscritos da Twitch."
+    },
+    "vrintegration": {
+        "featureName": "Começando com VR",
+        "videoTitle": "Visão geral em vídeo",
+        "welcome": {
+            "content": "O Racelab VR traz suas sobreposições de sim racing para a realidade virtual com o melhor desempenho, interação mais suave e compatibilidade total com headsets. Essa integração garante que suas sobreposições se sintam naturais e responsivas, mantendo o impacto no sistema o mais baixo possível.",
+            "title": "Bem-vindo ao Racelab VR!"
+        },
+        "overlaysets": {
+            "item1": "Crie múltiplos conjuntos de sobreposição",
+            "title": "Conjuntos de sobreposição",
+            "content1": "Os Conjuntos de sobreposição permitem criar diferentes configurações de sobreposições para diversos cenários.",
+            "item2": "Posicione as sobreposições no VR exatamente onde quiser.",
+            "item3": "Alterne rapidamente entre conjuntos usando um atalho de tecla.",
+            "content2": "Isso dá a você a flexibilidade de adaptar suas sobreposições a qualquer situação de corrida instantaneamente."
+        },
+        "compability": {
+            "title": "Compatibilidade",
+            "content": "Plataformas suportadas: OpenXR, OpenVR e OpenComposite são suportados.",
+            "btnlabel": "Saiba mais"
+        },
+        "moreinfo": {
+            "content": "Visite nossa documentação para mais detalhes, incluindo instalação, uso, configurações avançadas e mais.",
+            "title": "Mais informações",
+            "btnlabel": "Visitar documentação"
+        }
+    },
+    "raceevents": {
+        "featureName": "Race Events",
+        "section1": {
+            "title": "Revise momentos-chave",
+            "p1": "Use a janela complementar Race Events para ir diretamente aos momentos importantes da sua sessão — sem mais precisar percorrer replays.",
+            "p2": "Mova/redimensione a janela conforme sua preferência; ela lembrará sua posição e tamanho."
+        },
+        "section2": {
+            "title": "Aba: Adversários",
+            "content": "Selecione um ou mais pilotos para exibir os eventos deles ao lado dos seus, facilitando ver como estão se saindo."
+        },
+        "section4": {
+            "content": "Viu alguém consistentemente mais rápido? Selecione-o no Lap Spy para revisar instantaneamente a volta mais rápida dele e descobrir onde ganhou tempo.",
+            "title": "Aba: Lap Spy"
+        },
+        "section3": {
+            "title": "Aba: Classificações",
+            "content": "Navegue até o ponto de vista de qualquer piloto diretamente na lista de classificações para entender batalhas, mudanças de ritmo e evolução da corrida."
+        },
+        "section5": {
+            "title": "Marcador de revisão",
+            "content": "Pressione o atalho 'Marcador de revisão' enquanto dirige para criar um marcador de evento personalizado e revisitar aquele momento rapidamente após a corrida."
+        }
+    },
+    "gamesetup": {
+        "featureName": "Configuração do jogo",
+        "section1": {
+            "title": "Visão geral",
+            "content": "Para a maioria dos jogos suportados, o Racelab pode configurar automaticamente a conexão entre o jogo e o Racelab."
+        },
+        "section2": {
+            "title": "LMU e rFactor2",
+            "content": "Para rFactor2 e LMU, o Racelab precisa saber a pasta de instalação para concluir a configuração. Como ambos os títulos são exclusivos do Steam, a detecção automática geralmente funciona bem. Uma substituição manual não está disponível. Note que, se você fez alterações recentes na sua biblioteca Steam (instalou o jogo), pode ser necessário reiniciar o Steam para atualizar os manifestos e permitir que o Racelab detecte a pasta de instalação corretamente."
+        },
+        "section3": {
+            "content": "Se o seu jogo Steam está instalado e aparece como instalado no Steam, mas não é detectado aqui, tente reiniciar o Steam. Às vezes os manifestos ou caches do Steam não são atualizados corretamente e uma reinicialização do Steam resolve o problema.",
+            "title": "Jogo instalado mas não detectado"
+        },
+        "section4": {
+            "title": "Configuração manual",
+            "content": "Se preferir que o Racelab não configure seu jogo automaticamente, você sempre pode concluir a configuração manualmente. Siga os guias em <link /> para configurar seus jogos. Você ainda pode vir aqui e verificar se sua configuração está correta."
+        }
+    }
+}

@@ -1,0 +1,147 @@
+{
+  "standingsTab": {
+    "title": "Clasament",
+    "subtitle": "Sari direct la POV-ul altor piloți"
+  },
+  "standingsTable": {
+    "pov": "POV",
+    "p": "P",
+    "fastestLap": "Tur Rapid",
+    "driver": "Pilot"
+  },
+  "lapSpyTable": {
+    "driver": "Pilot",
+    "best5Laps": "Cele mai bune 5 tururi",
+    "laps": "Tururi",
+    "fastestLap": "Tur Rapid",
+    "lastLap": "Ultimul tur",
+    "last5Avg": "Medie ult. 5",
+    "lap": "Tur",
+    "lapTime": "Timp/Tur",
+    "deltaToBest": "Delta față de best"
+  },
+  "lapSpyTab": {
+    "title": "Spion Tur",
+    "subtitle": "Revizuiește tururile altora"
+  },
+  "eventsTable": {
+    "observingYourself": {
+      "line1": "Te observi pe tine însuți.",
+      "detail": "Vezi evenimentele tale în fila <link>Personal</link>."
+    },
+    "events": "Evenimente",
+    "startRacing": "Începe să concurezi",
+    "minor": "minor",
+    "majorCrash": "major (accident?)",
+    "orAdjustFilterIn": "sau ajustează filtrul în",
+    "overtakes": "depășiri",
+    "flag": "Steag:",
+    "unknownDriver": "Pilot necunoscut",
+    "settings": "Setări",
+    "selectDriverMessage": "Te rugăm <span>selectează un pilot</span> pentru a-i vedea evenimentele.",
+    "noEventsFound": "Nu s-au găsit evenimente.",
+    "offTrack": "În afara pistei",
+    "reviewMark": "Review Mark",
+    "incidentPoints": "Puncte incident",
+    "incident": "Incident",
+    "position": "Poziție:",
+    "radio": "radio",
+    "finishedBestLap": "Tur rapid finalizat",
+    "pit": "Boxe",
+    "entered": "intrat",
+    "exited": "ieșit",
+    "slowDown": "Încetinire",
+    "lap": "Tur"
+  },
+  "raceEventsOverlay": {
+    "personal": "Personal",
+    "lapSpy": "Spion Tur",
+    "opponents": "Oponenți",
+    "referenceCar": "Mașină referință",
+    "standings": "Clasament"
+  },
+  "welcomeDialog": {
+    "ok": "OK",
+    "disableFeature": "Dezactivează funcția",
+    "title": "Bun venit la Race Events!",
+    "moveResizeMessage": "<b1>Mută/Redimensionează</b1> această fereastră după bunul plac; va <b2>reține</b2> dimensiunea și poziția.",
+    "reviewMarks": "<b>Review Marks:</b> Vrei să îți amintești un moment specific din cursă pentru a-l revizui mai târziu? Mergi la <button>Key Bindings</button> și creează un bind pentru <b2>Create Review Mark</b2>.",
+    "intro": "Această fereastră te ajută să găsești momentele cheie ale sesiunii. Se poate deschide/închide automat când intri/ieși din cockpit.",
+    "disableAutoOpen": "<b>Dezactivează deschiderea automată:</b> Preferi să o deschizi/închizia manual? Setează un key binding în <button>Key Bindings</button> pentru a deschide această fereastră.",
+    "autoOpenClose": "Deschide/Închide automat <span>această fereastră la intrarea/ieșirea din cockpit</span>",
+    "settings": "Setări"
+  },
+  "driverSelect": {
+    "selectAll": "Selectează tot",
+    "placeholder": "Alege pilot"
+  },
+  "statusBar": {
+    "sessionTime": "Timp sesiune",
+    "autoScroll": "Defilare automată",
+    "autoScrollTooltip": "Defilează automat în jos când sunt adăugate evenimente noi",
+    "selectDriver": "Alege pilot",
+    "seekLeadTimeTooltip": "Cu câte secunde înainte de eveniment să înceapă redarea",
+    "selectSubjectDriverTooltip": "La navigarea spre un eveniment, selectează automat pilotul subiect al evenimentului",
+    "replayerTime": "Timp replayer"
+  },
+  "settingsDrawer": {
+    "autoOpenClose": "Deschide/închide automat",
+    "autoOpenCloseDescription": "Deschide/închide automat fereastra Race Events când intri/ieși din cockpit și replayer-ul este afișat. Implicit <b>activ</b>.",
+    "invertTableDescription": "Afișează cele mai noi evenimente în partea de sus.",
+    "autoOpenCloseHint": "<b>Indiciu:</b> Folosește Key Bindings pentru a deschide/închide manual.",
+    "selectEventTypesDescription": "Selectează tipurile de evenimente pe care vrei să le vezi",
+    "autoOpen": "Deschidere automată",
+    "invertTable": "Inversează tabelul",
+    "filter": "Filtru",
+    "general": "General"
+  },
+  "carClassSelect": {
+    "placeholder": "Alege clasa mașinii"
+  },
+  "eventDescriptions": {
+    "incident": {
+      "title": "Incident",
+      "description": "Afișează când au loc incidente, fie că e vorba de un accident sau o eroare mai mică."
+    },
+    "position": {
+      "title": "Poziție",
+      "description": "Afișează când se schimbă poziția ta în cursă"
+    },
+    "radio": {
+      "description": "Afișează când piloții transmit pe radio",
+      "title": "Radio"
+    },
+    "incidentPoints": {
+      "description": "Afișează când contorul de incidente crește",
+      "title": "Puncte incident"
+    },
+    "overtake": {
+      "description": "Afișează când depășești sau ești depășit de un alt pilot",
+      "title": "Depășire"
+    },
+    "offTrack": {
+      "title": "În afara pistei",
+      "description": "Afișează când ieși de pe pistă (nu neapărat un incident)"
+    },
+    "personalFastestLap": {
+      "title": "Tur rapid personal",
+      "description": "Afișează când stabilești un nou tur rapid personal în sesiune"
+    },
+    "flag": {
+      "title": "Steag",
+      "description": "Afișează schimbările de steag în timpul sesiunii"
+    },
+    "reviewMark": {
+      "title": "Review Mark",
+      "description": "Marker manual pe care îl poți crea în timpul cursei folosind un key binding"
+    },
+    "pitEntry": {
+      "title": "Intrare/Ieșire boxe",
+      "description": "Afișează când o mașină intră sau iese de la boxe"
+    },
+    "slowdown": {
+      "title": "Încetinire",
+      "description": "Afișează penalizările de încetinire emise de comisari"
+    }
+  }
+}

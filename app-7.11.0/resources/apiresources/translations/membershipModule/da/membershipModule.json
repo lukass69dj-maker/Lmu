@@ -1,0 +1,8 @@
+{
+  "manageMembership": {
+    "currentPlan": "{{name}} plan aktiv",
+    "currentPlanExpires": "Din nuværende plan udløber: {{date}}",
+    "currentPlanRenews": "Din nuværende plan fornyes: {{date}}",
+    "manageMembershipBtnLabel": "Administrer medlemskab"
+  }
+}

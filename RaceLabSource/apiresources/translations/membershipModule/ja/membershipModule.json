@@ -1,0 +1,8 @@
+{
+  "manageMembership": {
+    "currentPlan": "{{name}} プランをご利用中",
+    "currentPlanExpires": "現在ご契約中のプランが切れています: {{date}}",
+    "currentPlanRenews": "現在のプランの更新日: {{date}}",
+    "manageMembershipBtnLabel": "メンバーシップの管理"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "addSocialLoginLabel": "başka bir oturum açma yöntemi ekle",
+  "connectedSocialLoginsTitle": "bağlı sosyal girişler",
+  "linkProviderBtnLabel": "{{provider}} Bağla",
+  "logoutBtnLabel": "çıkış Yap",
+  "messages": {
+    "socialLoginLinked": "Sosyal hesabın başarıyla bağlandı.",
+    "socialLoginLinkedTitle": "Bağlandı",
+    "socialLoginUnlinkFailed": "{{provider}} bağlantısı kesilemedi. Lütfen tekrar dene.",
+    "socialLoginUnlinkFailedTitle": "Bağlantı kesme başarısız",
+    "socialLoginUnlinked": "{{provider}} hesabından bağlantısı kesildi.",
+    "socialLoginUnlinkedTitle": "Bağlantı kesildi"
+  },
+  "unlinkBtnLabel": "Bağlantıyı kes",
+  "unlinkBtnTitle": "Bu sosyal girişin bağlantısını kes",
+  "unlinkCancelBtnLabel": "İptal",
+  "unlinkConfirmBtnLabel": "Kaldır",
+  "unlinkConfirmLabel": "Bağlantı kesilsin mi?",
+  "currentLoginBadgeLabel": "Mevcut",
+  "steamNotVerifiedBadgeLabel": "Doğrulanmadı",
+  "steamNotVerifiedTooltip": "Doğrulamak için Steam ile bağla"
+}

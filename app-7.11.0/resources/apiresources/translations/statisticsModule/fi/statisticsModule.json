@@ -1,0 +1,35 @@
+{
+  "calendar": {
+    "toolip": "{{date}} - {{raceCount}} kilpailua"
+  },
+  "gainedAndLostIratingGraph": {
+    "gainedLabel": "Saatu",
+    "lostLabel": "Hävitty"
+  },
+  "goodAndBadStats": {
+    "bestCar": "paras auto",
+    "bestQualy": "paras aika-ajo",
+    "bestResult": "paras tulos",
+    "bestTrack": "paras rata",
+    "leastIncidents": "vähiten tap.",
+    "mostIncidents": "eniten tap.",
+    "mostPositionsGained": "eniten sij. saatu",
+    "mostPositionsLost": "eniten sij. menetetty",
+    "worstCar": "huonoin auto",
+    "worstQualy": "huonoin aika-ajo",
+    "worstResult": "huonoin tulos",
+    "worstTrack": "huonoin rata"
+  },
+  "iratingChartGraphTitle": "iRating",
+  "raceStats": {
+    "averageFinish": "ka. sijoitus",
+    "averageStart": "ka. lähtöruutu",
+    "poles": "paalupaikat",
+    "races": "kilpailut",
+    "top5": "top 5",
+    "win": "voitot",
+    "winPercent": "voitto%",
+    "wins": "voitot"
+  },
+  "weeklyIratingChangesGraphTitle": "viikottainen iRating-muutos"
+}

@@ -1,0 +1,66 @@
+{
+  "friendsLapTimes": {
+    "showBestLaptimesFilter": {
+      "best0": "B0",
+      "best0Tooltip": "Egy legjobb kör sem kap helyet a listán",
+      "best1": "B1",
+      "best1Tooltip": "Egy legjobb kör kap helyet a listán",
+      "best3": "B3",
+      "best3Tooltip": "Három legjobb kör kap helyet a listán",
+      "best5": "B5",
+      "best5Tooltip": "Öt legjobb kör kap helyet a listán"
+    },
+    "tableColumns": {
+      "delta": "Delta",
+      "friendsDelta": "Delta barátokhoz képest",
+      "iRating": "iRating",
+      "laptime": "Köridő",
+      "name": "Név"
+    },
+    "title": "barátok"
+  },
+  "lapTimeTypes": {
+    "qualiLaptimeAverage": "átlagos időmérős köridő",
+    "qualiLaptimeBest": "legjobb időmérős köridő",
+    "raceLaptimeAverage": "átlagos köridő versenyen",
+    "raceLaptimeBest": "legjobb köridő versenyen"
+  },
+  "paceGraph": {
+    "averagePace": "Átlagos tempó",
+    "badPace": "Rossz tempó",
+    "fastPace": "Gyors tempó",
+    "noPace": "Nincs Tempó",
+    "offPace": "Tempó alatt"
+  },
+  "raceStatsTab": {
+    "mostRacesTable": {
+      "columns": {
+        "races": "Versenyek"
+      }
+    },
+    "mostWinsTable": {
+      "columns": {
+        "irating": "iRating",
+        "name": "Név",
+        "wins": "Győzelmek"
+      }
+    },
+    "overallIncidentsTable": {
+      "columns": {
+        "incidents": "balesetek"
+      }
+    },
+    "positionsGainedTable": {
+      "columns": {
+        "gained": "Pozícióváltozás"
+      }
+    },
+    "top5HypeTable": {
+      "columns": {
+        "top5": "Top5"
+      }
+    }
+  },
+  "thisWeekIsOnlyForPro": "A hét adatainak eléréséhez Pro előfizetés szükséges.",
+  "requireProMembership": "pro előfizetés szükséges"
+}

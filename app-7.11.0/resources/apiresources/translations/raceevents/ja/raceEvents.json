@@ -1,0 +1,147 @@
+{
+    "standingsTab": {
+        "title": "スタンディング",
+        "subtitle": "他のドライバーの視点に素早くジャンプ"
+    },
+    "standingsTable": {
+        "pov": "POV",
+        "p": "P",
+        "fastestLap": "ファステストラップ",
+        "driver": "ドライバー"
+    },
+    "lapSpyTable": {
+        "driver": "ドライバー",
+        "best5Laps": "ベスト5周",
+        "laps": "周回数",
+        "fastestLap": "ファステストラップ",
+        "lastLap": "ラストラップ",
+        "last5Avg": "ラスト5周平均",
+        "lap": "ラップ",
+        "lapTime": "ラップタイム",
+        "deltaToBest": "ベストとの差"
+    },
+    "lapSpyTab": {
+        "title": "ラップスパイ",
+        "subtitle": "他のドライバーのラップを確認"
+    },
+    "eventsTable": {
+        "observingYourself": {
+            "line1": "自分自身を観戦中です。",
+            "detail": "<link>パーソナル</link>タブで自分のイベントを確認できます。"
+        },
+        "events": "イベント",
+        "startRacing": "レース開始",
+        "minor": "軽微",
+        "majorCrash": "重大（クラッシュ？）",
+        "orAdjustFilterIn": "またはフィルターを調整",
+        "overtakes": "オーバーテイク",
+        "flag": "フラッグ：",
+        "unknownDriver": "不明なドライバー",
+        "settings": "設定",
+        "selectDriverMessage": "<span>ドライバーを選択</span>してイベントを表示してください。",
+        "noEventsFound": "イベントが見つかりません。",
+        "offTrack": "コース外",
+        "reviewMark": "レビューマーク",
+        "incidentPoints": "インシデントポイント",
+        "incident": "インシデント",
+        "position": "順位：",
+        "radio": "無線",
+        "finishedBestLap": "ベストラップ達成",
+        "pit": "ピット",
+        "entered": "入った",
+        "exited": "出た",
+        "slowDown": "スローダウン",
+        "lap": "ラップ"
+    },
+    "raceEventsOverlay": {
+        "personal": "パーソナル",
+        "lapSpy": "ラップスパイ",
+        "opponents": "対戦相手",
+        "referenceCar": "リファレンスカー",
+        "standings": "スタンディング"
+    },
+    "welcomeDialog": {
+        "ok": "OK",
+        "disableFeature": "機能を無効にする",
+        "title": "レースイベントへようこそ！",
+        "moveResizeMessage": "<b1>移動/リサイズ</b1>してお好みに合わせてください。サイズと位置は<b2>記憶</b2>されます。",
+        "reviewMarks": "<b>レビューマーク：</b>レース中に特定の瞬間を後で振り返るために記録したいと思ったことはありませんか？<button>キーバインド</button>で<b2>レビューマーク作成</b2>のバインドを設定してください。",
+        "intro": "このウィンドウはセッションの重要な場面を見つけるのに役立ちます。コックピットへの乗り降りに合わせて自動的に表示/非表示が切り替わります。",
+        "disableAutoOpen": "<b>自動オープンを無効にする：</b>手動で開閉したい場合は、<button>キーバインド</button>でこのウィンドウを開くキーバインドを設定してください。",
+        "autoOpenClose": "コックピットへの<span>乗り降り時にこのウィンドウを自動で開閉</span>",
+        "settings": "設定"
+    },
+    "driverSelect": {
+        "selectAll": "すべて選択",
+        "placeholder": "ドライバーを選択"
+    },
+    "statusBar": {
+        "sessionTime": "セッション時間",
+        "autoScroll": "自動スクロール",
+        "autoScrollTooltip": "新しいイベントが追加されたとき自動的に一番下までスクロールします",
+        "selectDriver": "ドライバーを選択",
+        "seekLeadTimeTooltip": "イベントの再生を何秒前から開始するか",
+        "selectSubjectDriverTooltip": "イベントを探す際に、そのイベントの主体ドライバーを自動的に選択します",
+        "replayerTime": "リプレイヤー時間"
+    },
+    "settingsDrawer": {
+        "autoOpenClose": "自動開閉",
+        "autoOpenCloseDescription": "コックピットへの乗り降りとリプレイヤー表示時にレースイベントウィンドウを自動で開閉します。デフォルトは<b>オン</b>です。",
+        "invertTableDescription": "最新のイベントを上部に表示します。",
+        "autoOpenCloseHint": "<b>ヒント：</b>手動で開閉するにはキーバインドを使用してください。",
+        "selectEventTypesDescription": "表示したいイベントの種類を選択",
+        "autoOpen": "自動オープン",
+        "invertTable": "テーブルを反転",
+        "filter": "フィルター",
+        "general": "全般"
+    },
+    "carClassSelect": {
+        "placeholder": "カークラスを選択"
+    },
+    "eventDescriptions": {
+        "incident": {
+            "title": "インシデント",
+            "description": "クラッシュや小さなミスなど、インシデントが発生したときに表示されます。"
+        },
+        "position": {
+            "title": "順位",
+            "description": "レースの順位が変わったときに表示されます"
+        },
+        "radio": {
+            "description": "ドライバーが無線で交信しているときに表示されます",
+            "title": "無線"
+        },
+        "incidentPoints": {
+            "description": "インシデントカウンターが増加したときに表示されます",
+            "title": "インシデントポイント"
+        },
+        "overtake": {
+            "description": "他のドライバーを追い越したり追い越されたりしたときに表示されます",
+            "title": "オーバーテイク"
+        },
+        "offTrack": {
+            "title": "コース外",
+            "description": "コースを外れたときに表示されます（必ずしもインシデントではありません）"
+        },
+        "personalFastestLap": {
+            "title": "自己ファステストラップ",
+            "description": "セッション内で新たな自己ファステストラップを記録したときに表示されます"
+        },
+        "flag": {
+            "title": "フラッグ",
+            "description": "セッション中のフラッグの変化を表示します"
+        },
+        "reviewMark": {
+            "title": "レビューマーク",
+            "description": "レース中にキーバインドを使って作成できる手動マーカー"
+        },
+        "pitEntry": {
+            "title": "ピット入退場",
+            "description": "車がピットに入るか出るときに表示されます"
+        },
+        "slowdown": {
+            "title": "スローダウン",
+            "description": "スチュワードによるスローダウンペナルティを表示します"
+        }
+    }
+}

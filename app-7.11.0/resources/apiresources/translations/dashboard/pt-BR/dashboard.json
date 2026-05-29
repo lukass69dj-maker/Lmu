@@ -1,0 +1,15 @@
+{
+  "gopromodule": {
+    "content": "Adquira mais funcionalidades e customizações com uma assinatura pro. Você também vai estar apoiando a equipe para trazer mais funcionalidades à aplicação.",
+    "title": "apoie o aplicativo, adquira o pro!"
+  },
+  "rlroadmap": {
+    "title": "roteiro do racelab",
+    "description": "Envie seus comentários e ideias de recursos! Envolva-se em nosso roteiro de desenvolvimento."
+  },
+  "giftmembership": {
+    "title": "Presenteie uma assinatura racelab",
+    "description": "Presenteie 3 meses, 6 meses ou 1 ano para qualquer amigo com nosso novo recurso de presente",
+    "giftButtonLabel": "presentear assinatura"
+  }
+}

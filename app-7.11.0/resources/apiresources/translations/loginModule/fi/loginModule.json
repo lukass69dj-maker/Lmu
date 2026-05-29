@@ -1,0 +1,24 @@
+{
+  "cantSignIn": "ongelmia kirjautumisessa?",
+  "clickHere": "Paina tästä",
+  "errors": {
+    "severNotRunning": {
+      "hint1": "Ajoittain viruksentorjuntaohjelmistot voivat estää ohjelman käynnistymisen. Asetathan RaceLabin viruksentorjuntaohjelmiston sallittujen listalle. Virustorjunnoissa saattaa olla myös \"live-suojaus\" -toiminnallisuus, jossa ohjelman voi myös estää. Varmistathan, että sallit RaceLabin myös siellä.",
+      "hint2": "RaceLab käyttää porttia {{number}}, joka on tarpeellinen ohjelman toiminnan kannalta. Joskus muut ohjelmat voivat käyttää samaa porttia, joka on ristiriidassa RaceLabin kanssa, kun yrität käynnistää sitä.",
+      "hint3": "Miten tarkistaa onko portti {{number}} käytössä? Avaa \"Resurssienhallinta\" Windowsissa, mene \"Verkot\"-välilehdelle ja valitse \"kuunnellut portit\"-osio. Käy lista läpi ja tarkista on portti {{number}} siellä, ja että mikä ohjelma sitä käyttää.",
+      "info": "RaceLab ei voinut käynnistyä",
+      "restartAfterDone": "Käynnistäthän RaceLabin uudestaan muutosten jälkeen nähdäksesi korjaantuiko ongelma",
+      "subInfo": "Teethän seuraavat kohdat"
+    }
+  },
+  "linkLabel": "linkki",
+  "signInBtnLabel": "kirjaudu sisään",
+  "troubleShootSteps": {
+    "info": "Yritä seuraavaa ongelman ratkaisemiseksi:",
+    "step1": "varmista ettei sinulla ole käytössä ohjelmia, jotka käyttävät porttia <strong>{{port}}</strong>. Jos et tiedä miten tarkistaa tämä, katso seuraavaa ohjeistusta:",
+    "step2": "varmista, että sinulla on chrome asennettuna",
+    "step3": "lataa uusin versio racelab.app -sivustolta:",
+    "step4": "jos ongelma ei ratkea, ota meihin suoraan yhteyttä discord-kanavallamme:",
+    "stepsCompletedBtnLabel": "vaiheet suoritettu"
+  }
+}

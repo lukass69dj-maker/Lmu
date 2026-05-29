@@ -1,0 +1,66 @@
+{
+  "friendsLapTimes": {
+    "showBestLaptimesFilter": {
+      "best0": "B0",
+      "best0Tooltip": "ベストラップタイムをリストに含めない",
+      "best1": "B1",
+      "best1Tooltip": "1ベストラップタイムをリストに追加",
+      "best3": "B3",
+      "best3Tooltip": "3ベストラップタイムをリストに追加",
+      "best5": "B5",
+      "best5Tooltip": "5ベストラップタイムをリストに追加"
+    },
+    "tableColumns": {
+      "delta": "差",
+      "friendsDelta": "フレンドとの差",
+      "iRating": "iRating",
+      "laptime": "ラップタイム",
+      "name": "名前"
+    },
+    "title": "フレンド"
+  },
+  "lapTimeTypes": {
+    "qualiLaptimeAverage": "平均予選ラップタイム",
+    "qualiLaptimeBest": "予選ベストラップタイム",
+    "raceLaptimeAverage": "平均レースラップタイム",
+    "raceLaptimeBest": "レースベストラップタイム"
+  },
+  "paceGraph": {
+    "averagePace": "平均ペース",
+    "badPace": "遅いペース",
+    "fastPace": "速いペース",
+    "noPace": "悪いペース",
+    "offPace": "ペースが遅い"
+  },
+  "raceStatsTab": {
+    "mostRacesTable": {
+      "columns": {
+        "races": "レース"
+      }
+    },
+    "mostWinsTable": {
+      "columns": {
+        "irating": "iRating",
+        "name": "名前",
+        "wins": "勝利"
+      }
+    },
+    "overallIncidentsTable": {
+      "columns": {
+        "incidents": "インシデント"
+      }
+    },
+    "positionsGainedTable": {
+      "columns": {
+        "gained": "増減"
+      }
+    },
+    "top5HypeTable": {
+      "columns": {
+        "top5": "トップ5"
+      }
+    }
+  },
+  "thisWeekIsOnlyForPro": "今週のデータはProアカウントが必要です。",
+  "requireProMembership": "プロメンバーシップが必要です"
+}

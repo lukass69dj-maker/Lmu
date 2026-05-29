@@ -1,0 +1,35 @@
+{
+  "calendar": {
+    "toolip": "{{date}} - {{raceCount}} レース数"
+  },
+  "gainedAndLostIratingGraph": {
+    "gainedLabel": "獲得",
+    "lostLabel": "喪失"
+  },
+  "goodAndBadStats": {
+    "bestCar": "ベスト車種",
+    "bestQualy": "ベスト予選",
+    "bestResult": "ベストリザルト",
+    "bestTrack": "ベストサーキット",
+    "leastIncidents": "最小インシデント",
+    "mostIncidents": "最大インシデント",
+    "mostPositionsGained": "最大順位上昇",
+    "mostPositionsLost": "最大順位下降",
+    "worstCar": "ワースト車種",
+    "worstQualy": "ワースト予選",
+    "worstResult": "ワーストリザルト",
+    "worstTrack": "ワーストサーキット"
+  },
+  "iratingChartGraphTitle": "iRating",
+  "raceStats": {
+    "averageFinish": "平均フィニッシュポジション",
+    "averageStart": "平均スタートポジション",
+    "poles": "ポールポジション数",
+    "races": "レース数",
+    "top5": "トップ5",
+    "win": "勝利",
+    "winPercent": "勝率",
+    "wins": "勝利数"
+  },
+  "weeklyIratingChangesGraphTitle": "週間iRating変動"
+}

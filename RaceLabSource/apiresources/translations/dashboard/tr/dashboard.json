@@ -1,0 +1,15 @@
+{
+  "gopromodule": {
+    "content": "Pro üyelikle ekstra özellikler ve özelleştirme elde edin. Ayrıca uygulamaya daha fazla harika özellik getirmek için ekibe destek olacaksınız.",
+    "title": "uygulamayı destekleyin, pro olun!"
+  },
+  "rlroadmap": {
+    "title": "racelab yol haritası",
+    "description": "Geri bildiriminizi ve özellik fikirlerinizi gönderin! Geliştirme Yol Haritamıza katılın."
+  },
+  "giftmembership": {
+    "title": "Racelab üyeliği hediye edin",
+    "description": "Yeni hediye özelliğimiz ile arkadaşlarınıza 3 ay, 6 ay veya 1 yıl hediye edin",
+    "giftButtonLabel": "hediye üyelik"
+  }
+}

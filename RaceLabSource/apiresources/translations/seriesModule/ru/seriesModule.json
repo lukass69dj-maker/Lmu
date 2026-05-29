@@ -1,0 +1,66 @@
+{
+  "friendsLapTimes": {
+    "showBestLaptimesFilter": {
+      "best0": "B0",
+      "best0Tooltip": "Не включать лучшие круги",
+      "best1": "B1",
+      "best1Tooltip": "Включить 1 быстрый круг",
+      "best3": "B3",
+      "best3Tooltip": "Включить 3 быстрых круга",
+      "best5": "B5",
+      "best5Tooltip": "Включить 5 быстрых круга"
+    },
+    "tableColumns": {
+      "delta": "Дельта",
+      "friendsDelta": "Дельта друга",
+      "iRating": "iRating",
+      "laptime": "Время круга",
+      "name": "Имя"
+    },
+    "title": "друзья"
+  },
+  "lapTimeTypes": {
+    "qualiLaptimeAverage": "среднее квалификационное время",
+    "qualiLaptimeBest": "лучшее квалификационное время",
+    "raceLaptimeAverage": "среднее гоночное время",
+    "raceLaptimeBest": "лучшее гоночное время"
+  },
+  "paceGraph": {
+    "averagePace": "средний темп",
+    "badPace": "худший темп",
+    "fastPace": "лучший темп",
+    "noPace": "нет темпа",
+    "offPace": "не в темпе"
+  },
+  "raceStatsTab": {
+    "mostRacesTable": {
+      "columns": {
+        "races": "Гононки"
+      }
+    },
+    "mostWinsTable": {
+      "columns": {
+        "irating": "iRating",
+        "name": "Имя",
+        "wins": "Победы"
+      }
+    },
+    "overallIncidentsTable": {
+      "columns": {
+        "incidents": "Inc."
+      }
+    },
+    "positionsGainedTable": {
+      "columns": {
+        "gained": "Получено"
+      }
+    },
+    "top5HypeTable": {
+      "columns": {
+        "top5": "Топ-5"
+      }
+    }
+  },
+  "thisWeekIsOnlyForPro": "Эта статистика требует Про подписки.",
+  "requireProMembership": "Необходима про подписка"
+}

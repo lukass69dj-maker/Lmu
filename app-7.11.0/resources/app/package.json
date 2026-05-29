@@ -1,0 +1,5 @@
+{
+  "name": "racelabapps",
+  "version": "7.11.0",
+  "main": ".webpack/main"
+}

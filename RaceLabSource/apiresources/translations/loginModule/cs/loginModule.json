@@ -1,0 +1,24 @@
+{
+  "cantSignIn": "nemůžete se přihlásit?",
+  "clickHere": "klikněte zde",
+  "errors": {
+    "severNotRunning": {
+      "hint1": "Antivirové aplikace mohou čas od času začít blokovat aplikaci. Zkuste prosím přidat RaceLab na bílou listinu vaší antivirové aplikace. Antivirová aplikace má někdy také sekci „živá ochrana“, kde lze aplikaci také zablokovat. Ujistěte se, že jste tam přidali i RaceLab.",
+      "hint2": "RaceLab používá port {{number}}, který je nezbytný pro správné fungování aplikace. Někdy mohou jiné aplikace používat stejný port, který bude v konfliktu s RaceLab, když se jej pokoušíte spustit.",
+      "hint3": "Jak zkontrolovat, zda je použit port {{number}}? Otevřete „Správce zdrojů“ v oknech, přejděte na kartu „Síť“ a zkontrolujte sekci „porty pro naslouchání“. Projděte seznam a zkontrolujte, zda port {{number}} existuje, a uvidíte, která aplikace jej používá.",
+      "info": "RaceLab se nemohl správně spustit",
+      "restartAfterDone": "Po těchto změnách restartujte RaceLab, abyste zjistili, zda jste problém vyřešili",
+      "subInfo": "Zkontrolujte prosím následující"
+    }
+  },
+  "linkLabel": "odkaz",
+  "signInBtnLabel": "přihlásit se",
+  "troubleShootSteps": {
+    "info": "Pro vyřešení problému zkuste následující:",
+    "step1": "ujistěte se, že na portu <strong>{{port}}</strong> nespouštíte žádnou aplikaci. Pokud nevíte, jak to zkontrolovat, podívejte se prosím na následující:",
+    "step2": "ujistěte se, že máte nainstalovaný Chrome",
+    "step3": "zkuste si stáhnout nejnovější verzi z webu racelab.app:",
+    "step4": "pokud problémy přetrvávají, kontaktujte nás přímo na našem discord kanálu:",
+    "stepsCompletedBtnLabel": "kroky dokončeny"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "main": {
+    "infotext": "Racelab メンバーシップのギフトを Racelab ユーザーのいずれかに贈ることができます。1 回限りの支払いを行うことで、3 か月、6 か月、または 1 年間のギフトを贈ることができます。友人のダッシュボード画面に重大なお知らせが表示され、あなたのギフトについて友人に通知されます。",
+    "pageTitle": "レースラボ会員権をプレゼント",
+    "sectionchoosegift": "ギフトを選ぶ",
+    "paymentinfo": {
+      "title": "重要な情報",
+      "content": "Racelab ギフトはすべて 1 回限りの支払いです。請求されるのは 1 回だけであり、定期的な支払いは行われません。"
+    },
+    "sectionchooseuser": "ユーザーを選択する",
+    "period": {
+      "xyear": "[num] 年",
+      "xmonths": "[num] ヶ月",
+      "xlifetime": "永久"
+    }
+  },
+  "result": {
+    "cancelled": {
+      "submessage": "ご質問がある場合は、support@racelab.app にメールをお送りいただくか、Discord で私たちを見つけてください。",
+      "message": "ああ、ギフト計画にブレーキがかかってしまったようです。"
+    },
+    "success": {
+      "message": "[packageName] の Racelab メンバーシップを [giftedUser] にプレゼントしました",
+      "submessage": "私たちは彼らに知らせ、これを既存のメンバーシップにすぐに追加します。 Racelab Pro をプレゼントしていただきありがとうございます。"
+    }
+  },
+  "giftnotification": {
+    "closeButtonLabel": "受け入れて閉じる",
+    "messsage": "[gifterUserName] さんから PRO Racelab メンバーシップの [giftedPackage] が贈られました。",
+    "submesssage": "あなたの友人 <span>[gifterUserName]</span> があなたに Racelab メンバーシップの [giftedPackage] をプレゼントしました。 <br /> このため、今からあなたのアカウントで PRO メンバーシップを有効にしました。 <br /> メンバーシップの詳細はメンバーシップ ページで確認できます。"
+  }
+}

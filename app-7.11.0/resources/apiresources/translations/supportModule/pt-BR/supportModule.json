@@ -1,0 +1,248 @@
+{
+  "discordBtnLabel": "servidor do discord",
+  "helpOnDiscord": "Nós iremos te ajudar no nosso servidor do discord:",
+  "moduleInformation": "Precisa de mais ajuda, possui algumas sugestões?",
+  "topics": {
+    "FIRST_STEPS": {
+      "accContent": [
+        "O que eu preciso mudar no ACC para fazer o app ser completamente compatível?",
+        "As seguintes configurações são cruciais para fazer com que o app funcione sem nenhum problema.",
+        "Para executar o ACC no modo janela (fullscreen). Siga os seguintes passos:",
+        "Inicie o jogo ACC",
+        "Selecione <strong>opções</strong>",
+        "Selecione <strong>video</strong>",
+        "Marque FULLSCREN como <strong>DISABLED</strong>",
+        "E por último você deve habilitar os seus dados de telemetria:",
+        "Abra o seu explorador de arquivos",
+        "Navegue para o seguinte caminho:",
+        "Abra o arquivo e altere seu conteúdo para o seguinte:",
+        "Se você estava com o ACC em execução, saia do jogo e reinicie o racelab"
+      ],
+      "f1Content": [
+        "O que eu devo mudar no F1 para fazer o app completamente compatível?",
+        "As seguintes configurações são cruciais para fazer com que o app funcione sem nenhum problema.",
+        "Para executar o F1 no modo janela (fullscreen). Siga os seguintes passos:",
+        "Inicie o jogo F1",
+        "Escolha <strong>Opções do jogo</strong>",
+        "Escolha <strong>Configurações</strong>",
+        "Escolha <strong>Configurações de gráfico</strong>",
+        "Escolha <strong>Modo de Vídeo</strong>",
+        "Defina <strong>Modo de exibição</strong> para <strong>Em janela(Tela cheia)</strong>",
+        "E por último, você deve habilitar seus dados de telemetria:",
+        "Abra o jogo F1",
+        "Escolha <strong>Opções do jogo</strong>",
+        "Escolha <strong>Configurações</strong>",
+        "Escolha <strong>Configurações de telemetria</strong>",
+        "Defina <strong>Formato de UDP</strong> para <strong>2022</strong>",
+        "Defina <strong>Taxa de envio de UDP</strong> para <strong>60Hz</strong>"
+      ],
+      "iRacingContent": [
+        "O que eu devo mudar no iRacing para tornar o app completamente compatível?",
+        "As seguintes configurações são cruciais para fazer com que o app funcione sem nenhum problema.",
+        "Defina o iRacing para o modo janela e sem bordas. Você pode achar isso dentro do jogo nas opções de <strong>gráficos</strong>.Deselecione a opção <strong>Full Screen</strong> e a opção <strong>Border</strong>. (Visualmente não vai haver nenhuma diferença. O modo janela sem bordas aparece visualmente da mesma forma que o modo fullscreen. Certifique de reiniciar o iRacing depois dessa alteração.)",
+        "Defina <strong>Max Cars</strong> para <strong>63</strong> (isso não vai causar nenhum impacto em performance, essas alterações são puramente para quantos pilotos você pode receber dados do iRacing)",
+        "Caso você esteja com problemas com as classificações e posições de piloto, certifique-se de definir sua largura de banda de rede nas configurações da conta do seu iracing. Você pode encontrá-lo no site do iracing na página <i>account</i>. Defina <i>Connection Type</i> para 1 Mbit/s."
+      ],
+      "assettocorsa": {
+        "title": "O que preciso fazer para configurar o Racelab com o Assetto Corsa?",
+        "step2": {
+          "content5": "Reinicie o jogo Assetto Corsa",
+          "content": "Abra o jogo Assetto Corsa e clique em 'Menu Principal':",
+          "titl": "Configuração no jogo: Ativar plugin",
+          "content2": "Clique no menu de opções:",
+          "content3": "Clique no submenu geral:",
+          "content4": "Ative o plugin RacelabLib:"
+        },
+        "step1": {
+          "title": "Instalação do plugin da biblioteca Racelab",
+          "content": "Baixe o plugin do AC aqui:",
+          "content2": "Extraia e copie para a seguinte pasta no seu computador:"
+        }
+      },
+      "lmu": {
+        "title": "O que preciso mudar no Le Mans Ultimate para tornar o app totalmente compatível?",
+        "copyToSteamFolder": "Copie o arquivo para sua pasta Steam no seguinte caminho:",
+        "saveAndStartGame": "Certifique-se de que o arquivo está salvo e então inicie o jogo.",
+        "subtitle": "As seguintes configurações são cruciais para que o app funcione sem problemas.",
+        "findAndEdit": "Encontre e abra o seguinte arquivo para edição:",
+        "downloadDll": "Baixe o arquivo dll:",
+        "addRacelabPlugin": "Adicione o plugin do racelab ao arquivo da seguinte forma:",
+        "goToGraphicsMenu": "clique no menu de gráficos",
+        "clickOnSettingsMenu": "clique no ícone de configurações",
+        "restartGame": "reinicie o jogo",
+        "windowModeToBorderless": "defina o modo de janela como sem bordas",
+        "verticalSyncToVideo": "defina verticalSync como video",
+        "removeRfactor2Plugin": "Importante! Verifique se 'rFactor2SharedMemoryMapPlugin64' está listado no seu arquivo de configuração.",
+        "downloadCustomPluginConfig": "(opcional) Se você não tiver esse arquivo, pode baixá-lo no seguinte link:",
+        "removeRfactor2PluginOption1": "Se não estiver lá, nenhuma ação é necessária",
+        "removeRfactor2PluginOption2": "Se estiver presente, você deve desativá-lo definindo Enable = 0 ou removê-lo completamente"
+      },
+      "title": "Primeiros Passos",
+      "rfactor2Content": [
+        "O que preciso mudar no Rfactor2 para tornar o aplicativo totalmente compatível?",
+        "As configurações a seguir são cruciais para que o aplicativo funcione sem problemas.",
+        "Baixe o arquivo DLL:",
+        "Copie o arquivo para sua pasta Steam no seguinte caminho:",
+        "Inicie o jogo Rfactor2",
+        "Clique no ícone de configurações",
+        "Verifique se você está na guia GAMEPLAY",
+        "Na seção PLUGINS, coloque <strong>rFactor2SharedMemoryMapPlugin.dll</strong> em 'on'",
+        "Navegue até a seção GRÁFICOS",
+        "Na seção DISPLAY, escolha <strong>sem bordas</strong> para o modo de vídeo",
+        "Reinicie o Rfactor2"
+      ],
+      "ams2Content": [
+        "O que preciso mudar no AMS2 para tornar o app totalmente compatível?",
+        "Defina o modo sem bordas nas configurações gráficas",
+        "Clique no menu 'Opções'",
+        "Clique na opção 'Gráficos e Desempenho'",
+        "Defina 'Modo de janela' como 'Sem bordas'",
+        "Defina as configurações de UDP e memória compartilhada da seguinte forma",
+        "Clique no menu 'Opções'",
+        "Clique na opção 'Sistema'",
+        "Defina 'Used Shared Memory' como 'Project CARS 2'",
+        "Defina 'UDP Frequency' como 'Off'",
+        "Defina 'UDP Protocol Version' como 'Project CARS 2'"
+      ]
+    },
+    "HOW_MUCH_RESOURCES_WE_USE": {
+      "contents": [
+        "Quanto de recurso/CPU a aplicação está usando?",
+        "A aplicação está sendo construída com o foco de ser eficiente com a sua CPU, memória e GPU.",
+        "Nós todos sabemos o quão o iRacing já é pesado, e é essencial ter um app de overlay que está usando o mínimo possível de recursos",
+        "Atualmente a aplicação não está usando mais que 1-5% de CPU em um CPU mediano (i5-i7)",
+        "A medição exata foi feita em um CPU AMD 3950",
+        "<strong>Executando 3 sobreposições</strong> (Colocações, Posições Relativas, Painel avançado) está <strong>usando 1.5% do CPU</strong> no momento."
+      ],
+      "title": "Quanto recurso/CPU a aplicação está usando?"
+    },
+    "HOW_TO_CONFIGURE": {
+      "contents": [
+        "Como eu configuro as sobreposições?",
+        "Cada sobreposição é customizável. Isso significa que você pode mudar qual informação está visível no overlay.",
+        "Cada sobreposição irá mostrar uma pré-visualização no topo da página para te dar a melhor ideia de como as mudanças irão afetar a sobreposição. A área em destaque é onde a pré-visualização está localizada na página:",
+        "Cada sobreposição tem um painel customizável onde você pode mudar o comportamento da sobreposição. O painel de customização está localizado ao final da página da sobreposição. <br /> Vamos ver um exemplo com o <strong>Posições Relativas</strong>. A área destacada é onde você pode aplicar mudanças à sobreposição:",
+        "A configuração geralmente é separada em várias guias para facilitar a localização do que você procura.",
+        "Toda vez que você alterar uma configuração, ela será aplicada imediatamente a todas as janelas de sobreposição abertas no momento. Isso significa que você não precisa fechar e reabrir suas sobreposições, você pode alterá-las rapidamente."
+      ],
+      "title": "Como posso configurar as sobreposições?"
+    },
+    "HOW_TO_REPORT_BUG": {
+      "contents": [
+        "Como eu posso reportar um problema?",
+        "Vá para o nosso servidor do discord:",
+        "servidor racelab no discord",
+        "Encontre o canal<strong>#report-bug</strong> e simplesmente envie o que você encontrou. Por favor tente ser específico."
+      ],
+      "title": "Como eu posso reportar um problema?"
+    },
+    "HOW_TO_SEND_SUGGESTIONS": {
+      "contents": [
+        "Como eu posso enviar minhas ideias / sugestões?",
+        "A forma mais fácil é usando nosso servidor do discord:",
+        "servidor racelab no discord",
+        "Encontre o canal <strong>#suggestions</strong> e poste sua ideia/sugestão.",
+        "Nós acreditamos no poder da comunidade, por favor compartilhe suas ideias para melhorar a aplicação e nós adoraremos usá-las."
+      ],
+      "title": "Como eu posso enviar minhas ideias / sugestões?"
+    },
+    "HOW_TO_UPDATE_THE_APP": {
+      "contents": [
+        "Como eu atualizo o RacelabApps?",
+        "Existem essencialmente duas maneiras de atualizar o aplicativo. Automaticamente ou manualmente.",
+        "<i>Atualizações automáticas:</i> Sempre que uma nova versão estiver disponível, o aplicativo fará o download em segundo plano. Quando a atualização estiver pronta, você verá uma barra de notificação na parte superior do aplicativo, informando que há uma atualização disponível. Depois de clicar no botão de download na barra de notificação, o aplicativo começará a se atualizar.",
+        "<i>Atualizações manuais:</i> Usando a página do RaceLab e clicando no botão de download:",
+        "link"
+      ],
+      "title": "Como eu posso atualizar o app?"
+    },
+    "HOW_TO_USE_OVERLAYS": {
+      "hotToUseOverlayAsStreamer": [
+        "Como eu utilizo as sobreposições sendo um Streamer?",
+        "Clique no menu <strong>Sobreposições</strong>",
+        "Escolha uma sobreposição (ex: <strong>Posições Relativas</strong>)",
+        "Copie o URL do navegador mostrado na página de sobreposição. No nosso exemplo é o seguinte:",
+        "Se você estiver usando uma setup de dois computadores para streaming, basta alterar a parte <strong>localhost</strong> para o endereço IP do seu PC. Por exemplo, se o endereço IP do seu PC sem streaming for <strong>192.168.1.15</strong>, significa que você precisará carregar a sobreposição em seu PC de streaming com o seguinte URL:",
+        "Se você estiver usando o OBS ou aplicativo de streaming semelhante, basta adicionar uma nova fonte do navegador e colar o URL do navegador copiado anteriormente nele",
+        "Inicie o seu jogo (entre em uma sessão)",
+        "Assim que o jogo carregar, o overlay irá aparecer no topo da sua tela."
+      ],
+      "howToUseLayouts": [
+        "Como eu uso os <strong>layouts</strong>?",
+        "Os layouts são uma ótima maneira de organizar suas sobreposições e usar um conjunto de sobreposições quando você estiver correndo em diferentes sessões. O Layouts fornece a dinâmica para definir qual sobreposição deve ser exibida em diferentes sessões. Os passos a seguir são apenas uma breve introdução. Os layouts são complexos e ricos em recursos, sugerimos que você explore o recurso por conta própria e/ou assista ao vídeo sobre layouts e como usá-los.",
+        "link para o vídeo",
+        "Clique no menu <strong>Layouts</strong>",
+        "Crie ou abra um layout da lista de layouts",
+        "Defina em qual tela o layout deve aparecer",
+        "Defina a resolução daquela tela",
+        "Da lista de sobreposições, adicione e mova as sobreposições no editor de layout.",
+        "Clique no botão 'abrir layout' para abrir a janela de layout transparente",
+        "Abra o seu jogo (entre em uma sessão)",
+        "Assim que o jogo carregar, o layout irá mostrar em sua tela. Layouts não são móveis, eles sempre estão em um estado bloqueado.."
+      ],
+      "howToUseOverlays": [
+        "Como eu uso as sobreposições",
+        "Há duas maneiras de usar sobreposições. Usando sobreposições <strong>independentes</strong> individualmente ou usando o recurso <strong>layout</strong>."
+      ],
+      "howToUseStandaloneOverlays": [
+        "Como uso sobreposições <strong>independentes</strong>?",
+        "Clique no menu <strong>Sobreposições</strong>",
+        "Escolha uma sobreposição (ex: <strong>Posições Relativas</strong>)",
+        "Clique no botão abrir sobreposição para abrir a janela transparente com o overlay rodando dentro",
+        "Inicie o seu jogo (entre em uma sessão)",
+        "Assim que o jogo carregar, o sobreposição irá mostrar na tela. Você pode clicar no sobreposição e arrastar ele com o seu mouse para posicionar ele na sua posição preferida",
+        "Trave a posição da sobreposição usando o botão de travar/destravar."
+      ],
+      "title": "Como usar sobreposições?"
+    },
+    "HOW_TO_USE_VR_INTEGRATION": {
+      "credits": ["Os créditos completos para o aplicativo nativo de VR vão para:"],
+      "editMode": [
+        "Modo de edição",
+        "Mover para a esquerda - direita - cima - baixo",
+        "Clique e segure o botão esquerdo do mouse para transladar a janela para a esquerda, para a direita, para cima e para baixo no plano do HUD do iRacing, ao segurar o botão esquerdo, clique no botão do meio (scroll do mouse) para redefinir suas modificações de translação e profundidade.",
+        "Clique no botão do meio (roda do mouse) para redefinir suas modificações de translação e profundidade.",
+        "Aproximar - Distânciar",
+        "Enquanto segura o botão esquerdo no modo de translação, segure o botão direito, a borda mudará para LARANJA você poderá editar a profundidade da sobreposição no plano do iRacing.",
+        "Então mova o seu mouse para cima e para baixo para mover a sobreposição para frente e para trás.",
+        "Para redefinir, no modo translação, segure o botão esquerdo e clique no botão do meio, isso irá redefinir a translação e a profundidade.",
+        "Rotação",
+        "Editar modo de rotação para entrar no modo Editar Rotação, segure o botão do meio do mouse, a borda mudará para ROSA.",
+        "Enquanto segura o botão do meio, mova o mouse para alterar a guinada e a inclinação da sobreposição.",
+        "Você pode redefinir sua rotação clicando com o botão direito do mouse enquanto segura o botão do meio."
+      ],
+      "howToUseIt": [
+        "Como usá-lo",
+        "Ativando modo VR",
+        "Primeiramente você deve ativar o modo VR.",
+        "O modo VR atualmente é uma configuração global. Isso significa que assim que você habilitá-la, ela estará ativa para as outras sobreposições também. Iremos fazer isso muito mais customizável no futuro.",
+        "Primeira execução",
+        "Após executar a primeira vez, a sobreposição irá aparecer no centro da tela.",
+        "Modo de edição",
+        "Para editar as janelas de sobreposição, aperte TAB duas vezes para entrar no modo de edição.",
+        "Ao entrar no modo de edição de uma sobreposição, uma borda amarela será exibida em volta dele.",
+        "Para selecionar a próxima janela, pressione TAB, a aplicação vai sair do modo edição quando o TAB for pressionado na janela de Overlay."
+      ],
+      "howToUseOverlaysInVr": ["Como eu uso as sobreposições no VR?", "Pequena explicação em vídeo:"],
+      "installation": [
+        "Instalação",
+        "Há apenas 1 requisito:",
+        "Por favor, certifique-se de possuir os seguintes softwares instalados no seu computador antes de usar o modo VR:"
+      ],
+      "tips": [
+        "Dicas",
+        "Qualidade no VR",
+        "Para conseguir a melhor qualidade no VR, defina o 'tamanho da fonte' para o máximo nas configurações de sobreposição."
+      ],
+      "title": "Como eu uso as sobreposições no VR?"
+    },
+    "WHAT_KEYBOARD_SHORTCUTS_AVAILABLE": {
+      "contents": [
+        "Quais atalhos de teclado que o app possui?",
+        "Você pode encontrar e alterar os atalhos e atalhos de teclado na página de configurações de atalhos de teclas e botões:",
+        "link"
+      ],
+      "title": "Quais atalhos de teclado que o app possui?"
+    }
+  }
+}

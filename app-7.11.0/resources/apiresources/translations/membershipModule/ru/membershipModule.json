@@ -1,0 +1,8 @@
+{
+  "manageMembership": {
+    "currentPlan": "Текущий план: {{name}}",
+    "currentPlanExpires": "Дата истечения текущего плана: {{date}}",
+    "currentPlanRenews": "Дата возобновления текущего плана: {{date}}",
+    "manageMembershipBtnLabel": "Управление подпиской"
+  }
+}

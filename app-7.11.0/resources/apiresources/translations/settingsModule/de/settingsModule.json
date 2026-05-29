@@ -1,0 +1,397 @@
+{
+  "appSettingsPage": {
+    "enableHardwareAcceleration": "Hardware-Beschleunigung aktivieren",
+    "enableHardwareAccelerationTooltip": "Wenn du keine Transparenz in den Overlays siehst (vollständig schwarzer Hintergrund für alle Overlays), solltest du die Hardwarebeschleunigung deaktivieren",
+    "notifications": {
+      "resetCache": {
+        "content": "Anwendungs-Cache wurde gelöscht. Bitte Racelab neu starten.",
+        "title": "Einstellungen"
+      }
+    },
+    "startMinimized": "Minimiert starten",
+    "startWithWindows": "Mit Windows starten"
+  },
+  "connectionSettingsPage": {
+    "info1": "Dies ist der Verbindungs-Port zum Renn-Simulator.",
+    "info2": "Fast jede Simulation gibt einen Port an, auf den RaceLab zugreifen kann. Dies ist eine Nummer, die du für das Programm angeben musst, damit es sich mit dem Renn-Simulator verbinden kann.",
+    "info3": "Du findest normalerweise diese Werte in der gewählten Simulation oder an einer speziellen Stelle in deinem Dateisystem.",
+    "info4": "Wenn du unsicher bist, welcher Wert dies ist, dann besuche bitte die Support Seite - Erste Schritte, um mehr über die Werte deiner gewählten Simulation zu erfahren.",
+    "linkLabel": "Link",
+    "notifications": {
+      "simCommandPassChanged": {
+        "content": "'commandPasswordKey'-Einstellung wurde geändert. RaceLab bitte neu starten, um Änderungen wirksam zu machen.",
+        "title": "Einstellungen"
+      },
+      "simConnPassChanged": {
+        "content": "'VerbindungsPassword'-Einstellung wurde geändert. RaceLab muss neu gestartet werden, um die Einstellung zu übernehmen.",
+        "title": "Einstellungen"
+      },
+      "simPortChanged": {
+        "content": "Verbindungsport Einstellungen wurden geändert. Racelab muss neu gestartet werden um die Einstellung zu übernehmen.",
+        "title": "Einstellungen"
+      }
+    }
+  },
+  "keyAndButtonBindingsPage": {
+    "buttonBindings": {
+      "lockUnlockOverlays": "Overlays sperren/entsperren",
+      "openCloseNamedOverlay": "{{name}}-Overlay öffnen/schließen",
+      "showHideOverlaysAndLayouts": "Overlays und Layouts ein-/ausblenden",
+      "toggleVr": "VR umschalten",
+      "cycledeltabarcomparisonmode": "Delta-Anzeige in den Vergleichsmodus umschalten",
+      "toggleVrDescription": "VR-Modus ein- und ausschalten",
+      "recenterVr": "VR neu zentrieren",
+      "overlaySetCycleNext": "Nächstes Overlay-Set",
+      "recenterVrDescription": "HMD-Position neu zentrieren",
+      "overlaySetCycleNextDescription": "Durch die Overlay-Sets wechseln",
+      "overlaySetX": "Overlay-Set {{name}}",
+      "overlaySetCyclePreviousDescription": "Durchlaufen der Overlay-Sets in umgekehrter Reihenfolge",
+      "overlaySetCyclePrevious": "Letztes Overlay-Set",
+      "overlaySetXDescription": "Overlay-Set {{name}} aktivieren",
+      "pressAnyButton": "Drücke eine Taste/Knopf… 👀",
+      "chooseButton": "Erkannte Taste/Knopf bestätigen:",
+      "bindingExistsToast": {
+        "title": "Tastenbelegung",
+        "content": "Die Taste ist bereits diesem Befehl zugewiesen"
+      },
+      "assign": "Zuweisen",
+      "resetGForceMeter": "G-Kraft-Messgerät zurücksetzen",
+      "resetGForceMeterDescription": "Löscht die G-Kraft-Werte"
+    },
+    "resetButtonBindingsBtnLabel": "Reset Tasten Belegung",
+    "restartNeededAlert": "Bitte starte Racelab neu, um alle neuen Kurztasten zu aktivieren!"
+  },
+  "overlaySettingsPage": {
+    "livePositionsInputTitle": "Live-Positionen",
+    "livePositionsOffInformation": "Positionen ändern sich nur, wenn du über die Start-/Ziellinie fährst. Diese Option setzt nicht voraus, dass die maximale Anzahl angezeigter Fahrzeuge auf 63 gesetzt ist. Es wird aber dringend empfohlen.",
+    "livePositionsOffTitle": "Live-Positionen Aus:",
+    "livePositionsOnInformation": "Live Positionen zeigen die Positionsänderungen während des Rennens sofort an. Dies bedeutet, dass du nicht warten musst bis du über die Start/Ziellinie fährst. Damit diese Option richtig funktioniert, musst du die Anzahl der angezeigten Fahrzeug in iRacing auf 63 stellen.",
+    "livePositionsOnTitle": "Live-Positionen An:",
+    "nativeSimRelativesOffInformation": "Verwende diese Option, wenn du die relative Berechnung von RaceLab verwenden möchtest. Einige Sims haben relative Zeitangaben in ihrer Telemetrie, so dass sie sagen können, wie weit zwei Autos voneinander entfernt sind, andere jedoch nicht. RaceLab hat eine eigene Implementierung der relativen Zeitmessung für den Fall, dass eine Simulation nicht über eine solche Metrik verfügt. Es gibt keine guten oder schlechten Optionen dafür, aber es ist wichtig zu wissen, dass die relativen Zeitangaben der Simulation und die relativen Zeitangaben von RaceLab nie zu 100% übereinstimmen werden. Das liegt nicht daran, dass die Zeitangaben von RaceLab nicht genau sind, sondern an der Art der relativen Zeitangaben selbst. Es handelt sich nicht um eine exakte Metrik wie Meter oder kg. Es ist eine Berechnung, die auf vielen Variablen basiert und zu einer \"relativen Distanz in Sekunden\" führt.",
+    "nativeSimRelativesOffTitle": "Native Relative Timings Aus:",
+    "nativeSimRelativesOnInformation": "Verwende diese Option, wenn Du die Sim-Relativberechnung verwenden möchten (falls verfügbar).",
+    "nativeSimRelativesOnTitle": "Native Relative Zeitangaben Ein:",
+    "nativeSimRelativesTitle": "Native Relative Zeitangaben",
+    "notifications": {
+      "resetOverlayPositions": {
+        "content": "Overlay Positionen wurden auf Standard zurückgesetzt.",
+        "title": "Einstellungen"
+      },
+      "resetOverlaySettings": {
+        "content": "Overlay-Einstellungen wurden auf Standard zurückgesetzt.",
+        "title": "Einstellungen"
+      },
+      "resetVrSettings": {
+        "content": "VR Einstellungen wurden auf Standard zurückgesetzt.",
+        "title": "Einstellungen"
+      }
+    },
+    "resetOverlayPositionsBtnLabel": "Zurücksetzen der Overlay Positionen",
+    "resetOverlaySettingsBtnLabel": "Zurücksetzen der Overlay Einstellungen",
+    "resetVrSettingsBtnLabel": "Zurücksetzen der VR Einstellungen",
+    "telemetryRecordingInputTitle": "Telemetrie-Aufnahme",
+    "telemetryRecordingOffInformation": "Es wird keine Telemetrie an unsere Server übermittelt, du wirst die Telemetrie deiner schnellsten Rundenzeit über alle Sessions hinweg nicht sehen, deine Freunde werden deine Telemetriedaten ebenfalls nicht sehen.",
+    "telemetryRecordingOffTitle": "Telemetrie-Aufnahme Aus:",
+    "telemetryRecordingOnInformation": "Die Telemetrie deiner schnellsten Runde wird zum Server gesendet, damit du sie jederzeit abrufen kannst und um sie mit deinen Freunden teilen zu können (durch Benutzung der Telemetrie-Vergleichsoption).",
+    "telemetryRecordingOnTitle": "Telemetrie-Aufnahme An:",
+    "addOverlay": "Overlay hinzufügen"
+  },
+  "streamingPage": {
+    "instruction": {
+      "enableChatRoles": "aktivieren <strong>chat:read</strong>, <strong>chat:edit</strong>",
+      "generateToken": "Token erstellen",
+      "generateTokenBtn": "Token erstellen",
+      "restartRacelab": "Racelab NEUSTART",
+      "setAccessTokenHere": "hier Access Token einstellen",
+      "setChannelNameHere": "Channel Name erstellen (Kleinbuchstaben)",
+      "title": "Anweisung, um einen Zugriffs Token zu erhalten"
+    },
+    "twitchAccessTokenInput": "Twitch Access Token",
+    "twitchChannelNameInput": "Name des Twitch Kanals"
+  },
+  "tabs": {
+    "appSettings": "App Einstellungen",
+    "friends": "Freunde",
+    "keyAndButtonBindings": "Tastenbelegung",
+    "streaming": "Live-Übertragung"
+  },
+  "driverTagsPage": {
+    "savedDriversTitle": "Meine Fahrer",
+    "lockedFeatureNotificationText": "In der freien Version können bis zu 5 Fahrer gespeichert werden. Um mehr Fahrer zu speichern, musst du die Pro-Mitgliedschaft abonnieren.",
+    "clickToLearnHowToGetStarted": "Klicke unten, um mehr über die Nutzung dieser Funktion zu erfahren.",
+    "recentlySeenDriversTitle": "kürzlich gesehen",
+    "cannotAddMoreDrivers": "In der freien Mitgliedschaft können keine weiteren Fahrer hinzugefügt werden",
+    "refreshListButtonLabel": "Liste aktualisieren",
+    "addDriverButtonLabel": "Fahrer hinzufügen",
+    "cancelButtonLabel": "Abbrechen",
+    "editButtonLabel": "Bearbeiten",
+    "deleteDriverWarningMessage": "Möchtest du diesen Fahrer wirklich löschen? Die Aktion lässt sich nicht rückgängig machen",
+    "notesSectionLabel": "Notizen",
+    "youHaventSavedAnyDriversText": "Du hast noch keine Fahrer gespeichert.",
+    "deleteButtonLabel": "Löschen",
+    "saveButtonLabel": "Speichern",
+    "deleteNoteWarningMessage": "Möchtest du diese Notiz wirklich löschen? Die Aktion lässt sich nicht rückgängig machen",
+    "startTypingToFilter": "Beginne mit der Eingabe zur Filterung…",
+    "gettingStartedButtonLabel": "Erste Schritte mit gespeicherten Fahrern",
+    "haventRacedWithAnyoneRecently": "Anscheinend bist Du noch keine Rennen gegen andere Fahrer gefahren.",
+    "whenYouJoinAllDriversWillAppear": "Sobald Du an einer Session teilnimmst, erscheinen alle Fahrer in dieser Liste."
+  },
+  "vrSettingsPage": {
+    "autoStartVr": {
+      "description": "Startet automatisch die VR-Anwendung, wenn Racelab gestartet wird. Das bedeutet, dass du automatisch alle Overlays in deinem VR-Headset hast, die du zuvor eingerichtet hast, ohne manuell die VR-Taste in Racelab drücken zu müssen.",
+      "title": "Auto Start VR"
+    },
+    "overlaySetsDescription": "Erstelle mehrere Overlay-Sets und wechsle während eines Rennens ganz einfach zwischen ihnen. Aktiviere sie hier oder nutze die <strong className=\"text-white/80\">Tastenkombinationen</strong>.",
+    "addOverlay": "Overlay hinzufügen",
+    "reset": "VR-Konfiguration zurücksetzen",
+    "resetAll": "Alle zurücksetzen",
+    "title": "VR Einstellungen",
+    "subText": "Konfiguriere die Overlays, die in deinem VR-Headset angezeigt werden.",
+    "notInstalled": "<strong>RacelabVR</strong> ist nicht installiert. Es handelt sich um eine separate Anwendung, die erforderlich ist, um die VR-Funktionen zu aktivieren.",
+    "download": "Herunterladen",
+    "overlays": "Overlays",
+    "tab": {
+      "advancedSettings": "Erweiterte Einstellungen",
+      "keyBindings": "Tastenbelegungen"
+    },
+    "createNewSet": "Neues Set erstellen",
+    "selectOverlay": "Overlay auswählen",
+    "duplicateSet": "Set duplizieren",
+    "typeToFilter": "tippen, um zu filtern…",
+    "advancedSettings": {
+      "welcomeOverlayDescription": "Zeigt ein Willkommens-Overlay an, wenn die VR startet. Verblasst automatisch nach ein paar Sekunden. Hilft neuen Nutzern zu bestätigen, dass RaceLabVR läuft, insbesondere wenn die Overlays zunächst nicht sichtbar sind.",
+      "welcomeOverlayTitle": "Willkommens-Overlay anzeigen",
+      "performanceAndScaling": "Leistung & Skalierung",
+      "fpsLimit": "FPS-Begrenzung",
+      "worldLockedPositionsTitle": "Verwende \"world-locked\" Positionen (OpenXR)",
+      "worldLockedPositionsDescription": "Diese Eigenschaft ist standardmäßig wahr. Sie auf falsch zu setzen, ist eine Umgehungslösung für Varjo Base v4.4 und höher, die einen Fehler aufweisen, der dazu führt, dass weltgebundene (\"world-locked\") Overlays an der falschen Position erscheinen oder gar nicht angezeigt werden.\n\nWenn sie auf falsch gesetzt ist, konvertiert der OpenXR-API-Layer weltbezogene Positionen in kopfbezogene Positionen in jedem Frame und reicht Overlays als kopfgebundene Overlays ein.",
+      "fpsLimitDescription": "FPS-Begrenzung für das Overlay-Rendering. Hat keinen Einfluss auf die FPS des Spiels.",
+      "mouse": "Maus",
+      "resolutionScale": "Auflösungsskalierung",
+      "invertYAxis": "Y-Achse umkehren",
+      "positionSensitivity": "Positionierungssensitivität",
+      "invertYAxisDescription": "Y-Achse für Maussteuerung umkehren (Overlay-Positionierung)",
+      "positionSensitivityDescription": "Mausempfindlichkeit für die Positionierung von Overlays",
+      "rotationSensitivity": "Drehempfindlichkeit",
+      "rotationSensitivityDescription": "Mausempfindlichkeit für das Drehen von Overlays",
+      "mouseWheelDelta": "Mausrad-Differenz",
+      "mouseWheelDeltaDescription": "Empfindlichkeit für die Mausrad-Eingabe (Anpassung der Transparenz)",
+      "enableOpenXR": "OpenXR aktivieren",
+      "enableOpenXRDescription": "OpenXR Unterstützung aktivieren",
+      "resolutionScaleDescription": "Steuert den Skalierungsfaktor für die Overlay-Auflösung. Ein Wert von 1 bedeutet keine Skalierung. Eine Erhöhung dieses Wertes skaliert sowohl die Breite als auch die Höhe, was die Gesamtanzahl der Pixel quadratisch erhöht – was zu einem erheblich höheren VRAM-Verbrauch führt. Eine Änderung dieses Wertes über 1 ist hauptsächlich für Varjo-Headset-Nutzer von Vorteil, da Varjo bei der Komposition von Overlays eine schlechte Skalierung durchführt. Bei anderen Headsets kann eine Erhöhung dieses Wertes die Textklarheit und scharfe Kanten verbessern, wird jedoch aufgrund des übermäßigen VRAM-Verbrauchs im Allgemeinen nicht empfohlen."
+    },
+    "delete": "Löschen",
+    "disable": "Deaktivieren",
+    "enable": "Aktivieren",
+    "gazeBasedTransparency": "Blickbasierte Transparenz",
+    "edit": "Bearbeiten",
+    "gazeBasedTransparencySettings": {
+      "start": "Start",
+      "title": "Start-/Zieldistanz [m]",
+      "minimumOpacity": "Minimale Opazität",
+      "description": "Overlays werden transparenter, je weiter du von diesen wegschaust. Lege die Entfernung fest, bei der dies beginnt und endet. Die Transparenz wird zwischen Start- und Endpunkten interpoliert und erreicht am Endpunkt die minimale Alpha-Transparenz. Die Entfernung gibt an, wie weit das Overlay von deinem Blickstrahl im 3D-Raum abweicht.",
+      "minimumOpacityDescription": "Legt fest, wie transparent Overlays werden, wenn sie durch Entfernung vollständig ausgeblendet sind. 0 -> vollständig transparent (unsichtbar).",
+      "end": "Ende"
+    },
+    "addSample": "Beispiel hinzufügen",
+    "empty": "Leer",
+    "emptyDescription": "Es wurden noch keine Overlays hinzugefügt.",
+    "overlaySetActive": "Dieses Set ist <strong>aktiv</strong>",
+    "activate": "Aktivieren",
+    "disabled": "deaktiviert",
+    "overlaySets": "Overlay-Sets",
+    "settings": "Einstellungen",
+    "overlaysX": "Overlay {{name}}",
+    "setX": "Set {{name}}",
+    "gettingStartedBtnLabel": "Erste Schritte mit VR"
+  },
+  "keyBindingsSettingsPage": {
+    "restart": "Neustart",
+    "initializingDevices": "Geräte werden initialisiert…",
+    "bindings": "Belegungen",
+    "title": "Tastenbelegungen",
+    "subtitle": "Binde wichtige Funktionen an dein Lenkrad, Button-Boxen, Tastatur oder ein anderes Eingabegerät.",
+    "stoppedDescription": "Die externe Tastenbelegungskomponente wurde gestoppt. Die Tastenbelegungen funktionieren erst wieder nach einem Neustart.",
+    "tabs": {
+      "misc": "Verschiedenes",
+      "overlayToggles": "Overlay-Umschaltungen",
+      "vr": "VR"
+    },
+    "stoppedTitle": "Warnung:",
+    "resetAll": "Alle zurücksetzen",
+    "devices": "Geräte",
+    "noInputDevicesFound": "Keine Eingabegeräte gefunden. Nur Tastaturbelegungen sind verfügbar.",
+    "noDevices": "Keine Geräte",
+    "searchPlaceholder": "suchen…"
+  },
+  "raceevents": {
+    "gettingStartedBtnLabel": "Einführung",
+    "title": "Rennevents",
+    "enable": {
+      "title": "Rennevents aktivieren",
+      "text": "Schaltet die Rennevents-Funktion ein oder aus. Wenn sie deaktiviert ist, wird das Fenster ausgeblendet und alle Hintergrundprozesse werden angehalten."
+    },
+    "subText": "Grundeinstellungen konfigurieren",
+    "position": "Position",
+    "autoOpen": {
+      "text": "Öffnet das Rennevents-Fenster, wenn du zuschaust, und schließt es, wenn du fährst.",
+      "title": "Automatisch öffnen & schließen"
+    },
+    "welcomeDialog": {
+      "title": "Begrüßungsdialog anzeigen",
+      "text": "Zeigt den Begrüßungsdialog beim nächsten Öffnen des Rennevents-Fensters erneut an."
+    },
+    "size": "Größe",
+    "windowPosition": {
+      "title": "Fensterposition"
+    },
+    "resetPosition": "Zurücksetzen"
+  },
+  "gamebox": {
+    "folderDoesNotExist": "Verzeichnis existiert nicht",
+    "couldNotFindGameFolder": "Spiel-Verzeichnis konnte nicht gefunden werden",
+    "error": "Fehler",
+    "setupComplete": "Einrichtung vollständig",
+    "instructions": "Anweisungen",
+    "setupIncomplete": "Einrichtung unvollständig",
+    "gameNotDetected": "Spiel wurde nicht erkannt",
+    "gameRequiresManualSetup": "Spiel benötigt manuelle Einrichtung"
+  },
+  "gameSetupSettingsPage": {
+    "title": "Spiel-Einrichtung",
+    "help": "Hilfe",
+    "subText": "Konfiguriere Spiele, damit Racelab die Daten empfangen und Overlays anzeigen kann"
+  },
+  "configureButton": {
+    "openFolder": "Öffne Verzeichnis",
+    "configure": "Einrichtung",
+    "documentation": "Dokumentation",
+    "recheck": "Überprüfe Konfiguration"
+  },
+  "checkTag": {
+    "tooltip": "Manueller Schritt - Racelab kann den Status dieses Schrittes nicht automatisch erkennen. Klicke auf diese Markierung für mehe Informationen. Sobald abgeschlossen, kann der Hinweis ignoriert werden."
+  },
+  "toolsManagerSettingsPage": {
+    "title": "Tools-Manager",
+    "subText": "Lass RaceLab das Starten und Beenden deiner Drittanbieter-Tools für dich übernehmen.",
+    "readGuide": "Anleitung lesen",
+    "quickAdd": {
+      "label": "erkannte Tools - schnell hinzufügen"
+    },
+    "apps": {
+      "label": "Apps ({{count}})",
+      "description": "Apps in dieser Liste werden von RaceLab nach dem von dir konfigurierten Zeitplan gestartet und beendet.",
+      "addBtn": "Hinzufügen",
+      "emptyTitle": "Noch keine Apps konfiguriert",
+      "emptyDescription": "Klicke auf \"Hinzufügen\", um manuell eine hinzuzufügen, oder nutze die Schnellauswahl oben, falls Tools erkannt wurden.",
+      "freeLimitNotice": "{{count}} / {{limit}} in Free.",
+      "freeLimitTooltip": "Free-Nutzer können bis zu {{limit}} Apps konfigurieren. Upgrade auf Pro für unbegrenzt viele.",
+      "upgradeForUnlimited": "Upgrade für unbegrenzt viele"
+    },
+    "closeWhileDriving": {
+      "label": "während der Fahrt geschlossen ({{count}})",
+      "description": "Apps in dieser Liste werden automatisch geschlossen, sobald eine Sim gestartet wird.",
+      "addBtn": "Hinzufügen",
+      "emptyTitle": "Noch keine Apps zum Schließen während der Fahrt konfiguriert",
+      "emptyDescription": "Nützlich für Apps, die nicht laufen sollten, während eine Sim läuft."
+    },
+    "card": {
+      "statusRunning": "Läuft",
+      "statusStopped": "Gestoppt",
+      "statusNotRunning": "Läuft nicht",
+      "triggerLabel": "Auslöser",
+      "triggerCloseOnSim": "Schließen, wenn eine Sim startet",
+      "startLabel": "Start",
+      "stopLabel": "Stopp",
+      "simsLabel": "Sims",
+      "instancesCount": "{{count}} Instanzen",
+      "actionStart": "Starten",
+      "actionStop": "Stoppen",
+      "actionCloseNow": "Jetzt schließen",
+      "actionNotRunning": "Läuft nicht",
+      "actionEdit": "Bearbeiten",
+      "actionDelete": "Löschen",
+      "actionDrag": "Zum Umsortieren ziehen",
+      "delayBefore": "vor Start",
+      "delayAfter": "nach Start",
+      "delayTooltip": "Für diese App konfigurierte Verzögerungen beim automatischen Start"
+    },
+    "editDialog": {
+      "addTitle": "App hinzufügen",
+      "editTitle": "App bearbeiten",
+      "tabGeneral": "Allgemein",
+      "tabAdvanced": "Erweitert",
+      "name": "Name",
+      "namePlaceholder": "Tool-Name",
+      "enabled": "Aktiviert",
+      "executablePath": "Pfad zur Anwendung",
+      "executablePathPlaceholder": "Pfad zur ausführbaren Datei",
+      "btnBrowse": "Durchsuchen",
+      "btnFromRunning": "Aus laufenden...",
+      "autoStart": "Auto-Start",
+      "autoStop": "Auto-Stopp",
+      "simFilter": "Sim-Filter (leer = alle Sims)",
+      "cancel": "Abbrechen",
+      "save": "Speichern",
+      "arguments": "Argumente",
+      "argumentsPlaceholder": "Kommandozeilen-Argumente (optional)",
+      "workingDirectory": "Arbeitsverzeichnis",
+      "workingDirectoryPlaceholder": "Leer lassen, um das Verzeichnis der ausführbaren Datei zu verwenden",
+      "terminationMode": "Beendigungsmodus",
+      "terminationModeHelp": "Graceful wird empfohlen, da das Tool damit sauber heruntergefahren wird. Wenn ein Tool nicht reagiert, helfen Force und Force by name weiter.",
+      "sendCloseTwice": "Schließen-Signal zweimal senden",
+      "sendCloseTwiceHelp": "Manche Tools minimieren sich beim ersten Schließen-Signal in den Tray. Aktiviere diese Option, um nach einer Verzögerung ein zweites Schließen zu senden.",
+      "secondCloseDelay": "Verzögerung vor dem zweiten Schließen (Sekunden)",
+      "autoMinimize": "Fenster automatisch minimieren",
+      "autoMinimizeHelp": "Minimiert das Fenster des Tools, nachdem es geöffnet wurde.",
+      "autoMinimizeDelay": "Verzögerung beim Minimieren (Sekunden)",
+      "stopFlash": "Taskleisten-Blinken stoppen",
+      "stopFlashHelp": "Beendet das Blinken in der Taskleiste nach dem Minimieren.",
+      "stopFlashDelay": "Verzögerung bis zum Stoppen des Blinkens (Sekunden)",
+      "preStartDelay": "Verzögerung vor dem Start (ms)",
+      "preStartDelayHelp": "So lange warten, bevor die App gestartet wird. Nützlich, wenn sie auf etwas anderes angewiesen ist, das vorher hochkommen muss.",
+      "postStartDelay": "Verzögerung nach dem Start (ms)",
+      "postStartDelayHelp": "So lange nach dem Start warten, bevor die nächste App gestartet wird. Nützlich für Tools, die einen Moment zum Initialisieren brauchen.",
+      "protectedError": "RaceLab kann sich nicht selbst verwalten - wähle eine andere Anwendung."
+    },
+    "closeDialog": {
+      "addTitle": "App zum Schließen während der Fahrt hinzufügen",
+      "editTitle": "App zum Schließen während der Fahrt bearbeiten",
+      "description": "Diese Anwendung wird automatisch geschlossen, sobald eine Sim gestartet wird.",
+      "namePlaceholder": "App-Name",
+      "appToClose": "Zu schließende Anwendung",
+      "appToClosePlaceholder": "Pfad zur ausführbaren Datei oder einfach MyApp.exe",
+      "appToCloseHelp": "Wird über den Image-Namen erkannt. Der vollständige Pfad ist nicht erforderlich.",
+      "terminationModeHelp": "Graceful wird empfohlen. Nutze Force oder Force by name, falls die Anwendung nicht reagiert.",
+      "protectedError": "RaceLab kann sich nicht selbst schließen - wähle eine andere Anwendung."
+    },
+    "startupMode": {
+      "manual": "Manuell",
+      "withRacelab": "Mit RaceLab",
+      "withSim": "Mit Sim"
+    },
+    "shutdownMode": {
+      "manual": "Manuell (weiter laufen lassen)",
+      "withRacelab": "Mit RaceLab",
+      "withSim": "Mit Sim"
+    },
+    "terminationMode": {
+      "graceful": "Graceful (Prozess signalisieren)",
+      "forceTree": "Force",
+      "forceByName": "Force by name"
+    },
+    "picker": {
+      "title": "laufenden Prozess auswählen",
+      "searchPlaceholder": "Nach Name oder Pfad suchen...",
+      "loading": "Prozesse werden geladen...",
+      "loadError": "Prozesse konnten nicht aufgelistet werden: {{error}}",
+      "noMatches": "Keine passenden Prozesse.",
+      "instancesCount": "{{count}} Instanzen",
+      "pidLabel": "PID {{pid}}",
+      "pathNotAccessible": "Pfad nicht zugänglich (Systemprozess)",
+      "showSystemProcesses": "Systemprozesse anzeigen (ohne Pfad)",
+      "filteredCount": "{{filtered}} von {{total}}",
+      "cancel": "Abbrechen"
+    }
+  }
+}

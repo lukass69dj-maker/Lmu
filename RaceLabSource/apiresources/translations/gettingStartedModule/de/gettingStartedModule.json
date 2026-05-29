@@ -1,0 +1,87 @@
+{
+  "drivertags": {
+    "section1Title": "Behalte die Konkurrenz im Blick",
+    "section2Title": "Wie sich Fahrer-Labels hinzufügen lassen",
+    "section1Content": "Die neue Funktion \"Fahrer-Labels\" ermöglicht es dir, deine Konkurrenten für eine schnelle und einfache Identifizierung zu labeln. Vielleicht bist du auf einen aggressiven Fahrer mit einer schlechten Internetverbindung gestoßen und möchtest dich daran erinnern, falls du ihm wieder begegnest - oder vielleicht hattest du einen beeindruckenden Kampf mit jemandem und möchtest ihn als sauberen Fahrer oder sogar als Freund labeln. Jetzt hast du die Möglichkeit dazu - und du wirst diese Labels in deinen Overlays sehen, wenn wir Aktualisierungen einführen, beginnend mit dem Rennstand.",
+    "section2Content": "Jedes mal wenn du eine Session betrittst, werden die Fahrer, gegen die du antrittst, in der \"kürzlich gefahren\" Liste angezeigt. Wenn du auf \"Fahrer hinzufügen\" klickst, wird dieser Fahrer zu \"Meine gespeicherten Fahrer\" hinzugefügt, wo du ihn labeln und Notizen hinzufügen kannst.",
+    "section2HighlightedMsg": "Alle Fahrer-Labels, die du hinzufügst, werden lokal gespeichert und nicht öffentlich geteilt - es sei denn, du streamst!",
+    "section3Content": "Sobald ein Fahrer in deiner Liste der \"gespeicherten Fahrer\" vorhanden ist, kannst du beliebig viele Labels zuweisen. Diese Fahrer-Labels werden in deinen Overlays ausgegeben, sodass du diese Fahrer leicht identifizieren kannst. Du kannst auch Notizen zu jedem Fahrer hinzufügen, um bestimmte Informationen oder Incidents zu speichern.",
+    "section3Title": "Wie sich Fahrer-Labels verwalten lassen"
+  },
+  "statbot": {
+    "section1Title": "Baue eine Verbindung auf",
+    "section1Content": "Speziell für Streamer erstellt, emöglicht die neue StatBot-Funktion deinen Zuschauern, sich noch näher mit dir verbunden zu fühlen. Sie können eine Reihe von vordefinierten Kommandos in deinem Chat eingeben und der StatBot wird mit entsprechenden Echtzeit-Statistiken antworten - von deiner Podium-Quote bis hin zu deiner aktuellen Kraftstoffmenge und der Streckentemperatur.",
+    "section1HighlightedMsg": "Du musst sicherstellen, dass dein Twitch-Konto verbunden ist, damit diese Funktion verwendet werden kann",
+    "section2Content": "Bei der Erstellung des StatBot war es uns wichtig, dir die maximale Kontrolle zu geben; daher kannst du alles anpassen, was der StatBot ausgibt. Du kannst individuell bestimmte Ausgaben aktivieren oder ausschalten und sogar bestimmte Kommandos für den StatBot nur für deine Twitch-Abonnenten freischalten.",
+    "section2Title": "Passe deinen StatBot an"
+  },
+  "vrintegration": {
+    "featureName": "Einstieg in VR",
+    "welcome": {
+      "content": "Mit Racelab VR holst du dir deine Sim-Racing-Overlays in die VR. Erlebe beste Performance, intuitive Steuerung und volle Kompatibilität. Deine Overlays fühlen sich natürlich an und reagieren sofort, ohne dein System zu belasten.",
+      "title": "Willkommen bei Racelab VR!"
+    },
+    "overlaysets": {
+      "item1": "Erstelle mehrere Overlay-Sets",
+      "title": "Overlay-Sets",
+      "item2": "Positioniere Overlays in VR genau dort, wo du sie haben willst.",
+      "item3": "Wechsle schnell zwischen Sets per Tastendruck.",
+      "content2": "Das gibt dir die Freiheit, deine Overlays sofort an jede Rennsituation anzupassen.",
+      "content1": "Mit Overlay-Sets kannst du verschiedene Konfigurationen für unterschiedliche Szenarien erstellen."
+    },
+    "compability": {
+      "title": "Kompatibilität",
+      "content": "Unterstützte Plattformen: OpenXR, OpenVR und OpenComposite.",
+      "btnlabel": "Erfahre mehr"
+    },
+    "moreinfo": {
+      "content": "In unserer Dokumentation findest du alle Details zu Installation, Nutzung, erweiterten Einstellungen und mehr.",
+      "title": "Mehr Informationen",
+      "btnlabel": "Zur Dokumentation"
+    },
+    "videoTitle": "Übersichts-Video"
+  },
+  "raceevents": {
+    "featureName": "Renn-Ereignis",
+    "section1": {
+      "title": "Rückschau entscheidende Momente",
+      "p1": "Nutze die Renn-Ereignis Unterstützung, um direkt zu wichtigen Momente Deiner Session zu springen, ohne durch Wiederholung spulen zu müssen.",
+      "p2": "Verschiebe das Fenster oder passe die Größe gemäß Deiner Anforderung an, Größe und Position bleiben gespeichert."
+    },
+    "section2": {
+      "title": "Reiter: Gegner",
+      "content": "Wähle einen oder mehrere Gegner aus, deren Ereignisse neben Deinen eigenen angezeigt werden, um leicht zu sehen wie sie abschneiden."
+    },
+    "section4": {
+      "content": "Jemand ist ständig schneller? Wähle den Fahrer im Runden-Spion aus, um sofort seine beste Runde zu sehen und wo die Rundenzeit gewonnen wird.",
+      "title": "Reiter: Runden-Spion"
+    },
+    "section3": {
+      "title": "Reiter: Platzierung",
+      "content": "Springe direkt aus der Platzierungs-Liste zur Fahrer-Sicht eines beliebigen Fahrers, um Zweikämpfe, Tempoänderungen oder die Entwicklung eines Rennens zu sehen."
+    },
+    "section5": {
+      "title": "Rückschau Markierung",
+      "content": "Drücke deine Tastenzuweisung 'Rückschau Markierung' während der Fahrt, um eine individuelle Markierung zu setzen und nach dem Rennen schnell zu diesem Moment zurückzukehren."
+    }
+  },
+  "gamesetup": {
+    "featureName": "Spiel-Einrichtung",
+    "section1": {
+      "title": "Übersicht",
+      "content": "Für die meisten unterstützen Spiele kann Racelab die Verbindung zum Spiel automatisch konfigurieren."
+    },
+    "section2": {
+      "title": "LMU und rFactor2",
+      "content": "Für rFactor2 und LMU muss Racelab den Installationsordner kennen, um die Einrichtung zu vervollständigen. Da beide Spiele exklusiv über Steam laufen, wird dies üblicherweise für dich automtisch erkannt. Eine manuelle Anpassung ist nicht möglich. Bitte beachte, dass ein Neustart von Steam erforderlich sein kann, wenn du kürzlich Änderungen an der Steam-Bibliothek vorgenommen hast (Spiel installiert), um das Manifest zu aktualisieren und Racelab die korrekte Erkennung zu ermöglichen."
+    },
+    "section3": {
+      "content": "Sofern dein Steam Spiel installiert ist und in Steam angezeigt wird, jedoch hier nicht erkannt wird, starte Steam neu. Manchmal wird das Steam-Manifest oder der Zwischenspeicher nicht korrekt aktualisiert und ein Steam-Neustart behebt dieses Problem.",
+      "title": "Spiel installiert, jedoch nicht erkannt"
+    },
+    "section4": {
+      "title": "Manuelle Einrichtung",
+      "content": "Falls Du es vorziehst, das Spiel nicht automatisch von Racelab konfigurieren zu lassen, kannst du die Einstellungen jederzeit manuell vornehmen. Folge der Anleitung unter <link /> um das Spiel zu konfiguerien. Du kannst weiterhin hierher zurückkehren und abgleichen, ob deine Einstellungen korrekt sind."
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "friendsLapTimes": {
+    "showBestLaptimesFilter": {
+      "best0": "B0",
+      "best0Tooltip": "Älä näytä yhtäkään parasta kierrosaikaa listalla",
+      "best1": "B1",
+      "best1Tooltip": "Näytä 1 paras kierrosaika listalla",
+      "best3": "B3",
+      "best3Tooltip": "Näytä 3 parasta kierrosaikaa listalla",
+      "best5": "B5",
+      "best5Tooltip": "Näytä 5 parasta kierrosaikaa listalla"
+    },
+    "tableColumns": {
+      "delta": "Delta",
+      "friendsDelta": "Ystävien delta",
+      "iRating": "iRating",
+      "laptime": "Kierrosaika",
+      "name": "Nimi"
+    },
+    "title": "Ystävät"
+  },
+  "lapTimeTypes": {
+    "qualiLaptimeAverage": "Aika-ajon kierroksien keskiarvo",
+    "qualiLaptimeBest": "Paras aika-ajon kierrosaika",
+    "raceLaptimeAverage": "Kilpailun kierroksien keskiarvo",
+    "raceLaptimeBest": "Paras kilpailun kierrosaika"
+  },
+  "paceGraph": {
+    "averagePace": "Keskiarvoinen vauhti",
+    "badPace": "Huono vauhti",
+    "fastPace": "Nopea vauhti",
+    "noPace": "Ei vauhtia",
+    "offPace": "Pois vauhdista"
+  },
+  "raceStatsTab": {
+    "mostRacesTable": {
+      "columns": {
+        "races": "Kisat"
+      }
+    },
+    "mostWinsTable": {
+      "columns": {
+        "irating": "iRating",
+        "name": "Nimi",
+        "wins": "Voitot"
+      }
+    },
+    "overallIncidentsTable": {
+      "columns": {
+        "incidents": "Tapahtumat"
+      }
+    },
+    "positionsGainedTable": {
+      "columns": {
+        "gained": "Saatu"
+      }
+    },
+    "top5HypeTable": {
+      "columns": {
+        "top5": "Top5"
+      }
+    }
+  },
+  "thisWeekIsOnlyForPro": "Tämän viikon data vaatii Pro-jäsenyyttä.",
+  "requireProMembership": "vaatii pro-jäsenyyden"
+}

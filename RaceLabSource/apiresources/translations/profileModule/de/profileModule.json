@@ -1,0 +1,22 @@
+{
+  "addSocialLoginLabel": "weitere Anmeldemethode hinzufügen",
+  "connectedSocialLoginsTitle": "verbundene Social Logins",
+  "linkProviderBtnLabel": "{{provider}} verknüpfen",
+  "logoutBtnLabel": "abmelden",
+  "messages": {
+    "socialLoginLinked": "Dein Social-Konto wurde erfolgreich verknüpft.",
+    "socialLoginLinkedTitle": "Verknüpft",
+    "socialLoginUnlinkFailed": "{{provider}} konnte nicht getrennt werden. Bitte versuche es erneut.",
+    "socialLoginUnlinkFailedTitle": "Trennen fehlgeschlagen",
+    "socialLoginUnlinked": "{{provider}} wurde von deinem Konto getrennt.",
+    "socialLoginUnlinkedTitle": "Getrennt"
+  },
+  "unlinkBtnLabel": "Trennen",
+  "unlinkBtnTitle": "Diese Social-Anmeldung trennen",
+  "unlinkCancelBtnLabel": "Abbrechen",
+  "unlinkConfirmBtnLabel": "Entfernen",
+  "unlinkConfirmLabel": "Trennen?",
+  "currentLoginBadgeLabel": "Aktuell",
+  "steamNotVerifiedBadgeLabel": "Nicht verifiziert",
+  "steamNotVerifiedTooltip": "Mit Steam verknüpfen, um zu verifizieren"
+}

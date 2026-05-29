@@ -1,0 +1,87 @@
+{
+  "drivertags": {
+    "section1Title": "keep track of your competitors",
+    "section1Content": "The new Driver Tags feature allows you to mark your competitors for quick and easy recognition. Perhaps you've come across an aggressive driver with a poor internet connection, and you want to remind yourself of that in case you encounter them again - or maybe you had a stunning battle with someone and you want to mark them as a clean driver or even a friend. Now you can - and you'll see those tags across your overlays as we roll out updates, starting with the standings.",
+    "section2Title": "how to add drivers",
+    "section2Content": "Each time you load into a session, the drivers you're competing against will appear in the \"recently raced\" list. Clicking \"Add driver\" will save that driver to \"My saved drivers\", where you can then tag them and add notes.",
+    "section2HighlightedMsg": "Any tags you assign are stored locally and wont be shared with anyone - unless you're streaming!",
+    "section3Title": "how to manage your tagged drivers",
+    "section3Content": "Once drivers are in your \"saved drivers\" list, you can add as many tags as you like. These tags will appear on your overlays so that you can easily identify these drivers. You can also add text notes to any driver to record specific information or incidents."
+  },
+  "statbot": {
+    "section1Title": "build a connection",
+    "section1Content": "Built specially for streamers, the new StatBot feature allows your audience to feel even more connected to you. They can type a pre-defined range of questions into your chat, and StatBot will answer them with real-time statistics - and its answers can range from your podium percentage to your current fuel level and track temperature.",
+    "section1HighlightedMsg": "you'll need to ensure your Twitch account is linked for this feature to work",
+    "section2Title": "customise your statbot",
+    "section2Content": "When we built StatBot, our goal was to give you as much control as possible; so you can customise everything it does. You can enable and disable specific individual prompts, and you can even restrict certain prompts to be only available to your Twitch subscribers."
+  },
+  "vrintegration": {
+    "featureName": "Getting Started With VR",
+    "videoTitle": "Video Overview",
+    "welcome": {
+      "content": "Racelab VR brings your sim racing overlays into virtual reality with the best performance, smoothest interaction, and full headset compatibility. This integration ensures your overlays feel natural and responsive while keeping system impact as low as possible.",
+      "title": "Welcome to Racelab VR!"
+    },
+    "overlaysets": {
+      "item1": "Create multiple overlay sets",
+      "title": "Overlay Sets",
+      "content1": "Overlay Sets let you create different configurations of overlays for various scenarios.",
+      "item2": "Position overlays in VR exactly where you want them.",
+      "item3": "Quickly switch between sets using a key binding.",
+      "content2": "This gives you the flexibility to adapt your overlays to any race situation instantly."
+    },
+    "compability": {
+      "title": "Compatibility",
+      "content": "Supported Platforms: OpenXR, OpenVR, and OpenComposite are supported.",
+      "btnlabel": "Learn more"
+    },
+    "moreinfo": {
+      "content": "Visit our documentation for more details, including installation, usage, advanced settings, and more.",
+      "title": "More Information",
+      "btnlabel": "Visit documentation"
+    }
+  },
+  "raceevents": {
+    "featureName": "Race Events",
+    "section1": {
+      "title": "Review Key Moments",
+      "p1": "Use the Race Events companion window to jump directly to important moments in your session, no more scrubbing through replays.",
+      "p2": "Move/resize the window to your preference, it will remember it's position and size."
+    },
+    "section2": {
+      "title": "Tab: Opponents",
+      "content": "Select one or more drivers to display their events alongside your own, making it easy to see how they're performing."
+    },
+    "section4": {
+      "content": "See someone consistently faster? Select them in Lap Spy to instantly review their fastest lap and learn where they gained time.",
+      "title": "Tab: Lap Spy"
+    },
+    "section3": {
+      "title": "Tab: Standings",
+      "content": "Navigate to any driver's point of view straight from the standings list to understand battles, pace changes, and race evolution."
+    },
+    "section5": {
+      "title": "Review Mark",
+      "content": "Press your 'Review Mark' keybind while driving to drop a custom event marker and quickly revisit that moment after the race."
+    }
+  },
+  "gamesetup": {
+    "featureName": "Game Setup",
+    "section1": {
+      "title": "Overview",
+      "content": "For most supported games, Racelab can automatically configure the connection between the game and Racelab."
+    },
+    "section2": {
+      "title": "LMU and rFactor2",
+      "content": "For rFactor2 and LMU, Racelab needs to know the installation folder to complete the setup. Since both titles are Steam exclusive, automatic detection usually works well for you. A manual override is not available. Please note that when you made recent changes to your Steam library (installed the game), a Steam restart might be required to update the manifests and allow Racelab to detect the installation folder correctly."
+    },
+    "section3": {
+      "content": "If your Steam game is installed and shown as installed in Steam but is not detected here, try restarting Steam. Sometimes the Steam manifests or caches are not updated correctly and a Steam restart resolves the issue.",
+      "title": "Game installed but not detected"
+    },
+    "section4": {
+      "title": "Manual Setup",
+      "content": "If you prefer Racelab not to configure your game automatically, you can always complete the setup manually. Follow the guides at <link /> to configure your games. You can still come here and verify whether your setup is correct."
+    }
+  }
+}

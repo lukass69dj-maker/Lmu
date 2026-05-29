@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE martif PUBLIC "ISO 12200:1999A//DTD MARTIF core (DXFcdV04)//EN" "TBXcdv04.dtd">
+<martif type="TBX" xml:lang="en">
+    <martifHeader>
+        <fileDesc>
+            <sourceDesc>
+                <p>Translate Toolkit</p>
+            </sourceDesc>
+        </fileDesc>
+    </martifHeader>
+    <text>
+        <body>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>Safety rating</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>Safety rating</term></tig></langSet>
+                <descrip>More understandable than a pure translation</descrip>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>Animation</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>Animation</term></tig></langSet>
+                <descrip>Animation is in the french dictionnary</descrip>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>gentlemen</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>gentlemen</term></tig></langSet>
+                <descrip>More understandable than a pure translation</descrip>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>Incidents</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>Incidents</term></tig></langSet>
+                <descrip>Incidents is in the french dictionnary</descrip>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>discord server</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>Serveur discord</term></tig></langSet>
+                <descrip>No translation for discord</descrip>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>ACC</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>ACC</term></tig></langSet>
+                <descrip>No translation for ACC</descrip>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>options</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>options</term></tig></langSet>
+                <descrip>Same word in French</descrip>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>F1</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>F1</term></tig></langSet>
+                <descrip>No translation for this word</descrip>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>off</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>off</term></tig></langSet>
+                <descrip>Translation would be too wide for a good lisibility on Racelab buttons</descrip>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>Outlap</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>Tour de sortie</term></tig></langSet>
+                <descrip>The out lap is the first lap after the driver leaves the pits</descrip>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>Rotation</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>Rotation</term></tig></langSet>
+                <descrip>Same word in French</descrip>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>widgets</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>widgets</term></tig></langSet>
+                <descrip>better to not translate, well known by french people</descrip>
+            </termEntry>
+            <termEntry id="overlays">
+                <langSet xml:lang="en"><tig><term>Overlays</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term></term></tig></langSet>
+            </termEntry>
+            <termEntry id="Overlay">
+                <langSet xml:lang="en"><tig><term>Overlay</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term></term></tig></langSet>
+            </termEntry>
+        </body>
+    </text>
+</martif>

@@ -1,0 +1,22 @@
+{
+  "addSocialLoginLabel": "add another sign-in method",
+  "connectedSocialLoginsTitle": "connected social logins",
+  "linkProviderBtnLabel": "Link {{provider}}",
+  "logoutBtnLabel": "logout",
+  "messages": {
+    "socialLoginLinked": "Your social account was linked successfully.",
+    "socialLoginLinkedTitle": "Linked",
+    "socialLoginUnlinkFailed": "Could not unlink {{provider}}. Please try again.",
+    "socialLoginUnlinkFailedTitle": "Unlink failed",
+    "socialLoginUnlinked": "{{provider}} was unlinked from your account.",
+    "socialLoginUnlinkedTitle": "Unlinked"
+  },
+  "unlinkBtnLabel": "Unlink",
+  "unlinkBtnTitle": "Unlink this social login",
+  "unlinkCancelBtnLabel": "Cancel",
+  "unlinkConfirmBtnLabel": "Remove",
+  "unlinkConfirmLabel": "Unlink?",
+  "currentLoginBadgeLabel": "Current",
+  "steamNotVerifiedBadgeLabel": "Not verified",
+  "steamNotVerifiedTooltip": "Link with Steam to verify"
+}

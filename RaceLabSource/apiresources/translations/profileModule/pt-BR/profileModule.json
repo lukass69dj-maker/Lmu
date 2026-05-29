@@ -1,0 +1,22 @@
+{
+    "addSocialLoginLabel": "adicionar outro método de login",
+    "connectedSocialLoginsTitle": "logins sociais conectados",
+    "linkProviderBtnLabel": "Vincular {{provider}}",
+    "logoutBtnLabel": "logout",
+    "messages": {
+        "socialLoginLinked": "Sua conta social foi vinculada com sucesso.",
+        "socialLoginLinkedTitle": "Vinculado",
+        "socialLoginUnlinkFailed": "Não foi possível desvincular {{provider}}. Tente novamente.",
+        "socialLoginUnlinkFailedTitle": "Falha ao desvincular",
+        "socialLoginUnlinked": "{{provider}} foi desvinculado da sua conta.",
+        "socialLoginUnlinkedTitle": "Desvinculado"
+    },
+    "unlinkBtnLabel": "Desvincular",
+    "unlinkBtnTitle": "Desvincular este login social",
+    "unlinkCancelBtnLabel": "Cancelar",
+    "unlinkConfirmBtnLabel": "Remover",
+    "unlinkConfirmLabel": "Desvincular?",
+    "currentLoginBadgeLabel": "Atual",
+    "steamNotVerifiedBadgeLabel": "Não verificado",
+    "steamNotVerifiedTooltip": "Vincule com o Steam para verificar"
+}

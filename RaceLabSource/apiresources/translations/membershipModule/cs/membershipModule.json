@@ -1,0 +1,8 @@
+{
+  "manageMembership": {
+    "currentPlan": "Plán {{name}} je aktivní",
+    "currentPlanExpires": "Platnost vašeho aktuálního plánu vyprší: {{date}}",
+    "currentPlanRenews": "Váš aktuální plán se obnoví: {{date}}",
+    "manageMembershipBtnLabel": "Spravovat členství"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "layoutEditor": {
+    "backToLayoutsBtnLabel": "Presetări",
+    "screenOptions": "ecran {{num}}"
+  },
+  "layoutListItem": {
+    "badges": {
+      "allCars": "toate mașinile",
+      "allCategories": "toate categoriile",
+      "allGameModes": "toate modurile de joc",
+      "allSeries": "toate seriile",
+      "allSessions": "toate sesiunile"
+    }
+  },
+  "newLayoutLabel": "presetare nouă",
+  "openDemoLayoutsBtnLabel": "demo",
+  "openDemoLayoutsSubTitle": "deschide în modul overlay demo",
+  "openLayoutsBtnLabel": "deschide presetările",
+  "openLayoutsSubTitle": "deschide în modul overlay",
+  "editTags": {
+    "addNew": "Adaugă un tag nou:",
+    "title": "Tag-uri"
+  },
+  "publishLayoutForm": {
+    "hasBeenPublishedBefore": "<b>Notă: </b>Această presetare a mai fost publicată. Încărcarea va suprascrie toate datele publicate anterior.",
+    "publishNote": "<b>Notă: </b>Publicând această presetare, va fi listată cu numele tău de utilizator și un link către profilul tău Racelab.",
+    "uploadLayout": "Încarcă presetarea",
+    "noOverlaysError": "Această presetare nu are overlay-uri. Adaugă cel puțin un overlay înainte de publicare."
+  },
+  "publishLayout": {
+    "title": "Publică presetarea în comunitate",
+    "viewInCommunityLayouts": "Vezi în presetările comunității",
+    "selectLayoutToUpload": "Alege presetarea pe care vrei să o încarci"
+  },
+  "layoutsPage": {
+    "off": "Oprit",
+    "typeToFilter": "scrie pentru a filtra",
+    "autoOpen": "Deschidere auto",
+    "becomePro": "Devino membru Pro",
+    "autoLayoutSelection": "Selecție auto presetare",
+    "generatingPreviews": "Așteptați, se generează previzualizările pentru presetări",
+    "layoutActivationModeTooltip": "Setează selecția presetării pe auto pentru a alege presetarea care se potrivește cel mai bine pe baza regulilor de activare. Setează pe manual dacă vrei să decizi tu ce presetare să activezi.",
+    "autoOpenTooltip": "Deschide automat overlay-ul Presetări când pornește Racelab",
+    "closeLayouts": "Oprește presetările",
+    "manual": "Manual",
+    "openLayouts": "Pornește presetările",
+    "disabledProOnlyTooltip": "Buton dezactivat, aceasta este o funcție pro."
+  },
+  "editDescription": {
+    "title": "Descriere",
+    "text": "Descrie presetarea ta și inspirația din spatele ei. Ce face acest design unic sau potrivit nevoilor tale? Concentrează-te doar pe detalii specifice presetării — evită linkuri, promoții externe sau conținut nerelevant. Abuzul poate duce la ștergere."
+  },
+  "previewGenerator": {
+    "publishing": "Se publică"
+  },
+  "layoutMetaVertical": {
+    "all": "Toate"
+  },
+  "layoutPublishedPage": {
+    "title": "Succes!",
+    "communityLayoutLink": "Vezi în presetările comunității",
+    "yourLayoutsLink": "Mergi la presetările tale",
+    "message": "Mulțumim că ai pus la dispoziție presetarea pentru comunitate."
+  },
+  "communityLayoutListItem": {
+    "unknown": "necunoscut",
+    "madeBy": "Creat de"
+  },
+  "layoutSessionTypes": {
+    "screenTitle": "Ecranul tău",
+    "streamingTitle": "Stream"
+  }
+}

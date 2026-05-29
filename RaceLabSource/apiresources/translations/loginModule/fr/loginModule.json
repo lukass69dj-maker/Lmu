@@ -1,0 +1,24 @@
+{
+  "cantSignIn": "impossible de se connecter ?",
+  "clickHere": "Clique ici",
+  "errors": {
+    "severNotRunning": {
+      "hint1": "De temps en temps, les antivirus peuvent bloquer l'application. Essaie d'ajouter RaceLab à la liste blanche de ton antivirus. Les antivirus ont parfois aussi une fonction de « protection en temps réel » où l'application peut être bloquée. Assure-toi que RaceLab est aussi en liste blanche à cet endroit.",
+      "hint2": "RaceLab utilise le port {{number}}, qui est essentiel au bon fonctionnement de l'application. Parfois, d'autres applications peuvent utiliser ce même port, ce qui entrera en conflit avec RaceLab quand tu essaieras de le démarrer.",
+      "hint3": "Comment vérifier si le port {{number}} est utilisé ? Ouvre le « Moniteur de ressources » dans Windows, va dans l'onglet « Réseau » et vérifie la section « Ports d'écoute ». Parcours la liste pour vérifier si le port {{number}} y est et tu verras quelle application l'utilise.",
+      "info": "RaceLab n'a pas pu démarrer correctement",
+      "restartAfterDone": "Redémarre RaceLab après ces changements pour voir si le problème est résolu",
+      "subInfo": "Vérifie les points suivants"
+    }
+  },
+  "linkLabel": "lien",
+  "signInBtnLabel": "se connecter",
+  "troubleShootSteps": {
+    "info": "Essaie ce qui suit pour résoudre le problème :",
+    "step1": "assure-toi qu'aucune application ne tourne sur le port <strong>{{port}}</strong>. Si tu ne sais pas comment vérifier, regarde ce qui suit :",
+    "step2": "assure-toi d'avoir Chrome installé",
+    "step3": "essaie de télécharger la dernière version depuis le site racelab.app :",
+    "step4": "si tu rencontres encore des problèmes, contacte-nous directement sur notre canal Discord :",
+    "stepsCompletedBtnLabel": "étapes terminées"
+  }
+}

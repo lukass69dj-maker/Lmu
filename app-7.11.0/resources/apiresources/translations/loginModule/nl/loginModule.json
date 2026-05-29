@@ -1,0 +1,24 @@
+{
+  "cantSignIn": "Problemen met het aanmelden?",
+  "clickHere": "Klik hier",
+  "errors": {
+    "severNotRunning": {
+      "hint1": "Soms kunnen anti-virus programma's de applicatie blokkeren. Probeer dan om RaceLab toe te voegen aan de whitelist van uw anti-virus programma. Soms hebben anti-virus programma's ook een 'live protection' sectie waar dit geblokkeerd kan zijn. Zorg ervoor dat RaceLab ook daar ge-whitelist is.",
+      "hint2": "RaceLab gebruikt poort {{number}}, wat essentieel is voor de applicatie om correct te werken. Soms kunnen andere apps dezelfde poort gebruiken en kan dat conflicten opleveren wanneer je RaceLab tracht te starten.",
+      "hint3": "Hoe controleer je of poort {{number}} gebruikt wordt? Open 'Resource Manager' in Windows, ga naar de 'Netwerk' tab en controleer de 'listening ports' sectie. Ga door de lijst om te controleren of poort {{number}} ertussen staat en zo kan je zien welk andere programma het eventueel ook gebruikt.",
+      "info": "RaceLab kan niet correct opstarten",
+      "restartAfterDone": "Gelieve RaceLab te herstarten na deze wijzigingen om te controleren of het probleem werd opgelost",
+      "subInfo": "Zorg ervoor dat je volgende zaken nakijkt"
+    }
+  },
+  "linkLabel": "link",
+  "signInBtnLabel": "aanmelden",
+  "troubleShootSteps": {
+    "info": "Probeer onderstaande om het probleem op te lossen:",
+    "step1": "Zorg er zeker voor dat je geen andere applicatie draait op poort <strong>{{port}}</strong>. Indien je niet weet hoe je dit kan bekijken, gelieve onderstaande te bekijken:",
+    "step2": "Zorg ervoor dat Google Chrome geïnstalleerd is.",
+    "step3": "Gelieve de laatste versie te downloaden op de racelab.app website:",
+    "step4": "Indien je nog steeds problemen hebt, gelieve ons te contacteren via ons Discord kanaal:",
+    "stepsCompletedBtnLabel": "Stappen volbracht"
+  }
+}

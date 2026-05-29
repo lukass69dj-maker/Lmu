@@ -1,0 +1,87 @@
+{
+  "drivertags": {
+    "section1Title": "ține evidența concurenților tăi",
+    "section1Content": "Noua funcție Driver Tags îți permite să marchezi concurenții pentru o recunoaștere rapidă și ușoară. Poate ai întâlnit un pilot agresiv cu o conexiune slabă la internet și vrei să îți amintești de asta data viitoare când îl întâlnești — sau poate ai avut o luptă spectaculoasă cu cineva și vrei să îl marchezi ca pilot curat sau chiar prieten. Acum poți — iar tag-urile vor apărea pe overlay-urile tale pe măsură ce lansăm actualizări, începând cu clasamentul.",
+    "section2Title": "cum adaugi piloți",
+    "section2Content": "De fiecare dată când intri într-o sesiune, piloții cu care concurezi vor apărea în lista \"văzuți recent\". Apăsând \"Adaugă pilot\" vei salva acel pilot în \"Piloții mei salvați\", unde îi poți atribui tag-uri și adăuga notițe.",
+    "section2HighlightedMsg": "Tag-urile atribuite sunt stocate local și nu vor fi partajate cu nimeni — cu excepția cazului în care faci streaming!",
+    "section3Title": "cum gestionezi piloții cu tag-uri",
+    "section3Content": "Odată ce piloții sunt în lista \"piloți salvați\", poți adăuga oricâte tag-uri dorești. Aceste tag-uri vor apărea pe overlay-urile tale pentru a putea identifica ușor piloții. Poți adăuga și notițe text la orice pilot pentru a înregistra informații specifice sau incidente."
+  },
+  "statbot": {
+    "section1Title": "construiește o conexiune",
+    "section1Content": "Conceput special pentru streameri, noua funcție StatBot permite publicului tău să se simtă și mai conectat la tine. Pot scrie o serie de întrebări predefinite în chat, iar StatBot le va răspunde cu statistici în timp real — de la procentajul de podiumuri până la nivelul curent de carburant și temperatura asfaltului.",
+    "section1HighlightedMsg": "trebuie să te asiguri că contul tău Twitch este conectat pentru ca această funcție să funcționeze",
+    "section2Title": "personalizează-ți statbot-ul",
+    "section2Content": "Când am construit StatBot, scopul nostru a fost să îți oferim cât mai mult control posibil; astfel poți personaliza tot ce face. Poți activa și dezactiva prompturi individuale și poți restricționa anumite prompturi să fie disponibile doar pentru abonații tăi Twitch."
+  },
+  "vrintegration": {
+    "videoTitle": "Sumar Video",
+    "welcome": {
+      "content": "Racelab VR aduce overlay-urile tale în realitatea virtuală cu cea mai bună performanță, cea mai ușoară interacțiune și compatibilitate deplină a echipamentului. Această integrare îți asigură că overlay-urile tale se simt naturale si rapide, in timp ce păstrează impactul minim asupra sistemului tău.",
+      "title": "Bine ai venit pe Racelab VR!"
+    },
+    "overlaysets": {
+      "item2": "Poziționează overlay-urile în VR exact unde vrei să le găsești.",
+      "title": "Seturi Overlay",
+      "content1": "Seturi Overlay îți dă voie să creezi diferite configurații de overlay-uri pentru diferite scenarii.",
+      "item1": "Crează seturi multiple pentru overlay",
+      "item3": "Schimbă rapid între seturi folosind o combinație de taste.",
+      "content2": "Îți oferă flexibilitatea de a-ți adapta overlay-urile la orice situație instant."
+    },
+    "compability": {
+      "content": "Platforme suportate: OpenXR, OpenVR și OpenComposite.",
+      "title": "Compatibilitate",
+      "btnlabel": "Vezi mai multe"
+    },
+    "featureName": "Inițiere VR",
+    "moreinfo": {
+      "title": "Mai multe informații",
+      "content": "Vizitează documentația noastră pentru mai multe detalii, incluzând instalare, utilizare, setări avansate, etc.",
+      "btnlabel": "Vizitează documentația"
+    }
+  },
+  "gamesetup": {
+    "featureName": "Configurare joc",
+    "section1": {
+      "title": "Prezentare generală",
+      "content": "Pentru majoritatea jocurilor suportate, Racelab poate configura automat conexiunea dintre joc și Racelab."
+    },
+    "section2": {
+      "title": "LMU și rFactor2",
+      "content": "Pentru rFactor2 și LMU, Racelab trebuie să cunoască folderul de instalare pentru a finaliza configurarea. Deoarece ambele titluri sunt exclusive Steam, detectarea automată funcționează de obicei bine. Nu există o opțiune de configurare manuală. Rețineți că dacă ați făcut modificări recente în biblioteca Steam (instalat jocul), poate fi necesară o repornire a Steam pentru a actualiza manifestele și a permite Racelab să detecteze corect folderul de instalare."
+    },
+    "section3": {
+      "content": "Dacă jocul Steam este instalat și apare ca instalat în Steam, dar nu este detectat aici, încearcă să repornești Steam. Uneori manifestele sau cache-urile Steam nu sunt actualizate corect și o repornire a Steam rezolvă problema.",
+      "title": "Jocul instalat dar nedetectat"
+    },
+    "section4": {
+      "title": "Configurare manuală",
+      "content": "Dacă preferi ca Racelab să nu configureze jocul automat, poți finaliza configurarea manual. Urmează ghidurile de la <link /> pentru a configura jocurile. Poți verifica în continuare aici dacă configurarea ta este corectă."
+    }
+  },
+  "raceevents": {
+    "featureName": "Evenimente curse",
+    "section1": {
+      "title": "Vezi Momentele Cheie",
+      "p1": "Folosește fereastra Evenimente Cursă pentru a sări direct la momentele importante din sesiunea ta, fara a mai trece prin replay-uri.",
+      "p2": "Mișcă/redimensionează fereastra după bunul plac. Va reține poziția si dimensiunea."
+    },
+    "section2": {
+      "title": "Fereastră: Oponenți",
+      "content": "Alege unul sau mai mulți piloți pentru a le afișa evenimentele împreună cu ale tale, pentru a vedea mai ușor cum performează."
+    },
+    "section4": {
+      "content": "Vezi pe cineva constant mai rapid? Selectează-i în Spion Tur pentru a vedea instant cel mai rapid tur al lor și învăța unde au câștigat timp.",
+      "title": "Fereastră: Spion Tur"
+    },
+    "section3": {
+      "title": "Fereastră: Clasament",
+      "content": "Navighează la POV-ul oricărui pilot direct din clasament pentru a înțelege luptele, consistența si evoluția în cursă."
+    },
+    "section5": {
+      "title": "Review Mark",
+      "content": "Apasă pe combinația \"Review Mark\" în timp ce conduci, pentru a pune un marker pe care să-l revizitezi după cursă."
+    }
+  }
+}

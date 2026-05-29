@@ -1,0 +1,15 @@
+{
+  "gopromodule": {
+    "content": "Cu abonament pro, vei primi opțiuni și modificări extra. De asemenea vei ajuta echipa să aducă mai multe opțiuni minunate aplicației.",
+    "title": "ajută aplicația, alege pro!"
+  },
+  "rlroadmap": {
+    "title": "roadmap racelab",
+    "description": "Trimite-ne feedback-ul tău și potențiale idei! Implică-te în roadmap-ul de dezvoltare."
+  },
+  "giftmembership": {
+    "title": "Oferă cadou un abonament racelab",
+    "description": "Oferă 3 luni, 6 luni sau 1 an prietenilor cu noua noastră opțiune pentru cadouri",
+    "giftButtonLabel": "oferă abonament"
+  }
+}

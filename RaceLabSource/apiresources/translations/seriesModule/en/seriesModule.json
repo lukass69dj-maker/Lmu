@@ -1,0 +1,66 @@
+{
+  "friendsLapTimes": {
+    "showBestLaptimesFilter": {
+      "best0": "B0",
+      "best0Tooltip": "Don't include any best laptime to the list",
+      "best1": "B1",
+      "best1Tooltip": "include 1 best laptime to the list",
+      "best3": "B3",
+      "best3Tooltip": "include 3 best laptimes to the list",
+      "best5": "B5",
+      "best5Tooltip": "include 5 best laptimes to the list"
+    },
+    "tableColumns": {
+      "delta": "Delta",
+      "friendsDelta": "Friends Delta",
+      "iRating": "iRating",
+      "laptime": "Laptime",
+      "name": "Name"
+    },
+    "title": "friends"
+  },
+  "lapTimeTypes": {
+    "qualiLaptimeAverage": "average qualy laptime",
+    "qualiLaptimeBest": "best qualy laptime",
+    "raceLaptimeAverage": "average race laptime",
+    "raceLaptimeBest": "best race laptime"
+  },
+  "paceGraph": {
+    "averagePace": "Average Pace",
+    "badPace": "Bad Pace",
+    "fastPace": "Fast Pace",
+    "noPace": "No Pace",
+    "offPace": "Off Pace"
+  },
+  "raceStatsTab": {
+    "mostRacesTable": {
+      "columns": {
+        "races": "Races"
+      }
+    },
+    "mostWinsTable": {
+      "columns": {
+        "irating": "iRating",
+        "name": "Name",
+        "wins": "Wins"
+      }
+    },
+    "overallIncidentsTable": {
+      "columns": {
+        "incidents": "Inc."
+      }
+    },
+    "positionsGainedTable": {
+      "columns": {
+        "gained": "Gained"
+      }
+    },
+    "top5HypeTable": {
+      "columns": {
+        "top5": "Top5"
+      }
+    }
+  },
+  "thisWeekIsOnlyForPro": "This week's data require a Pro member level.",
+  "requireProMembership": "requires pro membership"
+}

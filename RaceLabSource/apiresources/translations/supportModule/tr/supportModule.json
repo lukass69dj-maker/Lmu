@@ -1,0 +1,248 @@
+{
+  "discordBtnLabel": "Discord Sunucusu",
+  "helpOnDiscord": "Discord sunucumuzda size yardımcı olacağız:",
+  "moduleInformation": "Ekstra yardıma mı ihtiyacınız var, bazı önerileriniz var mı?",
+  "topics": {
+    "FIRST_STEPS": {
+      "accContent": [
+        "Uygulamayı tamamen uyumlu hale getirmek için ACC'de neyi değiştirmem gerekiyor?",
+        "Aşağıdaki ayarlar, uygulamanın sorunsuz çalışması için çok önemlidir.",
+        "ACC oyunu pencereli (tam ekran) modunda çalışacak. Aşağıdaki adımları izleyin:",
+        "ACC oyununu başlat",
+        "<strong>Seçenekler</strong>'i belirleyin",
+        "<strong>videoyu</strong> seçin",
+        "TAM EKRAN'ı <strong>DEVRE DIŞI</strong> olarak ayarlayın",
+        "Ve sonunda telemetri verilerinizi açmanız gerekir:",
+        "Dosya gezgininizi açın",
+        "Aşağıdaki yola gidin:",
+        "Dosyayı açın ve içeriğini aşağıdaki şekilde değiştirin:",
+        "ACC'yi çalıştırdıysanız, lütfen oyundan çıkın ve ayrıca racelab'i yeniden başlatın"
+      ],
+      "f1Content": [
+        "Uygulamayı tamamen uyumlu hale getirmek için F1'de neyi değiştirmem gerekiyor?",
+        "Aşağıdaki ayarlar, uygulamanın sorunsuz çalışması için çok önemlidir.",
+        "F1 oyunu pencereli (tam ekran) modunda çalışacak. Aşağıdaki adımları izleyin:",
+        "F1 oyununu başlat",
+        "<strong>Oyun seçenekleri</strong>'ni seçin",
+        "<strong>Ayarlar</strong>'ı seçin",
+        "<strong>Grafik Ayarları</strong>'nı seçin",
+        "<strong>Video Modu</strong>'nu seçin",
+        "<strong>Görüntüleme Modu</strong>'nu <strong>Pencereli(tam ekran)</strong> olarak ayarlayın",
+        "Ve sonunda telemetri verilerinizi açmanız gerekir:",
+        "F1 oyununu başlat",
+        "<strong>Oyun seçenekleri</strong>'ni seçin",
+        "<strong>Ayarlar</strong>'ı seçin",
+        "<strong>Telemetri Ayarları</strong>'nı seçin",
+        "<strong>UDP Biçimi</strong>'ni en son UPD sürümüne ayarlayın. F1 2023 ile oynuyorsanız UDP sürümünü <strong>2022</strong> olarak ayarlayın",
+        "<strong>UDP Hızı</strong>'nı <strong>60Hz</strong> olarak ayarlayın"
+      ],
+      "iRacingContent": [
+        "Uygulamayı tamamen uyumlu hale getirmek için iRacing'de neyi değiştirmem gerekiyor?",
+        "Aşağıdaki ayarlar, uygulamanın sorunsuz çalışması için çok önemlidir.",
+        "iRacing pencereli ve kenarlıksız modunu ayarlayın. Bunu oyunun içinde <strong>grafikler</strong> sekmesinde bulabilirsiniz. <strong>Tam Ekran</strong> ve <strong>Kenarlık</strong> kutularının seçimini kaldırın. (görsel olarak bir fark olmayacaktır. Pencereli kenarlıksız mod, tam ekran moduyla tamamen aynı görünmektedir. Bu değişiklikten sonra iRacing'i yeniden başlattığınızdan emin olun.)",
+        "<strong>Max Cars</strong>'ı <strong>63</strong> olarak ayarlayın (bu, performans üzerinde herhangi bir etkiye neden olmaz, bu ayarlar yalnızca ıracing'den kaç sürücüden veri aldığınızla ilgilidir)",
+        "Sıralamalar ve sürücü konumlarıyla ilgili sorunları denemeniz durumunda, ağ bant genişliğinizi iracing'inizin hesap ayarlarında ayarladığınızdan emin olun. Bunu, ircing web sitesinde <i>hesap</i> sayfasının altında bulabilirsiniz. <i>Bağlantı Türü</i>'nü 1Mbit/sn olarak ayarlayın."
+      ],
+      "title": "İlk adım",
+      "rfactor2Content": [
+        "Uygulamayı tamamen uyumlu hale getirmek için Rfactor2'de neyi değiştirmem gerekiyor?",
+        "Aşağıdaki ayarlar, uygulamanın sorunsuz çalışması için çok önemlidir.",
+        "Dll dosyasını indirin:",
+        "Dosyayı steam klasörünüze aşağıdaki yola kopyalayın:",
+        "Rfactor2 oyununu başlat",
+        "Ayarlar simgesine tıklayın",
+        "GAMEPLAY sekmesinde olduğunuzdan emin olun",
+        "PLUGINS bölümünde, <strong>rFactor2SharedMemoryMapPlugin.dll</strong> dosyasını 'açık' duruma getirin",
+        "GRAFİK bölümüne gidin",
+        "GÖRÜNTÜLE bölümünde, video modu için <strong>kenarlıksız</strong>'ı seçin",
+        "Rfactor2'yi yeniden başlatın"
+      ],
+      "assettocorsa": {
+        "title": "Racelab'ı Assetto Corsa ile kurmak için ne yapmam gerekiyor?",
+        "step1": {
+          "title": "Racelab Kütüphane Eklentisinin Kurulumu",
+          "content": "AC eklentisini buradan indirin:",
+          "content2": "Ayıklayın ve bilgisayarınızdaki aşağıdaki klasöre kopyalayın:"
+        },
+        "step2": {
+          "titl": "Oyun İçi Ayar: Eklentiyi Etkinleştir",
+          "content": "Assetto Corsa oyununu açın ve 'Ana Menü'ye tıklayın:",
+          "content2": "Seçenekler menüsüne tıklayınız:",
+          "content3": "Genel alt menüsüne tıklayınız:",
+          "content4": "RacelabLib eklentisini etkinleştir:",
+          "content5": "Assetto Corsa oyununu yeniden başlatın"
+        }
+      },
+      "lmu": {
+        "title": "Uygulamayı tamamen uyumlu hale getirmek için Le Mans Ultimate oyununda neyi değiştirmem gerekiyor?",
+        "subtitle": "Uygulamanın sorunsuz çalışması için aşağıdaki ayarlar çok önemlidir.",
+        "copyToSteamFolder": "Dosyayı steam klasörünüze aşağıdaki yola kopyalayın:",
+        "downloadDll": "Dll dosyasını indirin:",
+        "findAndEdit": "Düzenlemek için aşağıdaki dosyayı bulun ve açın:",
+        "addRacelabPlugin": "Racelab eklentisini dosyaya aşağıdaki şekilde ekleyin:",
+        "saveAndStartGame": "Dosyanın kaydedildiğinden emin olun ve ardından oyunu başlatın.",
+        "restartGame": "oyunu yeniden başlat",
+        "goToGraphicsMenu": "grafik menüsüne tıklayın",
+        "clickOnSettingsMenu": "ayarlar simgesine tıklayın",
+        "windowModeToBorderless": "pencere modunu kenarlıksız olarak ayarla",
+        "verticalSyncToVideo": "videoya dikey senkronizasyonu ayarla",
+        "removeRfactor2Plugin": "Önemli! Yapılandırma dosyanızda 'rFactor2SharedMemoryMapPlugin64'ün listelenip listelenmediğini kontrol edin.",
+        "removeRfactor2PluginOption1": "Eğer orada değilse, herhangi bir işlem yapılmasına gerek yoktur",
+        "downloadCustomPluginConfig": "(isteğe bağlı) Bu dosyaya sahip değilseniz, aşağıdaki bağlantıdan indirebilirsiniz:",
+        "removeRfactor2PluginOption2": "Mevcutsa, Enable = 0 olarak ayarlayarak devre dışı bırakmanız veya tamamen kaldırmanız gerekir"
+      },
+      "ams2Content": [
+        "Uygulamayı tamamen uyumlu hale getirebilmek için AMS2'de neyi değiştirmem gerekiyor?",
+        "Grafik ayarlarında \"Sınır Yok\" modunu ayarlayın.",
+        "'Seçenekler' menüsüne tıklayın.",
+        "'Grafikler ve Performans' seçeneğine tıklayın.",
+        "'Pencere Modu'nu 'Kenar Çerçevesiz' olarak ayarlayın.",
+        "UPD ve Paylaşılan Bellek ayarlarını şu şekilde yapın:",
+        "'Options' menüsüne tıklayın.",
+        "'System' seçeneğine tıklayın.",
+        "'Used Shared Memory' seçeneğini 'Project CARS 2' olarak ayarlayın.",
+        "'UDP Frequency' seçeneğini 'Off' olarak ayarlayın.",
+        "'UDP Protocol Version' seçeneğini 'Project CARS 2' olarak ayarlayın."
+      ]
+    },
+    "HOW_MUCH_RESOURCES_WE_USE": {
+      "contents": [
+        "Bu uygulama ne kadar kaynak/CPU kullanıyor?",
+        "Uygulama, CPU'nuz, belleğiniz ve GPU'nuz için verimli olmaya odaklanılarak oluşturuluyor.",
+        "Hepimiz iRacing'in ne kadar ağır olduğunu biliyoruz ve mümkün olan minimum kaynakları kullanan bir bindirme uygulamasına sahip olmak çok önemlidir",
+        "Şu anda uygulama ortalama bir CPU'da (i5-i7) %1-5'ten fazla CPU kullanmıyor",
+        "AMD 3950x CPU üzerinde kesin ölçüm yapıldı",
+        "<strong>3 bindirme çalıştırma</strong> (Sıralamalar, Göreli Pozisyonlar, Gelişmiş Panel) şu anda <strong>CPU'nun %1,5'ini kullanıyor</strong>."
+      ],
+      "title": "Bu uygulama ne kadar kaynak/CPU kullanıyor?"
+    },
+    "HOW_TO_CONFIGURE": {
+      "contents": [
+        "Katmanları nasıl yapılandırırım?",
+        "Her katman özelleştirilebilir. Bu, katmanda görünen bilgileri değiştirebileceğiniz anlamına gelir.",
+        "Değişikliklerinizin katmanı nasıl etkilediği hakkında size en iyi fikri vermek için her katman, sayfanın üst kısmında bir önizleme gösterecektir. Vurgulanan alan, önizlemenin sayfada bulunduğu yerdir:",
+        "Her katmanın davranışını değiştirebileceğiniz özelleştirilebilir bir paneli vardır. Özelleştirme paneli, katman sayfasının alt tarafında yer almaktadır. <br /> <strong>Göreceli Konumlar</strong> ile bir örnek verelim Vurgulanan alan, değişikliklerinizi katmana uygulayabileceğiniz yerdir:",
+        "Konfigürasyon, aradığınızı bulmayı kolaylaştırmak için genellikle birçok sekmeye ayrılır.",
+        "Bir konfigürasyonu her değiştirdiğinizde, şu anda açık olan tüm katman pencerelerine hemen uygulanacaktır. Bu, katmanlarınızı kapatıp yeniden açmanıza gerek olmadığı, anında değiştirebileceğiniz anlamına gelir."
+      ],
+      "title": "Katmanları nasıl yapılandırabilirim?"
+    },
+    "HOW_TO_REPORT_BUG": {
+      "contents": [
+        "Bir hatayı nasıl bildirebilirim?",
+        "Discord sunucumuza gelin:",
+        "racelab discord sunucusu",
+        "<strong>#report-bug</strong> kanalını bulun ve bulgularınızı bize gönderin. Lütfen spesifik olmaya çalışın."
+      ],
+      "title": "Bir hatayı nasıl bildirebilirim?"
+    },
+    "HOW_TO_SEND_SUGGESTIONS": {
+      "contents": [
+        "Fikirlerimi/önerilerimi nasıl gönderebilirim?",
+        "En kolay yol, discord sunucumuzu kullanmaktır:",
+        "racelab discord sunucusu",
+        "<strong>#suggestions</strong> kanalını bulun ve fikrinizi/önerinizi yayınlayın.",
+        "Topluluğun gücüne inanıyoruz, lütfen kullanmayı seveceğimiz uygulamayı geliştirmek için fikirlerinizi paylaşın."
+      ],
+      "title": "Fikirlerimi/önerilerimi nasıl gönderebilirim?"
+    },
+    "HOW_TO_UPDATE_THE_APP": {
+      "contents": [
+        "Uygulamayı nasıl güncelleyebilirim?",
+        "Uygulamayı güncellemenin temelde iki yolu vardır. Otomatik veya manuel olarak.",
+        "<i>Otomatik güncellemeler:</i> Yeni bir sürüm mevcut olduğunda, uygulama onu arka planda indirir. Güncelleme hazır olduğunda, uygulamanın üstünde bir güncelleme olduğunu bildiren bir bildirim çubuğu göreceksiniz. Bildirim çubuğundaki indir düğmesine tıkladığınızda uygulama kendini güncellemeye başlayacaktır.",
+        "<i>Manuel güncellemeler:</i> RaceLab web sayfasını kullanarak ve indirme düğmesine tıklayarak:",
+        "bağlantı"
+      ],
+      "title": "Uygulamayı nasıl güncelleyebilirim?"
+    },
+    "HOW_TO_USE_OVERLAYS": {
+      "hotToUseOverlayAsStreamer": [
+        "Yayıncı olarak katmanları nasıl kullanabilirim?",
+        "<strong>Katman</strong> menüsünü tıklayın",
+        "Bir katman seçin (ör.: <strong>Göreceli Konumlar</strong>)",
+        "Katman sayfasında gösterilen tarayıcı URL'sini kopyalayın. Örneğimizde aşağıdaki gibidir:",
+        "Çift akışlı bir kurulum kullanıyorsanız, <strong>localhost</strong> bölümünü bilgisayarınızın ip adresiyle değiştirmeniz yeterlidir. Örnek olarak, akış yapmayan bilgisayarınızın ip adresi <strong>192.168.1.15</strong> ise, bu, akış bilgisayarınıza aşağıdaki url ile bindirmeyi yüklemeniz gerektiği anlamına gelir:",
+        "OBS veya benzeri bir akış uygulaması kullanıyorsanız, yeni bir tarayıcı kaynağı ekleyebilir ve önceden kopyalanmış tarayıcı URL'sini buraya yapıştırabilirsiniz",
+        "Oyunu başlatın (Bir sezona katılın)",
+        "Oyun yüklenir yüklenmez, kaplama ekranda görünecektir."
+      ],
+      "howToUseLayouts": [
+        "<strong>Düzenleri</strong> nasıl kullanırım?",
+        "Düzenler, katmanlarınızı düzenlemenin ve farklı oturumlarda yarışırken bir dizi katmanları kullanmanın harika bir yoludur. Layouts, hangi katmanların farklı oturumlarda gösterilmesi gerektiğini tanımlamanız için size dinamikleri verir. Aşağıdaki adımlar sadece kısa bir giriş niteliğindedir. Düzenler karmaşık ve zengin özelliklere sahiptir, bu özelliği kendiniz keşfetmenizi ve/veya düzenler ve bunların nasıl kullanılacağıyla ilgili videoyu izlemenizi öneririz.",
+        "video bağlantısı",
+        "<strong>Yerleşimler</strong> menüsünü tıklayın",
+        "Düzen listesinden bir düzen oluşturun veya açın",
+        "Hangi ekran düzeninin gösterileceğini ayarlayın",
+        "O ekranın çözünürlüğünü ayarlayın",
+        "Katmanlar listesinden bindirmeleri düzen düzenleyicide ekleyin ve taşıyın.",
+        "Şeffaf düzen penceresini açmak için 'düzeni aç' düğmesine tıklayın",
+        "Oyunu başlatın (Bir sezona katılın)",
+        "Oyun yüklenir yüklenmez, düzen ekranda görünecektir. Düzenler hareketli değildir, her zaman kilitli durumdadırlar."
+      ],
+      "howToUseOverlays": [
+        "Katmanlar nasıl kullanırım",
+        "Katmanlar'ı kullanmanın iki yolu vardır. Tek tek <strong>bağımsız</strong> Katmanlar'ı veya <strong>düzen</strong> özelliğini kullanarak."
+      ],
+      "howToUseStandaloneOverlays": [
+        "<strong>bağımsız</strong> Katmanlar'ı nasıl kullanırım?",
+        "<strong>Katman</strong> menüsünü tıklayın",
+        "Bir katman seçin (ör.: <strong>Göreceli Konumlar</strong>)",
+        "Katmanın içinde çalıştığı şeffaf pencereyi açmak için açık katman düğmesine tıklayın",
+        "Oyunu başlatın (Bir sezona katılın)",
+        "Oyun yüklenir yüklenmez, katman ekranda görünecektir. Katmanın üzerine tıklayıp farenizle sürükleyerek tercih ettiğiniz konuma getirebilirsiniz",
+        "(kilitleme/açma) düğmesini kullanarak katman konumunu kilitleyin."
+      ],
+      "title": "Katmanlar nasıl kullanılır?"
+    },
+    "HOW_TO_USE_VR_INTEGRATION": {
+      "credits": ["VR yerel uygulaması için tam kredi:"],
+      "editMode": [
+        "Düzenleme Modu",
+        "Sola - sağa - yukarıya - aşağıya doğru hareket ettirin",
+        "Pencereyi iRacing HUD düzleminde sol yukarı ve aşağı çevirmek için farenin sol düğmesini tıklayın ve basılı tutun, sol düğmeyi basılı tutarken, çeviri ve derinlik değişikliklerinizi sıfırlamak için Orta ( fare tekerleği ) düğmesini tıklayın.",
+        "Çeviri ve derinlik değişikliklerinizi sıfırlamak için Orta ( fare tekerleği ) düğmesine tıklayın.",
+        "Yakınlaştır - Uzaklaştır",
+        "Çeviri modunda sol düğmeyi basılı tutarken sağ düğmeyi basılı tutun, sınır TURUNCU'ya dönüşecek ve iRacing düzleminde katmanın Derinliğini düzenleyebileceksiniz.",
+        "Ardından, katmanı ileri geri hareket ettirmek için fareyi yukarı ve aşağı hareket ettirin.",
+        "Sıfırlamak için, Çeviri modunda sol tıklamayı basılı tutun ve orta düğmeyi tıklayın, çeviri ve derinliği sıfırlayacaktır.",
+        "Rotasyon",
+        "Döndürme Modunu Düzenle Döndürmeyi Düzenle moduna girmek için farenin orta düğmesini basılı tutun, kenarlık PEMBE olarak değişecektir.",
+        "Orta düğmeyi basılı tutarken, katmanın yalpasını ve eğimini değiştirmek için fareyi hareket ettirin.",
+        "Orta düğmeyi basılı tutarken farenin sağ düğmesine tıklayarak dönüşünüzü sıfırlayabilirsiniz."
+      ],
+      "howToUseIt": [
+        "Bu nasıl kullanılır",
+        "VR modunun etkinleştirme",
+        "İlk önce VR modunu etkinleştirmeniz gerekir.",
+        "Vr modu şu anda genel bir ayardır. Bu, bir kez açtığınızda diğer bindirmeler için de etkin olacağı anlamına gelir. Daha sonra bunu çok daha özelleştirilebilir hale getireceğiz.",
+        "İlk Çalıştırma",
+        "Çalıştırdıktan ve ilk seferden sonra, Katmanlar görünümün ortasında görünecektir.",
+        "Düzenleme modu",
+        "Katman pencerelerini düzenlemek için, düzenleme moduna girmek için TAB tuşuna iki kez basın.",
+        "Bir katmanın Düzenleme moduna girildiğinde, çevresinde sarı bir kenarlık görüntülenecektir.",
+        "Bir sonraki pencereyi seçmek için TAB tuşuna basın, uygulama son katman penceresinde TAB tuşuna basıldığında düzenleme modundan çıkacaktır."
+      ],
+      "howToUseOverlaysInVr": ["VR'da katmanlar nasıl kullanırım?", "Videolu hızlı anlatım:"],
+      "installation": [
+        "Kurulum",
+        "Sadece 1 şart var:",
+        "Lütfen VR modunu kullanmadan önce bilgisayarınızda aşağıdaki yazılımın kurulu olduğundan emin olun:"
+      ],
+      "tips": [
+        "İpuçları",
+        "VR'da kalite",
+        "VR'da en iyi kaliteyi elde etmek için 'yazı tipi' ayarlarını maksimuma ayarlayın."
+      ],
+      "title": "VR'da katmanlar nasıl kullanırım?"
+    },
+    "WHAT_KEYBOARD_SHORTCUTS_AVAILABLE": {
+      "contents": [
+        "Uygulamada hangi klavye kısayolları var ?",
+        "Kısayolları ve tuş bağlantılarını tuş ve düğme bağlantıları ayarları sayfasında bulabilir ve değiştirebilirsiniz:",
+        "bağlantı"
+      ],
+      "title": "Uygulamada hangi klavye kısayolları var ?"
+    }
+  }
+}

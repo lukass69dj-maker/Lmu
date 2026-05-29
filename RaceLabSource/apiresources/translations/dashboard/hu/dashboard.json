@@ -1,0 +1,15 @@
+{
+  "gopromodule": {
+    "content": "Pro tagsággal extra funkciókra és testreszabási lehetőségekre tehetsz szert. Ezen felül a csapatot is támogatod, hogy még több nagyszerű funkcióval bővíthessük az alkalmazást.",
+    "title": "támogasd a programot, legyél pro!"
+  },
+  "rlroadmap": {
+    "description": "Küldd el észrevételeidet és ötleteidet nekünk! Vegyél részt a fejlesztési ütemtervünk alakításában.",
+    "title": "RACELAB ütemterv"
+  },
+  "giftmembership": {
+    "title": "Ajándékozz RACELAB tagságot",
+    "description": "Ajándékozz 3 hónapot, 6 hónapot vagy 1 évet bármelyik barátodnak az új ajándékozási lehetőséggel",
+    "giftButtonLabel": "Tagság ajándékozása"
+  }
+}

@@ -1,0 +1,147 @@
+{
+    "standingsTab": {
+        "title": "Classificações",
+        "subtitle": "Acesse rapidamente o ponto de vista de outros pilotos"
+    },
+    "standingsTable": {
+        "pov": "PDV",
+        "p": "P",
+        "fastestLap": "Volta mais rápida",
+        "driver": "Piloto"
+    },
+    "lapSpyTable": {
+        "driver": "Piloto",
+        "best5Laps": "5 melhores voltas",
+        "laps": "Voltas",
+        "fastestLap": "Volta mais rápida",
+        "lastLap": "Última volta",
+        "last5Avg": "Méd. últimas 5",
+        "lap": "Volta",
+        "lapTime": "Tempo de volta",
+        "deltaToBest": "Delta para o melhor"
+    },
+    "lapSpyTab": {
+        "title": "Lap Spy",
+        "subtitle": "Revise voltas de outros pilotos"
+    },
+    "eventsTable": {
+        "observingYourself": {
+            "line1": "Você está observando a si mesmo.",
+            "detail": "Veja seus eventos na aba <link>Pessoal</link>."
+        },
+        "events": "Eventos",
+        "startRacing": "Começar a correr",
+        "minor": "leve",
+        "majorCrash": "grave (acidente?)",
+        "orAdjustFilterIn": "ou ajuste o filtro em",
+        "overtakes": "ultrapassagens",
+        "flag": "Bandeira:",
+        "unknownDriver": "Piloto desconhecido",
+        "settings": "Configurações",
+        "selectDriverMessage": "Por favor <span>selecione um piloto</span> para ver seus eventos.",
+        "noEventsFound": "Nenhum evento encontrado.",
+        "offTrack": "Fora da pista",
+        "reviewMark": "Marcador de revisão",
+        "incidentPoints": "Pontos de incidente",
+        "incident": "Incidente",
+        "position": "Posição:",
+        "radio": "rádio",
+        "finishedBestLap": "Melhor volta concluída",
+        "pit": "Pit",
+        "entered": "entrou",
+        "exited": "saiu",
+        "slowDown": "Reduzir velocidade",
+        "lap": "Volta"
+    },
+    "raceEventsOverlay": {
+        "personal": "Pessoal",
+        "lapSpy": "Lap Spy",
+        "opponents": "Adversários",
+        "referenceCar": "Carro de referência",
+        "standings": "Classificações"
+    },
+    "welcomeDialog": {
+        "ok": "OK",
+        "disableFeature": "Desativar recurso",
+        "title": "Bem-vindo ao Race Events!",
+        "moveResizeMessage": "<b1>Mova/Redimensione</b1> esta janela como preferir; ela vai <b2>lembrar</b2> seu tamanho e posição.",
+        "reviewMarks": "<b>Marcadores de revisão:</b> Quer lembrar de um momento específico durante sua corrida para revisar depois? Vá em <button>Atalhos de tecla</button> e crie um atalho para <b2>Criar marcador de revisão</b2>.",
+        "intro": "Esta janela ajuda você a encontrar momentos-chave da sua sessão. Ela pode abrir/fechar automaticamente quando você entra/sai do cockpit.",
+        "disableAutoOpen": "<b>Desativar abertura automática:</b> Prefere abrir/fechar manualmente? Configure um atalho em <button>Atalhos de tecla</button> para abrir esta janela.",
+        "autoOpenClose": "Abrir/Fechar automaticamente <span>esta janela ao entrar/sair do cockpit</span>",
+        "settings": "Configurações"
+    },
+    "driverSelect": {
+        "selectAll": "Selecionar todos",
+        "placeholder": "Selecionar piloto"
+    },
+    "statusBar": {
+        "sessionTime": "Tempo da sessão",
+        "autoScroll": "Rolagem automática",
+        "autoScrollTooltip": "Rola automaticamente para o final quando novos eventos são adicionados",
+        "selectDriver": "Selecionar piloto",
+        "seekLeadTimeTooltip": "Quantos segundos antes do evento a reprodução deve começar",
+        "selectSubjectDriverTooltip": "Ao buscar um evento, seleciona automaticamente o piloto principal do evento",
+        "replayerTime": "Tempo do replay"
+    },
+    "settingsDrawer": {
+        "autoOpenClose": "Abrir/fechar automaticamente",
+        "autoOpenCloseDescription": "Abre/fecha automaticamente a janela Race Events quando você entra/sai do cockpit e o replay está sendo exibido. Padrão: <b>ativado</b>.",
+        "invertTableDescription": "Exibe os eventos mais recentes no topo.",
+        "autoOpenCloseHint": "<b>Dica:</b> Use os atalhos de tecla para abrir/fechar manualmente.",
+        "selectEventTypesDescription": "Selecione os tipos de evento que deseja ver",
+        "autoOpen": "Abrir automaticamente",
+        "invertTable": "Inverter tabela",
+        "filter": "Filtro",
+        "general": "Geral"
+    },
+    "carClassSelect": {
+        "placeholder": "Selecionar classe de carro"
+    },
+    "eventDescriptions": {
+        "incident": {
+            "title": "Incidente",
+            "description": "Mostra quando incidentes ocorrem, seja uma batida ou um erro menor."
+        },
+        "position": {
+            "title": "Posição",
+            "description": "Mostra quando sua posição na corrida muda"
+        },
+        "radio": {
+            "description": "Mostra quando os pilotos estão transmitindo no rádio",
+            "title": "Rádio"
+        },
+        "incidentPoints": {
+            "description": "Mostra quando seu contador de incidentes aumenta",
+            "title": "Pontos de incidente"
+        },
+        "overtake": {
+            "description": "Mostra quando você ultrapassa ou é ultrapassado por outro piloto",
+            "title": "Ultrapassagem"
+        },
+        "offTrack": {
+            "title": "Fora da pista",
+            "description": "Mostra quando você sai da pista (não necessariamente um incidente)"
+        },
+        "personalFastestLap": {
+            "title": "Volta mais rápida pessoal",
+            "description": "Mostra quando você registra uma nova volta mais rápida pessoal na sessão"
+        },
+        "flag": {
+            "title": "Bandeira",
+            "description": "Mostra mudanças de bandeira durante a sessão"
+        },
+        "reviewMark": {
+            "title": "Marcador de revisão",
+            "description": "Marcador manual que você pode criar durante a corrida usando um atalho de tecla"
+        },
+        "pitEntry": {
+            "title": "Entrada/saída do pit",
+            "description": "Mostra quando um carro entra ou sai dos boxes"
+        },
+        "slowdown": {
+            "title": "Redução de velocidade",
+            "description": "Mostra penalidades de redução de velocidade emitidas pelos comissários"
+        }
+    }
+}

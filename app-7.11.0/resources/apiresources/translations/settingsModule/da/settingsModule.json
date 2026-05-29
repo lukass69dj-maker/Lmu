@@ -1,0 +1,397 @@
+{
+  "appSettingsPage": {
+    "enableHardwareAcceleration": "aktiver hardware acceleration",
+    "enableHardwareAccelerationTooltip": "Hvis du ikke oplever nogen gennemsigtighed i overlays (fuld sort baggrund for alle overlays), så tilrådes det at slå din hardware acceleration fra",
+    "notifications": {
+      "resetCache": {
+        "content": "Applikationscachen er blevet ryddet. Genstart venligst RaceLab nu.",
+        "title": "Indstillinger"
+      }
+    },
+    "startMinimized": "start minimeret",
+    "startWithWindows": "start med windows"
+  },
+  "connectionSettingsPage": {
+    "info1": "Dette er forbindelsesporten til racersimulatoren.",
+    "info2": "Næsten hver racersimulator specificerer en port, som RaceLab kan oprette forbindelse til. Dette er et tal, du skal angive, for at applikationen kan oprette forbindelse til racersimulatoren.",
+    "info3": "Du kan normalt finde denne værdi i menuen i sim'en eller på et bestemt sted i dit filsystem.",
+    "info4": "Hvis du er usikker på, hvor denne værdi er, så tjek venligst supportsiden - de første trin for at vide, hvor du finder denne værdi for din valgte sim.",
+    "linkLabel": "link",
+    "notifications": {
+      "simCommandPassChanged": {
+        "content": "'commandPasswordKey'-indstillingerne er blevet ændret. Du skal genstarte RaceLab for at anvende denne nye ændring.",
+        "title": "Indstillinger"
+      },
+      "simConnPassChanged": {
+        "content": "'connectionPassword'-indstillingerne er blevet ændret. Du skal genstarte RaceLab for at anvende denne nye ændring.",
+        "title": "Indstillinger"
+      },
+      "simPortChanged": {
+        "content": "Indstillingerne for forbindelsesporten er blevet ændret. Du skal genstarte RaceLab for at anvende denne nye ændring.",
+        "title": "Indstillinger"
+      }
+    }
+  },
+  "keyAndButtonBindingsPage": {
+    "buttonBindings": {
+      "lockUnlockOverlays": "Lås/lås op overlays",
+      "openCloseNamedOverlay": "Åbn/luk {{name}} overlay",
+      "showHideOverlaysAndLayouts": "Vis/skjul overlejringer og layout",
+      "toggleVr": "Skift VR",
+      "cycledeltabarcomparisonmode": "skift delta bar sammenligningstilstand",
+      "toggleVrDescription": "Slå VR mode til og fra",
+      "recenterVr": "gencentrer VR",
+      "overlaySetCycleNext": "Skift til næste overlay-sæt",
+      "recenterVrDescription": "Gencentrer HMD positionen",
+      "overlaySetX": "Overlay-sæt {{name}}",
+      "overlaySetCycleNextDescription": "Skift gennem overlay-sæt",
+      "overlaySetCyclePreviousDescription": "Skift gennem overlay-sæt i omvendt rækkefølge",
+      "overlaySetCyclePrevious": "Skift til forrige overlay-sæt",
+      "overlaySetXDescription": "Aktivér overlay-sæt {{name}}",
+      "pressAnyButton": "Tryk på en hvilken som helst knap / tast… 👀",
+      "chooseButton": "Klik på den registrerede knap/tast for at bekræfte:",
+      "bindingExistsToast": {
+        "title": "Tastaturbinding",
+        "content": "Knappen er allerede bundet til denne kommando"
+      },
+      "assign": "Tildel",
+      "resetGForceMeter": "Nulstil G-Force Meter",
+      "resetGForceMeterDescription": "Rydder G-Force Meter værdierne"
+    },
+    "resetButtonBindingsBtnLabel": "nulstil knapbindinger",
+    "restartNeededAlert": "Genstart venligst Racelab for at få alle de nye genvejstaster aktiveret!"
+  },
+  "overlaySettingsPage": {
+    "livePositionsInputTitle": "live positioner",
+    "livePositionsOffInformation": "Positionerne ændres først, når du krydser start-/målstregen. Denne mulighed kræver ikke, at antallet af biler er på 63, selvom det stærkt anbefales.",
+    "livePositionsOffTitle": "Live Positioner Fra:",
+    "livePositionsOnInformation": "Live-positioner vil lade dig se positionsændringerne umiddelbart under løbet. Det betyder, at du ikke behøver at vente på at se din position, hvis du overhaler nogen. For at få dette til at fungere korrekt, skal du indstille antallet af biler i iracing til 63.",
+    "livePositionsOnTitle": "Live Positioner Til:",
+    "nativeSimRelativesOffInformation": "Brug dette hvis du ønsker at Racelabs relative beregner skal bruges. Nogle simulationsspil har relative beregner i deres telemetri, idet de er i stand til at fortælle, hvor langt to biler er fra hinanden, andre gør ikke. Racelab har sin egen implementering for relative beregning i tilfælde af, at en sim ikke har en sådan metrik. Der er ingen god eller dårlig indstillinger for dette, men det er godt at vide, at de relative beregninger fra sim'en og de relative beregninger fra Racelab aldrig vil matche 100%. Det er ikke fordi Racelabs beregninger ikke er nøjagtige, men da det ikke er et nøjagtigt mål som meter eller kg, men en beregning baseret på mange variabler, der resulterer i en 'relativ afstand i sekunder'-metrik.",
+    "nativeSimRelativesOffTitle": "Oprindelige Relative Tider Fra:",
+    "nativeSimRelativesOnInformation": "Brug dette, hvis du ønsker, at simulatorens relative beregning skal bruges (hvis tilgængelig).",
+    "nativeSimRelativesOnTitle": "Oprindelige Relative Tider Til:",
+    "nativeSimRelativesTitle": "Oprindelige Relative Tider",
+    "notifications": {
+      "resetOverlayPositions": {
+        "content": "Overlay positioner er blevet nulstillet til standardkonfigurationen.",
+        "title": "Indstillinger"
+      },
+      "resetOverlaySettings": {
+        "content": "Overlay indstillinger er blevet nulstillet til standardkonfigurationen.",
+        "title": "Indstillinger"
+      },
+      "resetVrSettings": {
+        "content": "VR-konfigurationen er blevet nulstillet til standardkonfigurationen.",
+        "title": "Indstillinger"
+      }
+    },
+    "resetOverlayPositionsBtnLabel": "nulstil overlejringspositioner",
+    "resetOverlaySettingsBtnLabel": "nulstil overlay indstillinger",
+    "resetVrSettingsBtnLabel": "nulstil vr-indstillinger",
+    "telemetryRecordingInputTitle": "telemetri optagelse",
+    "telemetryRecordingOffInformation": "Ingen telemetri vil blive sendt til vores servere, du vil ikke se din telemetri af din hurtigste omgangstid på tværs af sessioner, dine venner vil heller ikke være i stand til at se noget af din telemetri.",
+    "telemetryRecordingOffTitle": "Telemetrioptagelse fra:",
+    "telemetryRecordingOnInformation": "Din hurtigste telemetritid vil blive sendt til vores servere, så du kan loade det lige når du har brug for det. Del det med dine venner ved at benytte input telemetri sammenlignings funktionen.",
+    "telemetryRecordingOnTitle": "Telemetrioptagelse til:",
+    "addOverlay": "Tilføj Overlay"
+  },
+  "streamingPage": {
+    "instruction": {
+      "enableChatRoles": "aktiver <strong>chat:read</strong>, <strong>chat:edit</strong>",
+      "generateToken": "Generer token",
+      "generateTokenBtn": "Generer token",
+      "restartRacelab": "GENSTART RaceLab",
+      "setAccessTokenHere": "sæt adgangstoken her",
+      "setChannelNameHere": "indstil dit kanalnavn (alle bogstaver med små bogstaver)",
+      "title": "Instruktioner til at få adgangstoken"
+    },
+    "twitchAccessTokenInput": "Twitch Access Token",
+    "twitchChannelNameInput": "Twitch-kanalnavn"
+  },
+  "tabs": {
+    "appSettings": "App-indstillinger",
+    "friends": "Venner",
+    "keyAndButtonBindings": "nøgle- og knapbindinger",
+    "streaming": "Streaming"
+  },
+  "driverTagsPage": {
+    "savedDriversTitle": "mine gemte kørere",
+    "lockedFeatureNotificationText": "Gratis brugere kan gemme op til 5 kørere. For at gemme flere kørere skal du blive pro-medlem.",
+    "youHaventSavedAnyDriversText": "Det ser ud til, at du ikke har gemt nogen kørere.",
+    "clickToLearnHowToGetStarted": "Klik på knappen nedenfor for at lære, hvordan du kommer i gang med denne funktion...",
+    "recentlySeenDriversTitle": "set for nylig",
+    "haventRacedWithAnyoneRecently": "Det ser ud til, at du ikke har kørt mod nogen for nylig.",
+    "whenYouJoinAllDriversWillAppear": "Når du går ind i en session, vil alle kørerne dukke op i denne liste.",
+    "startTypingToFilter": "skriv for at filtrere…",
+    "cannotAddMoreDrivers": "Du kan ikke tilføje flere kørere i den gratis medlemskabspakke",
+    "refreshListButtonLabel": "Opdater liste",
+    "addDriverButtonLabel": "tilføj kører",
+    "deleteButtonLabel": "slet",
+    "cancelButtonLabel": "annuller",
+    "editButtonLabel": "rediger",
+    "saveButtonLabel": "gem",
+    "deleteNoteWarningMessage": "Er du sikker på, at du vil slette denne note? Når den er slettet, kan den ikke gendannes",
+    "deleteDriverWarningMessage": "Er du sikker på, at du vil slette denne kører? Når den er slettet, kan den ikke gendannes",
+    "notesSectionLabel": "Noter",
+    "gettingStartedButtonLabel": "kom i gang med gemte kørere"
+  },
+  "vrSettingsPage": {
+    "title": "VR Indstillinger",
+    "settings": "Indstillinger",
+    "download": "Download",
+    "subText": "Konfigurer dine overlays, der vises i dit VR-headset.",
+    "resetAll": "Nulstil alle",
+    "notInstalled": "<strong>RacelabVR</strong> er ikke installeret. Det er en separat applikation, der kræves for at aktivere VR-funktioner.",
+    "overlaysX": "Overlays {{name}}",
+    "reset": "Nulstil VR-konfiguration",
+    "overlays": "Overlays",
+    "setX": "Set {{name}}",
+    "tab": {
+      "advancedSettings": "Avancerede indstillinger",
+      "keyBindings": "Nøglebindinger"
+    },
+    "createNewSet": "Opret nyt sæt",
+    "selectOverlay": "Vælg Overlay",
+    "duplicateSet": "Dupliker sæt",
+    "advancedSettings": {
+      "welcomeOverlayTitle": "Vis velkomstoverlejring",
+      "welcomeOverlayDescription": "Viser et velkomst-overlay, når VR starter. Forsvinder automatisk efter et par sekunder. Hjælper førstegangsbrugere med at bekræfte, at RaceLabVR kører, især hvis overlays i starten er ude af syne.",
+      "performanceAndScaling": "Ydelse og skalering",
+      "fpsLimit": "FPS grænse",
+      "worldLockedPositionsTitle": "Brug verdenslåste positioner (OpenXR)",
+      "worldLockedPositionsDescription": "Denne egenskab er som standard sand. Hvis den sættes til falsk, fungerer det som en løsning for Varjo Base v4.4 og nyere, som har en fejl, der forårsager, at verdenslåste overlays vises i den forkerte position eller slet ikke vises.\n\nNår den sættes til falsk, konverterer OpenXR API-laget verdensrelative positioner til hovedrelative positioner i hver frame og sender overlays som hovedlåste overlays i stedet.",
+      "fpsLimitDescription": "Begrænser FPS'en for overlay-renderingen. Påvirker ikke spillets FPS.",
+      "mouse": "Mus",
+      "resolutionScale": "Opløsningsskala",
+      "resolutionScaleDescription": "Styrer skaleringsfaktoren for overlay-opløsningen. En værdi på 1 betyder ingen skalering. Hvis denne værdi øges, skaleres både bredde og højde, hvilket øger det samlede pixelantal kvadratisk – hvilket resulterer i et betydeligt højere VRAM-forbrug. Ændring af denne værdi til over 1 er primært gavnligt for brugere af Varjo-headset, da Varjo udfører skalering af dårlig kvalitet ved sammensætning af overlays. På andre headsets kan en forøgelse af denne værdi forbedre tekstklarheden og skarpe kanter, men det anbefales generelt ikke på grund af det overdrevne VRAM-forbrug.",
+      "invertYAxis": "Inverter Y-aksen",
+      "positionSensitivity": "Positionsfølsomhed",
+      "enableOpenXRDescription": "Aktivér OpenXR-understøttelse",
+      "invertYAxisDescription": "Inverter Y-aksen for musekontroller (positionering af overlays)",
+      "positionSensitivityDescription": "Musefølsomhed for positionering af overlays",
+      "rotationSensitivity": "Rotationsfølsomhed",
+      "rotationSensitivityDescription": "Musefølsomhed for rotation af overlays",
+      "mouseWheelDelta": "Musehjul Delta",
+      "mouseWheelDeltaDescription": "Følsomhed for input med musehjulet (justering af gennemsigtighed)",
+      "enableOpenXR": "Aktiver OpenXR"
+    },
+    "typeToFilter": "skriv for at filtrere…",
+    "disable": "Deaktiver",
+    "delete": "Slet",
+    "enable": "Aktiver",
+    "gazeBasedTransparency": "Blikbaseret gennemsigtighed",
+    "edit": "Rediger",
+    "gazeBasedTransparencySettings": {
+      "start": "Start",
+      "end": "Slut",
+      "title": "Start-/slutafstand [m]",
+      "minimumOpacity": "Minimum opacitet",
+      "description": "Overlejringer bliver mere gennemsigtige, når du kigger længere væk fra dem. Angiv den afstand, hvor dette starter og slutter. Gennemsigtighed interpoleres mellem start- og slutpunkter og når minimum alfa ved slutafstanden. Afstanden er, hvor langt overlejringen er væk fra centrum af din blikstråle, projiceret i 3D-rum.",
+      "minimumOpacityDescription": "Angiver, hvor gennemsigtige overlejringer bliver, når de er helt udtonet af afstand. 0 -> fuldt gennemsigtig (usynlig)."
+    },
+    "emptyDescription": "Der er endnu ikke tilføjet nogen overlays.",
+    "addSample": "Tilføj eksempel",
+    "empty": "Tom",
+    "overlaySetActive": "Dette sæt er <strong>aktivt</strong>",
+    "overlaySetsDescription": "Opret flere overlay-sæt, og skift nemt mellem dem, selv under et løb. Aktiver dem her eller ved at bruge <strong className=\"text-white/80\">tastebindinger</strong>.",
+    "activate": "Aktiver",
+    "disabled": "deaktiveret",
+    "overlaySets": "Overlay-sæt",
+    "autoStartVr": {
+      "title": "Autostart VR",
+      "description": "Starter automatisk VR-applikationen, når Racelab starter. Det betyder, at du automatisk har alle overlays i dit VR-headset, som du tidligere har konfigureret, uden manuelt at trykke på VR-knappen i Racelab."
+    },
+    "addOverlay": "Tilføj Overlay",
+    "gettingStartedBtnLabel": "Kom i gang med VR"
+  },
+  "keyBindingsSettingsPage": {
+    "initializingDevices": "initialiserer enheder…",
+    "tabs": {
+      "overlayToggles": "Overlay skift",
+      "misc": "Diverse",
+      "vr": "VR"
+    },
+    "title": "Tastebindinger",
+    "bindings": "Bindinger",
+    "subtitle": "Bind vigtige funktioner til dit rat, knapbokse, tastatur eller enhver anden inputenhed.",
+    "stoppedDescription": "Ekstern key binding-komponent er stoppet. Bindinger virker ikke, før den genstartes.",
+    "resetAll": "Nulstil alle",
+    "stoppedTitle": "Advarsel:",
+    "devices": "Enheder",
+    "noInputDevicesFound": "Ingen inputenheder fundet. Kun tastaturbindinger er tilgængelige.",
+    "noDevices": "Ingen enheder",
+    "searchPlaceholder": "søg…",
+    "restart": "Genstart"
+  },
+  "raceevents": {
+    "title": "Race Events",
+    "enable": {
+      "title": "Aktiver Race Events",
+      "text": "Slå Race Events-funktionen til eller fra. Når den er deaktiveret, vil vinduet være skjult, og al baggrundsbehandling stopper."
+    },
+    "subText": "Konfigurer grundindstillinger",
+    "position": "Position",
+    "gettingStartedBtnLabel": "Kom i gang",
+    "autoOpen": {
+      "text": "Åbner Race Events-vinduet, når du er tilskuer, og lukker det, når du kører.",
+      "title": "Auto åben & luk"
+    },
+    "welcomeDialog": {
+      "title": "Vis velkomstdialog",
+      "text": "Vis velkomstdialogen igen næste gang du åbner Race Events-vinduet."
+    },
+    "size": "Størrelse",
+    "windowPosition": {
+      "title": "Vinduesposition"
+    },
+    "resetPosition": "Nulstil"
+  },
+  "gamebox": {
+    "folderDoesNotExist": "Mappen findes ikke",
+    "couldNotFindGameFolder": "Kunne ikke finde spilmappen",
+    "error": "Fejl",
+    "gameNotDetected": "Spil ikke fundet",
+    "setupComplete": "opsætning fuldført",
+    "instructions": "Instruktioner",
+    "setupIncomplete": "opsætning ufuldstændig",
+    "gameRequiresManualSetup": "Spillet kræver manuel opsætning"
+  },
+  "gameSetupSettingsPage": {
+    "help": "Hjælp",
+    "title": "Spilopsætning",
+    "subText": "Konfigurer spil, så Racelab kan modtage data og vise overlays"
+  },
+  "configureButton": {
+    "documentation": "Dokumentation",
+    "openFolder": "Åbn mappe",
+    "recheck": "Tjek konfiguration igen",
+    "configure": "Konfigurer"
+  },
+  "checkTag": {
+    "tooltip": "Manuelt trin. Racelab kan ikke automatisk registrere status for dette trin. Klik på dette tag for mere information. Når det er fuldført, kan det ignoreres."
+  },
+  "toolsManagerSettingsPage": {
+    "title": "Værktøjshåndtering",
+    "subText": "Lad RaceLab tage sig af at starte og stoppe dine tredjepartsværktøjer for at gøre det nemmere for dig.",
+    "readGuide": "Læs guiden",
+    "quickAdd": {
+      "label": "registrerede værktøjer - hurtig tilføjelse"
+    },
+    "apps": {
+      "label": "apps ({{count}})",
+      "description": "Apps på denne liste startes og stoppes af RaceLab efter den tidsplan, du konfigurerer.",
+      "addBtn": "Tilføj",
+      "emptyTitle": "Ingen apps er konfigureret endnu",
+      "emptyDescription": "Klik på \"Tilføj\" for manuelt at tilføje en, eller brug hurtig tilføjelse ovenfor, hvis værktøjer registreres.",
+      "freeLimitNotice": "{{count}} / {{limit}} på Free.",
+      "freeLimitTooltip": "Free-brugere kan konfigurere op til {{limit}} apps. Opgrader til Pro for ubegrænset antal.",
+      "upgradeForUnlimited": "Opgrader for ubegrænset antal"
+    },
+    "closeWhileDriving": {
+      "label": "lukkes under kørsel ({{count}})",
+      "description": "Apps på denne liste lukkes automatisk, når en sim starter.",
+      "addBtn": "Tilføj",
+      "emptyTitle": "Ingen apps konfigureret til at lukkes under kørsel endnu",
+      "emptyDescription": "Nyttigt til apps, der ikke bør køre, mens en sim er i gang."
+    },
+    "card": {
+      "statusRunning": "Kører",
+      "statusStopped": "Stoppet",
+      "statusNotRunning": "Kører ikke",
+      "triggerLabel": "Udløser",
+      "triggerCloseOnSim": "Lukkes når en sim starter",
+      "startLabel": "Start",
+      "stopLabel": "Stop",
+      "simsLabel": "Sims",
+      "instancesCount": "{{count}} instanser",
+      "actionStart": "Start",
+      "actionStop": "Stop",
+      "actionCloseNow": "Luk nu",
+      "actionNotRunning": "Kører ikke",
+      "actionEdit": "Rediger",
+      "actionDelete": "Slet",
+      "actionDrag": "Træk for at ændre rækkefølge",
+      "delayBefore": "før start",
+      "delayAfter": "efter start",
+      "delayTooltip": "Autostart-forsinkelser konfigureret for denne app"
+    },
+    "editDialog": {
+      "addTitle": "tilføj app",
+      "editTitle": "rediger app",
+      "tabGeneral": "Generelt",
+      "tabAdvanced": "Avanceret",
+      "name": "Navn",
+      "namePlaceholder": "Værktøjsnavn",
+      "enabled": "Aktiveret",
+      "executablePath": "Sti til programfil",
+      "executablePathPlaceholder": "Sti til programfil",
+      "btnBrowse": "Gennemse",
+      "btnFromRunning": "Fra kørende...",
+      "autoStart": "Auto Start",
+      "autoStop": "Auto Stop",
+      "simFilter": "Sim-filter (tom = alle sims)",
+      "cancel": "Annuller",
+      "save": "Gem",
+      "arguments": "Argumenter",
+      "argumentsPlaceholder": "Kommandolinjeargumenter (valgfrit)",
+      "workingDirectory": "Arbejdsmappe",
+      "workingDirectoryPlaceholder": "Lad være tom for at bruge programfilens mappe",
+      "terminationMode": "Afslutningstilstand",
+      "terminationModeHelp": "Graceful anbefales, da det lader værktøjet lukke ned korrekt. Hvis et værktøj ikke svarer, klarer Force og Force by name opgaven.",
+      "sendCloseTwice": "Send lukkesignal to gange",
+      "sendCloseTwiceHelp": "Nogle værktøjer minimerer til systembakken ved første lukkesignal. Aktiver dette for at sende endnu et lukkesignal efter en forsinkelse.",
+      "secondCloseDelay": "Forsinkelse før andet lukkesignal (sekunder)",
+      "autoMinimize": "Minimer vindue automatisk",
+      "autoMinimizeHelp": "Minimer værktøjets vindue, efter det er åbnet.",
+      "autoMinimizeDelay": "Minimeringsforsinkelse (sekunder)",
+      "stopFlash": "Stop blink i proceslinjen",
+      "stopFlashHelp": "Ryd blinket i proceslinjen efter minimering.",
+      "stopFlashDelay": "Forsinkelse for at stoppe blink (sekunder)",
+      "preStartDelay": "Forsinkelse før start (ms)",
+      "preStartDelayHelp": "Vent så længe, før appen startes. Nyttigt, hvis den afhænger af noget, der kommer op først.",
+      "postStartDelay": "Forsinkelse efter start (ms)",
+      "postStartDelayHelp": "Vent så længe efter start, før den næste app startes. Nyttigt for værktøjer, der har brug for et øjeblik til at initialisere.",
+      "protectedError": "RaceLab kan ikke håndtere sig selv - vælg en anden applikation."
+    },
+    "closeDialog": {
+      "addTitle": "tilføj app der skal lukkes under kørsel",
+      "editTitle": "rediger app der skal lukkes under kørsel",
+      "description": "Denne applikation lukkes automatisk, når en sim starter.",
+      "namePlaceholder": "App-navn",
+      "appToClose": "Applikation der skal lukkes",
+      "appToClosePlaceholder": "Sti til programfil eller bare MitProgram.exe",
+      "appToCloseHelp": "Matches via filnavn. Den fulde sti er ikke påkrævet.",
+      "terminationModeHelp": "Graceful anbefales. Brug Force eller Force by name, hvis applikationen ikke svarer.",
+      "protectedError": "RaceLab kan ikke lukke sig selv - vælg en anden applikation."
+    },
+    "startupMode": {
+      "manual": "Manuel",
+      "withRacelab": "Med RaceLab",
+      "withSim": "Med sim"
+    },
+    "shutdownMode": {
+      "manual": "Manuel (lad køre)",
+      "withRacelab": "Med RaceLab",
+      "withSim": "Med sim"
+    },
+    "terminationMode": {
+      "graceful": "Graceful (send signal til processen)",
+      "forceTree": "Force",
+      "forceByName": "Force by name"
+    },
+    "picker": {
+      "title": "vælg en kørende proces",
+      "searchPlaceholder": "Søg efter navn eller sti...",
+      "loading": "Indlæser processer...",
+      "loadError": "Kunne ikke hente processer: {{error}}",
+      "noMatches": "Ingen matchende processer.",
+      "instancesCount": "{{count}} instanser",
+      "pidLabel": "pid {{pid}}",
+      "pathNotAccessible": "Sti ikke tilgængelig (systemproces)",
+      "showSystemProcesses": "Vis systemprocesser (uden sti)",
+      "filteredCount": "{{filtered}} af {{total}}",
+      "cancel": "Annuller"
+    }
+  }
+}

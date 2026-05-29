@@ -1,0 +1,8 @@
+{
+  "manageMembership": {
+    "currentPlan": "abonament {{name}} activ",
+    "currentPlanExpires": "Abonamentul tău activ expiră: {{date}}",
+    "currentPlanRenews": "Abonamentul tău se va reînnoi pe data: {{date}}",
+    "manageMembershipBtnLabel": "Modifică Abonamentul"
+  }
+}

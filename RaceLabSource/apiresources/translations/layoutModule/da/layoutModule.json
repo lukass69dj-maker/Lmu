@@ -1,0 +1,73 @@
+{
+  "layoutEditor": {
+    "backToLayoutsBtnLabel": "Layouts",
+    "screenOptions": "skærm {{num}}"
+  },
+  "layoutListItem": {
+    "badges": {
+      "allCars": "alle biler",
+      "allCategories": "alle kategorier",
+      "allGameModes": "alle spiltilstande",
+      "allSeries": "alle serier",
+      "allSessions": "alle sessioner"
+    }
+  },
+  "newLayoutLabel": "nyt layout",
+  "openDemoLayoutsBtnLabel": "demo",
+  "openDemoLayoutsSubTitle": "åbn i demo-overlaytilstand",
+  "openLayoutsBtnLabel": "åbn layouts",
+  "openLayoutsSubTitle": "åbn i overlaytilstand",
+  "publishLayout": {
+    "viewInCommunityLayouts": "Vis i fællesskabslayouts",
+    "title": "Udgiv layoutet til fællesskabet",
+    "selectLayoutToUpload": "Vælg det layout, du gerne vil uploade"
+  },
+  "publishLayoutForm": {
+    "uploadLayout": "Upload layout",
+    "hasBeenPublishedBefore": "<b>Bemærk venligst: </b>Dette layout er blevet offentliggjort før. Uploading vil overskrive alle tidligere uploadede data.",
+    "publishNote": "<b>Bemærk venligst: </b>Ved at offentliggøre dette layout vil det blive listet med dit brugernavn og et link til din Racelab-profil.",
+    "noOverlaysError": "Dette layout har ingen overlays. Tilføj mindst ét overlay før publicering."
+  },
+  "layoutMetaVertical": {
+    "all": "Alle"
+  },
+  "editDescription": {
+    "title": "Beskrivelse",
+    "text": "Beskriv dit layout og inspirationen bag det. Hvad gør dette design unikt eller særligt velegnet til dine behov? Fokuser kun på layout-specifikke detaljer - undgå links, eksterne promotioner eller urelateret indhold. Misbrug kan resultere i sletning."
+  },
+  "previewGenerator": {
+    "publishing": "Udgivelse"
+  },
+  "layoutPublishedPage": {
+    "communityLayoutLink": "Vis i fællesskabets layouts",
+    "title": "Succes!",
+    "message": "Tak for at du har delt dit layout med fællesskabet 🤝.",
+    "yourLayoutsLink": "Gå til dine layouts"
+  },
+  "layoutsPage": {
+    "autoOpen": "Automatisk åben",
+    "autoLayoutSelection": "Automatisk layoutvalg",
+    "openLayouts": "Start Layouts",
+    "layoutActivationModeTooltip": "Indstil layoutvalg til automatisk for at vælge det bedst matchende layout baseret på dine aktiveringsregler. Indstil den til manuel, hvis du vil bestemme, hvilket layout du vil aktivere.",
+    "off": "fra",
+    "typeToFilter": "skriv for at filtrere",
+    "closeLayouts": "Stop Layouts",
+    "autoOpenTooltip": "Åbner layoutoverlayet automatisk, når Racelab starter",
+    "manual": "Manuel",
+    "disabledProOnlyTooltip": "Knappen er deaktiveret, dette er en pro funktion.",
+    "becomePro": "Bliv Pro-medlem",
+    "generatingPreviews": "Vent venligst, genererer forhåndsvisninger af layouts"
+  },
+  "communityLayoutListItem": {
+    "unknown": "ukendt",
+    "madeBy": "Lavet af"
+  },
+  "editTags": {
+    "title": "Mærke",
+    "addNew": "Tilføj et nyt mærke:"
+  },
+  "layoutSessionTypes": {
+    "screenTitle": "Din skærm",
+    "streamingTitle": "Stream"
+  }
+}

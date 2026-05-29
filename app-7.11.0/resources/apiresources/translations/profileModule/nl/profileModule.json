@@ -1,0 +1,22 @@
+{
+    "addSocialLoginLabel": "nog een aanmeldmethode toevoegen",
+    "connectedSocialLoginsTitle": "gekoppelde sociale aanmeldingen",
+    "linkProviderBtnLabel": "{{provider}} koppelen",
+    "logoutBtnLabel": "Afmelden",
+    "messages": {
+        "socialLoginLinked": "Je sociale account is succesvol gekoppeld.",
+        "socialLoginLinkedTitle": "Gekoppeld",
+        "socialLoginUnlinkFailed": "Kon {{provider}} niet ontkoppelen. Probeer het opnieuw.",
+        "socialLoginUnlinkFailedTitle": "Ontkoppelen mislukt",
+        "socialLoginUnlinked": "{{provider}} is losgekoppeld van je account.",
+        "socialLoginUnlinkedTitle": "Ontkoppeld"
+    },
+    "unlinkBtnLabel": "Ontkoppelen",
+    "unlinkBtnTitle": "Deze sociale aanmelding ontkoppelen",
+    "unlinkCancelBtnLabel": "Annuleren",
+    "unlinkConfirmBtnLabel": "Verwijderen",
+    "unlinkConfirmLabel": "Ontkoppelen?",
+    "currentLoginBadgeLabel": "Huidig",
+    "steamNotVerifiedBadgeLabel": "Niet geverifieerd",
+    "steamNotVerifiedTooltip": "Koppel met Steam om te verifiëren"
+}

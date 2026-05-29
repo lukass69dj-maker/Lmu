@@ -1,0 +1,147 @@
+{
+  "lapSpyTable": {
+    "fastestLap": "Schnellste Runde",
+    "driver": "Fahrer",
+    "best5Laps": "Schnellste 5 Runden",
+    "laps": "Runden",
+    "lastLap": "Letzte Runde",
+    "lap": "Runde",
+    "deltaToBest": "Differenz zur Schnellsten",
+    "lapTime": "Rundenzeit",
+    "last5Avg": "Durchschnitt der letzten 5 Runden"
+  },
+  "standingsTab": {
+    "title": "Platzierungen",
+    "subtitle": "Springe schnell zur Fahrer-Sicht anderer Fahrer"
+  },
+  "standingsTable": {
+    "pov": "Fahrer-Sicht",
+    "fastestLap": "Schnellste Runde",
+    "p": "P",
+    "driver": "Fahrer"
+  },
+  "eventsTable": {
+    "events": "Ereignisse",
+    "observingYourself": {
+      "line1": "Du betrachtest dich selbst.",
+      "detail": "Sieh dir deine Events im Reiter <link>Persönlich</link> an."
+    },
+    "startRacing": "Rennen starten",
+    "minor": "geringfügig",
+    "majorCrash": "schwer (Unfall?)",
+    "orAdjustFilterIn": "oder passe den Filter an in",
+    "overtakes": "Überholvorgänge",
+    "flag": "Flagge:",
+    "unknownDriver": "Unbekannter Fahrer",
+    "settings": "Einstellungen",
+    "selectDriverMessage": "Bitte <span>wähle einen Fahrer aus</span> um deren Ereignisse zu sehen.",
+    "noEventsFound": "Keine Ereignisse gefunden.",
+    "offTrack": "Streckenübertretung",
+    "reviewMark": "Rückschau-Markierung",
+    "incidentPoints": "Incident-Punkte",
+    "incident": "Incident",
+    "position": "Position:",
+    "radio": "Radio",
+    "finishedBestLap": "Beendete schnellste Runde",
+    "pit": "Boxenstopp",
+    "entered": "Einfahrt",
+    "exited": "Ausfahrt",
+    "slowDown": "Slow-Down",
+    "lap": "Runde"
+  },
+  "raceEventsOverlay": {
+    "personal": "Persönlich",
+    "lapSpy": "Runden-Spion",
+    "opponents": "Gegner",
+    "referenceCar": "Referenz-Fahrzeug",
+    "standings": "Platzierung"
+  },
+  "lapSpyTab": {
+    "subtitle": "Rückblick auf Runden anderer Fahrer",
+    "title": "Runden-Spion"
+  },
+  "welcomeDialog": {
+    "ok": "OK",
+    "disableFeature": "Funktion deaktivieren",
+    "title": "Willkommen zu Race Events!",
+    "moveResizeMessage": "<b1>Bewege/vergrößere/verkleinere</b1> dieses Fenster nach deinem Wunsch, die Größe und Position wird <b2>beibehalten</b2>.",
+    "intro": "Dieses Fenster hilft dir, um Schlüsselmomente deiner Session zu finden. Es kann dir automatisch angezeigt oder verborgen werden, wenn du ins oder aus dem Auto steigst.",
+    "settings": "Einstellungen",
+    "disableAutoOpen": "<b>Automatisches Öffnen deaktivieren:</b> Du möchtest das Fenster lieber manuell öffnen oder schließen? Lege in <button>Tastenbelegungen</button> eine Taste dafür fest.",
+    "reviewMarks": "<b>Review-Marker:</b> Wolltest du dir schon einmal einen bestimmten Moment während deines Rennens merken, um ihn später zu analysieren? Gehe zu <button>Tastenbelegungen</button> und lege eine Taste für <b2>Review-Marker erstellen</b2> fest.",
+    "autoOpenClose": "Automatisch öffnen/schließen <span>dieses Fenster beim Betreten/Verlassen des Cockpits</span>"
+  },
+  "driverSelect": {
+    "selectAll": "Alle auswählen",
+    "placeholder": "Fahrer auswählen"
+  },
+  "statusBar": {
+    "selectDriver": "Fahrer auswählen",
+    "sessionTime": "Sitzungszeit",
+    "autoScroll": "Automatisch scrollen",
+    "autoScrollTooltip": "Automatisch nach unten scrollen, wenn neue Ereignisse hinzugefügt werden",
+    "seekLeadTimeTooltip": "Wie viele Sekunden vor dem Ereignis die Wiedergabe beginnen soll",
+    "selectSubjectDriverTooltip": "Beim Springen zu einem Ereignis automatisch den betroffenen Fahrer auswählen",
+    "replayerTime": "Wiedergabezeit"
+  },
+  "carClassSelect": {
+    "placeholder": "Fahrzeugklasse auswählen"
+  },
+  "settingsDrawer": {
+    "autoOpenClose": "Automatisch öffnen/schließen",
+    "autoOpenCloseDescription": "Öffnet oder schließt das Fenster für Rennevents automatisch, wenn du das Cockpit betrittst oder verlässt und der Replayer angezeigt wird. Standardmäßig <b>true</b>.",
+    "invertTableDescription": "Neueste Ereignisse oben anzeigen.",
+    "autoOpenCloseHint": "<b>Tipp:</b> Verwende die Tastenbelegungen, um manuell zu öffnen oder zu schließen.",
+    "selectEventTypesDescription": "Wähle die Ereignistypen aus, die du sehen möchtest",
+    "autoOpen": "Automatisch öffnen",
+    "invertTable": "Tabelle invertieren",
+    "filter": "Filter",
+    "general": "Allgemein"
+  },
+  "eventDescriptions": {
+    "incident": {
+      "title": "Incident",
+      "description": "Wird angezeigt, wenn Incidents auftreten – egal, ob es sich um einen Unfall oder einen kleineren Fehler handelt."
+    },
+    "position": {
+      "title": "Position",
+      "description": "Wird angezeigt, wenn sich deine Rennposition ändert"
+    },
+    "radio": {
+      "description": "Wird angezeigt, wenn Fahrer über Funk sprechen",
+      "title": "Funk"
+    },
+    "incidentPoints": {
+      "description": "Wird angezeigt, wenn deine Incidents steigen",
+      "title": "Incident Punkte"
+    },
+    "overtake": {
+      "description": "Wird angezeigt, wenn du einen anderen Fahrer überholst oder von ihm überholt wirst",
+      "title": "Überholen"
+    },
+    "offTrack": {
+      "title": "Off-Track",
+      "description": "Wird angezeigt, wenn du die Strecke verlässt (nicht unbedingt ein Incident)"
+    },
+    "personalFastestLap": {
+      "title": "Persönlich schnellste Runde",
+      "description": "Wird angezeigt, wenn du in der Sitzung eine neue persönliche schnellste Runde fährst"
+    },
+    "flag": {
+      "title": "Flagge",
+      "description": "Wird angezeigt, wenn sich die Flaggen während der Sitzung ändern"
+    },
+    "reviewMark": {
+      "title": "Review-Marker",
+      "description": "Manueller Marker, den du während des Rennens über eine Tastenbelegung erstellen kannst"
+    },
+    "pitEntry": {
+      "title": "Boxeneinfahrt/-ausfahrt",
+      "description": "Wird angezeigt, wenn ein Fahrzeug die Boxengasse betritt oder verlässt"
+    },
+    "slowdown": {
+      "title": "Slowdown",
+      "description": "Wird angezeigt, wenn vom Rennkommissar verhängte Slowdown-Strafen auftreten"
+    }
+  }
+}

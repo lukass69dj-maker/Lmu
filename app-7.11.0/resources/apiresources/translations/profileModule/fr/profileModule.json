@@ -1,0 +1,22 @@
+{
+  "addSocialLoginLabel": "ajouter une autre méthode de connexion",
+  "connectedSocialLoginsTitle": "connexions sociales liées",
+  "linkProviderBtnLabel": "Lier {{provider}}",
+  "logoutBtnLabel": "déconnexion",
+  "messages": {
+    "socialLoginLinked": "Ton compte social a été lié avec succès.",
+    "socialLoginLinkedTitle": "Lié",
+    "socialLoginUnlinkFailed": "Impossible de délier {{provider}}. Réessaie.",
+    "socialLoginUnlinkFailedTitle": "Échec du déliement",
+    "socialLoginUnlinked": "{{provider}} a été délié de ton compte.",
+    "socialLoginUnlinkedTitle": "Délié"
+  },
+  "unlinkBtnLabel": "Délier",
+  "unlinkBtnTitle": "Délier cette connexion sociale",
+  "unlinkCancelBtnLabel": "Annuler",
+  "unlinkConfirmBtnLabel": "Retirer",
+  "unlinkConfirmLabel": "Délier ?",
+  "currentLoginBadgeLabel": "Actuel",
+  "steamNotVerifiedBadgeLabel": "Non vérifié",
+  "steamNotVerifiedTooltip": "Lier avec Steam pour vérifier"
+}

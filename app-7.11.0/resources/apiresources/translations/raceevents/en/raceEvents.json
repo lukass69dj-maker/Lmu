@@ -1,0 +1,147 @@
+{
+  "standingsTab": {
+    "title": "Standings",
+    "subtitle": "Quickly jump to POV of other drivers"
+  },
+  "standingsTable": {
+    "pov": "POV",
+    "p": "P",
+    "fastestLap": "Fastest Lap",
+    "driver": "Driver"
+  },
+  "lapSpyTable": {
+    "driver": "Driver",
+    "best5Laps": "Best 5 laps",
+    "laps": "Laps",
+    "fastestLap": "Fastest Lap",
+    "lastLap": "Last Lap",
+    "last5Avg": "Last 5 avg",
+    "lap": "Lap",
+    "lapTime": "Lap Time",
+    "deltaToBest": "Delta to best"
+  },
+  "lapSpyTab": {
+    "title": "Lap Spy",
+    "subtitle": "Review laps by others"
+  },
+  "eventsTable": {
+    "observingYourself": {
+      "line1": "You're observing yourself.",
+      "detail": "See your events in the <link>Personal</link> tab."
+    },
+    "events": "Events",
+    "startRacing": "Start Racing",
+    "minor": "minor",
+    "majorCrash": "major (crash?)",
+    "orAdjustFilterIn": "or adjust Filter in",
+    "overtakes": "overtakes",
+    "flag": "Flag:",
+    "unknownDriver": "Unknown Driver",
+    "settings": "Settings",
+    "selectDriverMessage": "Please <span>select a driver</span> to see their events.",
+    "noEventsFound": "No Events found.",
+    "offTrack": "Offtrack",
+    "reviewMark": "Review Mark",
+    "incidentPoints": "Incident Points",
+    "incident": "Incident",
+    "position": "Position:",
+    "radio": "radio",
+    "finishedBestLap": "Finished Best Lap",
+    "pit": "Pit",
+    "entered": "entered",
+    "exited": "exited",
+    "slowDown": "Slow Down",
+    "lap": "Lap"
+  },
+  "raceEventsOverlay": {
+    "personal": "Personal",
+    "lapSpy": "Lap Spy",
+    "opponents": "Opponents",
+    "referenceCar": "Reference Car",
+    "standings": "Standings"
+  },
+  "welcomeDialog": {
+    "ok": "OK",
+    "disableFeature": "Disable Feature",
+    "title": "Welcome to Race Events!",
+    "moveResizeMessage": "<b1>Move/Resize</b1> this window to your liking, it will <b2>remember</b2> it's size and position.",
+    "reviewMarks": "<b>Review Marks:</b> Ever wanted to remember a specific moment during your race to review later? Go to <button>Key Bindings</button> and create a bind for <b2>Create Review Mark</b2>.",
+    "intro": "This window will help you find key moments of your session. It can automatically show/hide when you enter/leave the cockpit.",
+    "disableAutoOpen": "<b>Disable auto open:</b> You rather open/close it manually? Set a key binding in <button>Key Bindings</button> to open this window.",
+    "autoOpenClose": "Auto Open/Close <span>this window when entering/leaving cockpit</span>",
+    "settings": "Settings"
+  },
+  "driverSelect": {
+    "selectAll": "Select all",
+    "placeholder": "Select driver"
+  },
+  "statusBar": {
+    "sessionTime": "Session Time",
+    "autoScroll": "Auto Scroll",
+    "autoScrollTooltip": "Automatically scroll to the bottom when new events are added",
+    "selectDriver": "Select Driver",
+    "seekLeadTimeTooltip": "How many seconds before the event playback should start",
+    "selectSubjectDriverTooltip": "When seeking to an event, automatically select the subject driver of the event",
+    "replayerTime": "Replayer Time"
+  },
+  "settingsDrawer": {
+    "autoOpenClose": "Auto open/close",
+    "autoOpenCloseDescription": "Automatically open/closes Race Events window when you enter/leave the cockpit and replayer is shown. Defaults to <b>true</b>.",
+    "invertTableDescription": "Show newest events at the top.",
+    "autoOpenCloseHint": "<b>Hint:</b> Use Key Bindings to open/close manually.",
+    "selectEventTypesDescription": "Select the event types you want to see",
+    "autoOpen": "Auto open",
+    "invertTable": "Invert table",
+    "filter": "Filter",
+    "general": "General"
+  },
+  "carClassSelect": {
+    "placeholder": "Select car class"
+  },
+  "eventDescriptions": {
+    "incident": {
+      "title": "Incident",
+      "description": "Shows when incidents occur, whether it's a crash or a smaller mistake."
+    },
+    "position": {
+      "title": "Position",
+      "description": "Shows when your race position changes"
+    },
+    "radio": {
+      "description": "Shows when drivers are transmitting on radio",
+      "title": "Radio"
+    },
+    "incidentPoints": {
+      "description": "Shows when your incident counter increases",
+      "title": "Incident Points"
+    },
+    "overtake": {
+      "description": "Shows when you overtake or get overtaken by another driver",
+      "title": "Overtake"
+    },
+    "offTrack": {
+      "title": "Off Track",
+      "description": "Shows when you go off track (not necessarily an incident)"
+    },
+    "personalFastestLap": {
+      "title": "Personal Fastest Lap",
+      "description": "Shows when you set a new personal fastest lap in the session"
+    },
+    "flag": {
+      "title": "Flag",
+      "description": "Shows flag changes during the session"
+    },
+    "reviewMark": {
+      "title": "Review Mark",
+      "description": "Manual marker you can create during racing using a key binding"
+    },
+    "pitEntry": {
+      "title": "Pit Entry/Exit",
+      "description": "Shows when a car enters or leaves the pits"
+    },
+    "slowdown": {
+      "title": "Slowdown",
+      "description": "Shows steward-issued slowdown penalties"
+    }
+  }
+}

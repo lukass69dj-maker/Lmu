@@ -1,0 +1,248 @@
+{
+  "discordBtnLabel": "servidor de discord",
+  "helpOnDiscord": "Te ayudaremos en nuestro servidor de discord:",
+  "moduleInformation": "¿Necesitas ayuda extra, tienes alguna sugerencia?",
+  "topics": {
+    "FIRST_STEPS": {
+      "accContent": [
+        "¿Qué necesito cambiar en ACC para hacer la App totalmente compatible?",
+        "Los siguientes ajustes son cruciales para hacer que la app funcione sin problemas.",
+        "Configura ACC para ejecutarse en modo ventana sin bordes. Sigue los pasos siguientes:",
+        "Inicia ACC",
+        "Selecciona <strong>opciones</strong>",
+        "Selecciona <strong>video</strong>",
+        "Configura PANTALLA COMPLETA a <strong>DESACTIVADA</strong>",
+        "Y finalmente tienes que activar tu telemetría:",
+        "Abre tu explorador de archivos",
+        "Navega hasta la siguiente ruta:",
+        "Abre el archivo y cambia el contenido al siguiente:",
+        "Si tenías ACC abierto, por favor sal del juego y reinicia RaceLab también"
+      ],
+      "f1Content": [
+        "¿Qué necesito cambiar en el F1 para hacer la App totalmente compatible?",
+        "Los siguientes ajustes son cruciales para que la App funcione sin problemas.",
+        "Configura F1 para iniciarse en modo ventana sin bordes. Sigue los pasos siguientes:",
+        "Inicia el juego de F1",
+        "Selecciona <strong>Opciones de juego</strong>",
+        "Selecciona <strong>Ajustes</strong>",
+        "Selecciona <strong>Ajustes Gráficos</strong>",
+        "Selecciona <strong>Modo de video</strong>",
+        "Ajusta el <strong>Modo de Pantalla</strong> a <strong>Ventana(pantalla completa)</strong>",
+        "Y por último, tienes que activar tus datos de telemetría:",
+        "Inicia F1",
+        "Ve a <strong>Opciones de juego</strong>",
+        "Ve a <strong>Ajustes</strong>",
+        "Ve a <strong>Ajustes de telemetría</strong>",
+        "Configura <strong>Ajustes de telemetría</strong> a la última versión. Si estas jugando al F1 2023, entonces configura la versión a <strong>2022</strong> o <strong>2023</strong>",
+        "Ajusta la <strong>tasa de UDP</strong> a <strong>60Hz</strong>"
+      ],
+      "iRacingContent": [
+        "¿Qué necesito cambiar en iRacing para hacer la App totalmente compatible?",
+        "Los siguientes ajustes son cruciales para hacer que la app funcione sin problemas.",
+        "Ajusta iRacing a un modo de ventana y sin bordes. Puedes encontrarlo dentro del juego bajo la pestaña de <strong>graphics</strong>. Deselecciona las cajas de <strong>Full Screen</strong> y <strong>Border</strong>. (Visualmente no habrá diferencia. El modo de ventana sin bordes luce exactamente igual que el modo a pantalla completa. Asegúrate de reiniciar iRacing tras este cambio.)",
+        "Ajusta el <strong>Max Cars</strong> a <strong>63</strong> (esto no causará ningún impacto de rendimiento, estos ajustes son para establecer de cuántos pilotos se obtienen datos en iRacing)",
+        "En caso de que experimentes problemas con las estadísticas y la posición de los pilotos, asegúrate de ajustar el ancho de banda de tu red en tus ajustes de cuenta de iRacing. Lo encontrarás en la página de iRacing bajo la página de <i>cuenta</i>. Ajusta el <i>Tipo de Conexión</i> to 1Mbit/sec."
+      ],
+      "title": "Primeros pasos",
+      "rfactor2Content": [
+        "¿Qué necesito cambiar en Rfactor 2 para hacer compatible la app?",
+        "Los siguientes ajustes son cruciales para hacer que la app funciones sin problemas.",
+        "Descarga este archivo dll:",
+        "Copia el archivo a tu carpeta de steam con la siguiente dirección:",
+        "Arranca el juego de Rfactor2",
+        "Clica el botón de ajustes",
+        "Asegúrate de estar en la sección de GAMEPLAY",
+        "En la sección de PLUGINS, cambia <strong>rFactor2SharedMemoryMapPlugin.dll</strong> a \"activado\"",
+        "Navega hacia la sección de GRÁFICOS",
+        "En la sección DISPLAY escoge <strong>borderless</strong> para el modo vídeo",
+        "Reiniciar Rfactor2"
+      ],
+      "assettocorsa": {
+        "title": "¿Qué necesito para configurar RaceLab con Assetto Corsa?",
+        "step2": {
+          "content5": "Reinicia el juego Assetto Corsa",
+          "titl": "Ajustes del juego: Activar plugin",
+          "content2": "Clica en el menú opciones:",
+          "content3": "Clica en el submenú general:",
+          "content4": "Activa el plugin RacelabLib:",
+          "content": "Abre Assetto Corsa y clica en el \"Main Menu\":"
+        },
+        "step1": {
+          "title": "Instalación plugin de la librería Racelab",
+          "content": "Descarga el plugin AC aquí:",
+          "content2": "Extrae y copia en la siguiente carpeta en tu ordenador:"
+        }
+      },
+      "lmu": {
+        "title": "¿Qué necesito cambiar en Le Mans Ultimate para hacer la app totalmente compatible?",
+        "copyToSteamFolder": "Copia el archivo en tu carpeta de steam en la siguiente ruta:",
+        "subtitle": "Los siguientes ajustes son cruciales para que la app funcione sin problemas.",
+        "findAndEdit": "Busca y abre el siguiente archivo para editarlo:",
+        "saveAndStartGame": "Asegúrate de que el archivo se ha guardado, luego inicia el juego.",
+        "downloadDll": "Descarga el archivo dll:",
+        "addRacelabPlugin": "Añade el plugin racelab al archivo de esta forma:",
+        "restartGame": "reinicia el juego",
+        "windowModeToBorderless": "pon la ventana en modo sin márgenes",
+        "verticalSyncToVideo": "pon verticalSync en video",
+        "clickOnSettingsMenu": "clica en el icono configuración",
+        "goToGraphicsMenu": "clica en el menú gráficos",
+        "downloadCustomPluginConfig": "(opcional) SI no tienes este archivo, puedes descargarlo en el siguiente enlace:",
+        "removeRfactor2PluginOption1": "Si no está ahí, no necesitas hacer nada",
+        "removeRfactor2Plugin": "¡Importante! Comprueba si \"rFactor2SharedMemoryMapPlugin64\" se muestra en tu archivo de configuración.",
+        "removeRfactor2PluginOption2": "Si está, deberías desactivarlo poniendo Enable = 0 o borrándolo del todo"
+      },
+      "ams2Content": [
+        "¿Qué debo cambiar en AMS2 para que la app sea totalmente compatible?",
+        "Poner modo sin bordes en los ajustes gráficos",
+        "Pulsa en el menú 'Options'",
+        "Pulsa en el menú 'Graphics & Performance'",
+        "Poner el 'Modo ventana' en 'Sin borde'",
+        "Configura el UPD y la Memoria Compartida de la siguiente manera",
+        "Pulsa en el menú 'Opciones'",
+        "Da click en la opción \"Sistema\"",
+        "Establece 'Memoria Compartida' en 'Project CARS 2'",
+        "Establece 'Frecuencia de UDP' en 'No'",
+        "Establece 'Versión de protocolo UDP' en 'Project CARS 2'"
+      ]
+    },
+    "HOW_MUCH_RESOURCES_WE_USE": {
+      "contents": [
+        "¿Cuántos recursos/CPU consume esta aplicación?",
+        "Esta aplicación está siendo desarrollada con el fin de ser eficiente para tu CPU, memoria y GPU.",
+        "Todos sabemos lo pesado que ya es iRacing, y es esencial el tener una aplicación de overlay que use los mínimos recursos posibles",
+        "Actualmente la aplicación no consume más de un 1-5% de una CPU promedio (i5-i7)",
+        "La medida exacta se tomó en una CPU AMD 3950",
+        "<strong>Utilizar 3 overlays</strong> (Estadísticas, Posiciones Relativas, Panel Avanzado) está <strong>usando 1.5% de la CPU</strong> En este momento."
+      ],
+      "title": "¿Cuántos recursos/CPU está usando esta App?"
+    },
+    "HOW_TO_CONFIGURE": {
+      "contents": [
+        "¿Cómo puedo configurar los overlays?",
+        "Cada overlay es modificable. Esto significa que puedes cambiar cuál información es visible en el overlay.",
+        "Cada overlay mostrará una previa en el tope de la página para darte la mejor idea sobre cómo tus cambios afectaron el overlay. La área resaltada es donde la previa está ubicada en la página:",
+        "Cada overlay tiene un panel modificable donde puedes cambiar el comportamiento del overlay. El panel de modificación está ubicado al fondo de la página de overlay. <br /> Veamos un ejemplo con las <strong>Posiciones Relativas</strong>. La zona resaltada es donde puedes aplicar tus cambios al overlay:",
+        "La configuración está usualmente separa por pestañas para hacer más fácil que encuentres lo que estás buscando.",
+        "Cada vez que cambias un ajuste, será inmediatamente aplicado a todas las ventanas de overlay actualmente abiertas. Esto significa que no tienes que cerrar y reabrir tus overlays, puedes cambiarlos en el acto."
+      ],
+      "title": "¿Cómo puedo configurar los overlays?"
+    },
+    "HOW_TO_REPORT_BUG": {
+      "contents": [
+        "¿Cómo puedo reportar un error / bug?",
+        "Ve a nuestro servidor de discord:",
+        "servidor de discord de RaceLab",
+        "Busca el canal de <strong>#report-bug</strong>, y simplemente envíanos tus hallazgos. Por favor trata de ser específico."
+      ],
+      "title": "¿Cómo puedo reportar un error / bug?"
+    },
+    "HOW_TO_SEND_SUGGESTIONS": {
+      "contents": [
+        "¿Dónde puedo enviar ideas / sugerencias?",
+        "La manera más fácil es usando nuestro servidor de discord:",
+        "servidor de discord de RaceLab",
+        "Busca el canal de <strong>#suggestions</strong> y comparte tu idea/sugerencia.",
+        "Creemos en el poder de la comunidad, por favor comparte tus ideas para mejorar la aplicación que amamos usar."
+      ],
+      "title": "¿Dónde puedo enviar ideas / sugerencias?"
+    },
+    "HOW_TO_UPDATE_THE_APP": {
+      "contents": [
+        "¿Cómo actualizar la App?",
+        "Hay básicamente dos formas de actualizar la aplicación. Automáticamente o manualmente.",
+        "<i>Actualizaciones automáticas:</i> Cuando hay una nueva versión disponible, la aplicación la descargará en segundo plano. Una vez la actualización esté lista, verás una barra de notificación al tope de la aplicación, indicándote que hay una actualización disponible. Una vez clicas en el botón de descarga en la barra de notificación, la aplicación empezará a actualizarse.",
+        "<i>Actualizaciones manuales:</i> Utilizando la página web de RaceLab y clicando en el botón de descargar:",
+        "enlace"
+      ],
+      "title": "¿Cómo puedo actualizar la App?"
+    },
+    "HOW_TO_USE_OVERLAYS": {
+      "hotToUseOverlayAsStreamer": [
+        "¿Cómo usar overlays para hacer directos?",
+        "Clica en el menú de <strong>Overlay</strong>",
+        "Selecciona un overlay (p.ej: <strong>Relativos</strong>)",
+        "Copia la url mostrada en la página de overlay. En nuestro ejemplo, es la siguiente:",
+        "Si estás usando un setup de doble pc para streaming, puedes simplemente cambiar la parte de <strong>localhost</strong> a la dirección ip de tu PC. Por ejemplo, si la dirección de tu PC de juego es <strong>192.168.1.15</strong> esto significa que necesitarás cargar el overlay en tu PC de streaming con la siguiente url:",
+        "Si estás usando OBS o una aplicación de streaming similar, puedes simplemente añadir una nueva fuente de navegador y pegar la url antes copiada en ella",
+        "Inicia el juego (únete a una sesión)",
+        "Tan pronto el juego cargue, el overlay se mostrará en la pantalla."
+      ],
+      "howToUseLayouts": [
+        "Cómo uso <strong>diseños</strong>?",
+        "Los diseños son una gran forma de organizar tus overlays y utilizar un conjunto de overlays cuando estás corriendo en diferentes sesiones. Los diseños te dan la oportunidad de definir qué overlay debe aparecer en las diferentes sesiones. Los siguientes pasos son solo una breve introducción. Los diseños son complejos y ricos en funciones, te sugerimos explorar la función por tu cuenta o mirar el video sobre diseños y cómo usarlos.",
+        "enlace al video",
+        "Clica en el menú de <strong>Diseños</strong>",
+        "Crea o abre un diseño de la lista de diseños",
+        "Selecciona en qué pantalla debe mostrarse",
+        "Ajusta a la resolución de esa pantalla",
+        "De la lista de overlays, añade y mueve los overlays dentro del editor de diseño.",
+        "Clica en el botón de \"abrir diseño\" para abrir la ventana transparente del diseño",
+        "Inicia el juego (únete a una sesión)",
+        "Tan pronto el juego cargue el diseño se mostrará en la pantalla. Los diseños no son movibles, están siempre en un estado fijo."
+      ],
+      "howToUseOverlays": [
+        "Cómo usar overlays",
+        "Hay dos formas de utilizar overlays. Utilizando los overlays <strong>por aparte</strong> o utilizando la función de <strong>diseño</strong>."
+      ],
+      "howToUseStandaloneOverlays": [
+        "¿Cómo uso los overlays <strong>por aparte</strong>?",
+        "Clica en el menú de <strong>Overlay</strong>",
+        "Selecciona un overlay (p.ej: <strong>Posiciones Relativas</strong>)",
+        "Clica en el botón de abrir overlay para abrir la ventana transparente con el overlay corriendo en ella",
+        "Inicia el juego (únete a una sesión)",
+        "Tan pronto como el juego cargue, el overlay se mostrará en la pantalla. Puedes clicar en el overlay y arrastrarlo con tu ratón para colocarlo en tu posición preferida",
+        "Fija la posición del overlay usando el botón de (bloquear/desbloquear)."
+      ],
+      "title": "¿Cómo usar overlays?"
+    },
+    "HOW_TO_USE_VR_INTEGRATION": {
+      "credits": ["Todo el crédito para la aplicación nativa de VR van para:"],
+      "editMode": [
+        "Modo edición",
+        "Mover izquierda - derecha - arriba - abajo",
+        "Clica y sostén el botón izquierdo del ratón para mover la ventana a la izquierda, derecha, arriba y abajo en el plano de la HUD de iRacing, mientras sostienes el botón izquierdo, clica el botón central (rueda del ratón) para resetear tus ajustes de traslación y profundidad.",
+        "Clica el botón central (rueda del ratón) para resetear tus ajustes de traslación y profundidad.",
+        "Mover más cerca - lejos",
+        "Mientras sostienes el botón izquierdo en el modo de traslación, sostén el botón derecho, el borde cambiará a NARANJA y serás capaz de editar la profundidad del overlay en el plano de iRacing.",
+        "Después, mueve el ratón hacia arriba y hacia abajo para mover el overlay hacia atrás y hacia adelante.",
+        "Para resetear, en el modo de Traslación, sostén el botón izquierdo y clica el botón del medio, esto reseteará la traslación y la profundidad.",
+        "Rotación",
+        "Modo de Edición de Rotación: Para entrar al Modo de Edición de Rotación, sostén el botón central del ratón, el borde cambiará a ROSA.",
+        "Mientras sostienes el botón central, mueve el ratón para cambiar el desvío y la inclinación del overlay.",
+        "Puedes resetear tu rotación con clicar el botón derecho del ratón mientras sostienes el botón central."
+      ],
+      "howToUseIt": [
+        "Cómo usarlo",
+        "Activando modo VR",
+        "Primero necesitas activar el modo VR.",
+        "El modo VR actualmente está en un ajuste global. Esto significa que una vez lo actives, se activará también para los otros overlays. En el futuro lo haremos mucho más modificable.",
+        "Primer Inicio",
+        "Tras correr por primera vez, los Overlays aparecerán en el centro de la vista.",
+        "Modo edición",
+        "Para editar las ventanas de Overlay, presiona TAB dos veces, para entrar en el modo de edición.",
+        "Mientras entras en el modo de Edición de un overlay, se mostrará un borde amarillo a su alrededor.",
+        "Para seleccionar la siguiente ventana, presiona TAB, la aplicación saldrá del modo de edición mientras presionas TAB en la última ventana de Overlay."
+      ],
+      "howToUseOverlaysInVr": ["¿Cómo uso overlays en VR?", "Explicación rápida con un video:"],
+      "installation": [
+        "Instalación",
+        "Solo hay un requisito:",
+        "Asegúrate de tener instalado el siguiente software en tu PC antes de usar el modo VR:"
+      ],
+      "tips": [
+        "Consejos",
+        "Calidad en VR",
+        "Para tener la mejor calidad en VR, ajusta los ajustes de \"tamaño de fuente\" para el overlay al máximo."
+      ],
+      "title": "¿Cómo uso los overlays en VR?"
+    },
+    "WHAT_KEYBOARD_SHORTCUTS_AVAILABLE": {
+      "contents": [
+        "¿Qué atajos de teclado tiene esta app?",
+        "Puedes encontrar y cambiar los atajos y combinaciones de teclas en la página de ajustes de combinaciones de teclas y botones:",
+        "enlace"
+      ],
+      "title": "¿Qué atajos de teclado tiene esta app?"
+    }
+  }
+}

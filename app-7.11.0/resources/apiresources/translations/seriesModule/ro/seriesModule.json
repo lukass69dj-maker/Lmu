@@ -1,0 +1,66 @@
+{
+  "friendsLapTimes": {
+    "showBestLaptimesFilter": {
+      "best0": "B0",
+      "best0Tooltip": "Nu include nici un timp best în listă",
+      "best1": "B1",
+      "best1Tooltip": "include 1 timp best la listă",
+      "best3": "B3",
+      "best3Tooltip": "include 3 timpi best în listă",
+      "best5": "B5",
+      "best5Tooltip": "include 5 timpi best la listă"
+    },
+    "tableColumns": {
+      "delta": "Delta",
+      "friendsDelta": "Delta prieteni",
+      "iRating": "iRating",
+      "laptime": "Timp/Tur",
+      "name": "Nume"
+    },
+    "title": "prieteni"
+  },
+  "lapTimeTypes": {
+    "qualiLaptimeAverage": "medie timp calificări",
+    "qualiLaptimeBest": "cel mai bun timp calificări",
+    "raceLaptimeAverage": "medie timp cursă",
+    "raceLaptimeBest": "cel mai bun timp cursă"
+  },
+  "paceGraph": {
+    "averagePace": "Medie Ritm",
+    "badPace": "Ritm Slab",
+    "fastPace": "Ritm Bun",
+    "noPace": "Fără Ritm",
+    "offPace": "Sub Ritm"
+  },
+  "raceStatsTab": {
+    "mostRacesTable": {
+      "columns": {
+        "races": "Curse"
+      }
+    },
+    "mostWinsTable": {
+      "columns": {
+        "irating": "iRating",
+        "name": "Nume",
+        "wins": "Win-uri"
+      }
+    },
+    "overallIncidentsTable": {
+      "columns": {
+        "incidents": "Inc."
+      }
+    },
+    "positionsGainedTable": {
+      "columns": {
+        "gained": "Câștigate"
+      }
+    },
+    "top5HypeTable": {
+      "columns": {
+        "top5": "Top5"
+      }
+    }
+  },
+  "thisWeekIsOnlyForPro": "Datele acestei săptămâni necesită abonament Pro.",
+  "requireProMembership": "necesită abonament pro"
+}

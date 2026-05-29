@@ -1,0 +1,73 @@
+{
+  "layoutEditor": {
+    "backToLayoutsBtnLabel": "Layouts",
+    "screenOptions": "Ecrã {{num}}"
+  },
+  "layoutListItem": {
+    "badges": {
+      "allCars": "Todos os Carros",
+      "allCategories": "Todas as Categorias",
+      "allGameModes": "Todos os Modos de Jogo",
+      "allSeries": "Todas as Competições",
+      "allSessions": "Todas as Sesões"
+    }
+  },
+  "newLayoutLabel": "Novo layout",
+  "openDemoLayoutsBtnLabel": "Demonstração",
+  "openDemoLayoutsSubTitle": "Abrir em modo demo overlay",
+  "openLayoutsBtnLabel": "Abrir layouts",
+  "openLayoutsSubTitle": "Abrir em modo overlay",
+  "editTags": {
+    "addNew": "Adicione uma nova tag:",
+    "title": "Tags"
+  },
+  "publishLayout": {
+    "viewInCommunityLayouts": "Ver nos layouts comunitários",
+    "selectLayoutToUpload": "Selecione o layout que pretende carregar",
+    "title": "Publicar o layout para a comunidade"
+  },
+  "publishLayoutForm": {
+    "hasBeenPublishedBefore": "<b>Nota: </b>Este esquema já foi publicado anteriormente. O carregamento irá substituir todos os dados carregados anteriormente.",
+    "uploadLayout": "Carregar layout",
+    "publishNote": "<b>Por favor note: </b>Ao publicar este layout, ele será listado com o seu nome de utilizador e um link para o seu perfil Racelab.",
+    "noOverlaysError": "Este layout não tem overlays. Adicione pelo menos um overlay  antes de publicar."
+  },
+  "editDescription": {
+    "title": "Descrição",
+    "text": "Descreva o seu esquema e a inspiração que lhe está subjacente. O que torna este design único ou particularmente adequado às suas necessidades? Concentre-se apenas nos detalhes específicos do layout - evite links, promoções externas ou conteúdo não relacionado. O uso indevido pode resultar na eliminação."
+  },
+  "layoutPublishedPage": {
+    "communityLayoutLink": "Ver nos layouts comunitários",
+    "yourLayoutsLink": "Ir para os seus layouts",
+    "title": "Sucesso!",
+    "message": "Obrigado por partilhar o seu layout com a comunidade 🤝."
+  },
+  "layoutsPage": {
+    "autoOpen": "Abertura automática",
+    "becomePro": "Tornar-se membro Pro",
+    "autoLayoutSelection": "Seleção de layout automático",
+    "typeToFilter": "tipo de filtro",
+    "layoutActivationModeTooltip": "Defina a seleção de apresentação como automática para selecionar a melhor apresentação correspondente com base nas suas regras de ativação. Defina-a como manual se pretender decidir qual o esquema que pretende ativar.",
+    "off": "Desligado",
+    "generatingPreviews": "Aguarde, a gerar pré-visualizações para layouts",
+    "closeLayouts": "Parar Layouts",
+    "manual": "Manual",
+    "disabledProOnlyTooltip": "O botão está desativado, este é um recurso Pro.",
+    "openLayouts": "Iniciar layouts",
+    "autoOpenTooltip": "Abre automaticamente os Layouts quando o Racelab inicia"
+  },
+  "communityLayoutListItem": {
+    "unknown": "desconhecido",
+    "madeBy": "Feito por"
+  },
+  "layoutSessionTypes": {
+    "screenTitle": "O seu ecrã",
+    "streamingTitle": "Transmissão"
+  },
+  "previewGenerator": {
+    "publishing": "Publicar"
+  },
+  "layoutMetaVertical": {
+    "all": "Todos"
+  }
+}

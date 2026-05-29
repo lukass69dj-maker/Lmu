@@ -1,0 +1,73 @@
+{
+  "layoutEditor": {
+    "backToLayoutsBtnLabel": "Layouts",
+    "screenOptions": "obrazovka {{num}}"
+  },
+  "layoutListItem": {
+    "badges": {
+      "allCars": "všechna auta",
+      "allCategories": "všechny kategorie",
+      "allGameModes": "všechny herní režimy",
+      "allSeries": "všechny série",
+      "allSessions": "všechny sessions"
+    }
+  },
+  "newLayoutLabel": "nový layout",
+  "openDemoLayoutsBtnLabel": "demo",
+  "openDemoLayoutsSubTitle": "otevřít v demo overlay režimu",
+  "openLayoutsBtnLabel": "otevřít layouts",
+  "openLayoutsSubTitle": "otevřít v overlay režimu",
+  "editTags": {
+    "addNew": "Přidat nový tag:",
+    "title": "Tagy"
+  },
+  "publishLayoutForm": {
+    "hasBeenPublishedBefore": "<b>Pozor: </b>Tento layout už byl dříve publikován. Nahrání přepíše všechna dříve nahraná data.",
+    "publishNote": "<b>Pozor: </b>Publikováním bude tento layout uveden s tvým uživatelským jménem a odkazem na tvůj Racelab profil.",
+    "uploadLayout": "Nahrát layout",
+    "noOverlaysError": "Tento layout neobsahuje žádné overlays. Před publikováním přidej alespoň jeden overlay."
+  },
+  "publishLayout": {
+    "title": "Publikovat layout do komunity",
+    "viewInCommunityLayouts": "Zobrazit v komunitních layouts",
+    "selectLayoutToUpload": "Vyber layout, který chceš nahrát"
+  },
+  "layoutsPage": {
+    "off": "Vyp",
+    "typeToFilter": "filtrovat psaním",
+    "autoOpen": "Auto otevření",
+    "becomePro": "Staň se Pro členem",
+    "autoLayoutSelection": "Automatický výběr layoutu",
+    "generatingPreviews": "Počkej prosím, generujeme náhledy layoutů",
+    "layoutActivationModeTooltip": "Nastav výběr layoutu na auto, aby se podle aktivačních pravidel vybral nejvhodnější layout. Nastav na manuální, pokud chceš o aktivním layoutu rozhodovat sám.",
+    "autoOpenTooltip": "Automaticky otevře Layouts overlay při startu Racelabu",
+    "closeLayouts": "Zastavit Layouts",
+    "manual": "Manuální",
+    "openLayouts": "Spustit Layouts",
+    "disabledProOnlyTooltip": "Tlačítko je vypnuté, jde o pro funkci."
+  },
+  "editDescription": {
+    "title": "Popis",
+    "text": "Popiš svůj layout a inspiraci za ním. Co dělá tento design unikátním nebo obzvlášť vhodným pro tvoje potřeby? Zaměř se pouze na detaily layoutu — vyhni se odkazům, externí propagaci nebo nesouvisejícímu obsahu. Zneužití může vést ke smazání."
+  },
+  "previewGenerator": {
+    "publishing": "Publikování"
+  },
+  "layoutMetaVertical": {
+    "all": "Vše"
+  },
+  "layoutPublishedPage": {
+    "title": "Hotovo!",
+    "communityLayoutLink": "Zobrazit v komunitních Layouts",
+    "yourLayoutsLink": "Přejít na tvé layouts",
+    "message": "Děkujeme, že jsi svůj layout poskytl komunitě 🤝."
+  },
+  "communityLayoutListItem": {
+    "unknown": "neznámý",
+    "madeBy": "Vytvořil"
+  },
+  "layoutSessionTypes": {
+    "screenTitle": "Tvoje obrazovka",
+    "streamingTitle": "Stream"
+  }
+}

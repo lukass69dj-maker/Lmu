@@ -1,0 +1,87 @@
+{
+    "drivertags": {
+        "section1Title": "houd je tegenstanders bij",
+        "section1Content": "De nieuwe Rijder Tags-functie stelt je in staat om je tegenstanders te markeren voor snelle en eenvoudige herkenning. Misschien ben je een agressieve rijder tegengekomen met een slechte internetverbinding en wil je jezelf daaraan herinneren als je hem opnieuw tegenkomt — of misschien had je een geweldige strijd met iemand en wil je hem markeren als een nette rijder of zelfs een vriend. Nu kan dat — en je zult die tags zien in je overlays naarmate we updates uitrollen, te beginnen met de standen.",
+        "section2Title": "hoe voeg je rijders toe",
+        "section2Content": "Elke keer dat je een sessie laadt, verschijnen de rijders waartegen je rijdt in de lijst 'recent gereden'. Door op 'Rijder toevoegen' te klikken, sla je die rijder op in 'Mijn opgeslagen rijders', waar je hem vervolgens kunt taggen en notities kunt toevoegen.",
+        "section2HighlightedMsg": "Tags die je toewijst worden lokaal opgeslagen en worden niet gedeeld met anderen — tenzij je aan het streamen bent!",
+        "section3Title": "hoe beheer je je getagde rijders",
+        "section3Content": "Zodra rijders in je lijst 'opgeslagen rijders' staan, kun je zoveel tags toevoegen als je wilt. Deze tags verschijnen op je overlays zodat je deze rijders gemakkelijk kunt herkennen. Je kunt ook tekstnotities toevoegen aan elke rijder om specifieke informatie of incidenten vast te leggen."
+    },
+    "statbot": {
+        "section1Title": "bouw een verbinding op",
+        "section1Content": "Speciaal gebouwd voor streamers, stelt de nieuwe StatBot-functie je publiek in staat om zich nog meer verbonden te voelen met jou. Ze kunnen een vooraf gedefinieerde reeks vragen in je chat typen en StatBot beantwoordt ze met realtime statistieken — van je podiumpercentage tot je huidige brandstofniveau en circuittemperatuur.",
+        "section1HighlightedMsg": "je moet ervoor zorgen dat je Twitch-account is gekoppeld voor deze functie om te werken",
+        "section2Title": "pas je statbot aan",
+        "section2Content": "Toen we StatBot bouwden, was ons doel om je zoveel mogelijk controle te geven; je kunt alles aanpassen. Je kunt specifieke prompts individueel in- en uitschakelen, en je kunt bepaalde prompts zelfs beperken zodat ze alleen beschikbaar zijn voor je Twitch-abonnees."
+    },
+    "vrintegration": {
+        "featureName": "Aan de slag met VR",
+        "videoTitle": "Video overzicht",
+        "welcome": {
+            "content": "Racelab VR brengt je sim racing overlays naar virtual reality met de beste prestaties, vloeiendste interactie en volledige headset-compatibiliteit. Deze integratie zorgt ervoor dat je overlays natuurlijk en responsief aanvoelen terwijl de systeembelasting zo laag mogelijk blijft.",
+            "title": "Welkom bij Racelab VR!"
+        },
+        "overlaysets": {
+            "item1": "Maak meerdere overlay sets",
+            "title": "Overlay Sets",
+            "content1": "Overlay Sets laten je verschillende configuraties van overlays maken voor diverse scenario's.",
+            "item2": "Positioneer overlays in VR precies waar je ze wilt.",
+            "item3": "Wissel snel tussen sets via een toetsbinding.",
+            "content2": "Dit geeft je de flexibiliteit om je overlays direct aan te passen aan elke racesituatie."
+        },
+        "compability": {
+            "title": "Compatibiliteit",
+            "content": "Ondersteunde platforms: OpenXR, OpenVR en OpenComposite worden ondersteund.",
+            "btnlabel": "Meer informatie"
+        },
+        "moreinfo": {
+            "content": "Bezoek onze documentatie voor meer details, inclusief installatie, gebruik, geavanceerde instellingen en meer.",
+            "title": "Meer informatie",
+            "btnlabel": "Bezoek documentatie"
+        }
+    },
+    "raceevents": {
+        "featureName": "Race Events",
+        "section1": {
+            "title": "Bekijk belangrijke momenten",
+            "p1": "Gebruik het Race Events-venster om direct naar belangrijke momenten in je sessie te springen — niet meer door replays scrubben.",
+            "p2": "Verplaats/verklein het venster naar jouw voorkeur, het onthoudt de positie en grootte."
+        },
+        "section2": {
+            "title": "Tab: Tegenstanders",
+            "content": "Selecteer een of meer rijders om hun events naast de jouwe te zien, zodat je gemakkelijk kunt zien hoe ze presteren."
+        },
+        "section4": {
+            "content": "Ziet iemand consistent sneller? Selecteer ze in Lap Spy om hun snelste ronde direct te bekijken en te zien waar ze tijd wonnen.",
+            "title": "Tab: Lap Spy"
+        },
+        "section3": {
+            "title": "Tab: Standen",
+            "content": "Navigeer naar het gezichtspunt van elke rijder vanuit de standenlijst om gevechten, tempowisselingen en race-evolutie te begrijpen."
+        },
+        "section5": {
+            "title": "Review Mark",
+            "content": "Druk tijdens het rijden op je 'Review Mark'-toetsbinding om een aangepaste event-markering te plaatsen en dat moment snel te herbekijken na de race."
+        }
+    },
+    "gamesetup": {
+        "featureName": "Spel instellen",
+        "section1": {
+            "title": "Overzicht",
+            "content": "Voor de meeste ondersteunde spellen kan Racelab automatisch de verbinding tussen het spel en Racelab configureren."
+        },
+        "section2": {
+            "title": "LMU en rFactor2",
+            "content": "Voor rFactor2 en LMU heeft Racelab de installatiemap nodig om de setup te voltooien. Omdat beide titels Steam-exclusief zijn, werkt automatische detectie meestal goed. Een handmatige overschrijving is niet beschikbaar. Let op: als je recent wijzigingen hebt aangebracht aan je Steam-bibliotheek (spel geïnstalleerd), kan een Steam-herstart nodig zijn om de manifests bij te werken en Racelab de installatiemap correct te laten detecteren."
+        },
+        "section3": {
+            "content": "Als je Steam-spel geïnstalleerd is en als geïnstalleerd wordt weergegeven in Steam maar hier niet wordt gedetecteerd, probeer dan Steam opnieuw te starten. Soms worden de Steam-manifests of caches niet correct bijgewerkt en lost een Steam-herstart het probleem op.",
+            "title": "Spel geïnstalleerd maar niet gedetecteerd"
+        },
+        "section4": {
+            "title": "Handmatige instelling",
+            "content": "Als je liever hebt dat Racelab je spel niet automatisch configureert, kun je de setup altijd handmatig voltooien. Volg de handleidingen op <link /> om je spellen te configureren. Je kunt hier nog steeds controleren of je setup correct is."
+        }
+    }
+}

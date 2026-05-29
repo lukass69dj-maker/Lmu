@@ -1,0 +1,35 @@
+{
+  "calendar": {
+    "toolip": "{{date}} - {{raceCount}} carreras"
+  },
+  "gainedAndLostIratingGraph": {
+    "gainedLabel": "ganado",
+    "lostLabel": "perdido"
+  },
+  "goodAndBadStats": {
+    "bestCar": "mejor coche",
+    "bestQualy": "mejor clasificación",
+    "bestResult": "mejor resultado",
+    "bestTrack": "mejor pista",
+    "leastIncidents": "menos inc.",
+    "mostIncidents": "más inc.",
+    "mostPositionsGained": "más pos. ganadas",
+    "mostPositionsLost": "más pos. perdidas",
+    "worstCar": "peor coche",
+    "worstQualy": "peor clasificación",
+    "worstResult": "peor resultado",
+    "worstTrack": "peor pista"
+  },
+  "iratingChartGraphTitle": "iRating",
+  "raceStats": {
+    "averageFinish": "fin. medio",
+    "averageStart": "salida media",
+    "poles": "poles",
+    "races": "carreras",
+    "top5": "top 5",
+    "win": "victoria",
+    "winPercent": "% victorias",
+    "wins": "victorias"
+  },
+  "weeklyIratingChangesGraphTitle": "cambios semanales de iRating"
+}

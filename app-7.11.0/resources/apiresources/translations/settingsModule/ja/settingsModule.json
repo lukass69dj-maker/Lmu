@@ -1,0 +1,397 @@
+{
+  "appSettingsPage": {
+    "enableHardwareAcceleration": "ハードウェアアクセラレーションを有効",
+    "enableHardwareAccelerationTooltip": "オーバーレイが透過されなければ（すべてのオーバーレイで背景が真っ黒）ハードウェアアクセラレーションをオフにしてください。",
+    "notifications": {
+      "resetCache": {
+        "content": "アプリのキャッシュがクリアされました。Racelabを再起動してください。",
+        "title": "設定"
+      }
+    },
+    "startMinimized": "最小化で起動する",
+    "startWithWindows": "OS起動時に起動する"
+  },
+  "connectionSettingsPage": {
+    "info1": "これはシミュレーターとの接続ポートです。",
+    "info2": "ほとんどのシミュレーターはRacelabが接続できるポートを指定しています。この数字はアプリケーションとシミュレーターが接続できるように指定しなければなりません。",
+    "info3": "この数値はシミュレーター内のメニューかPC内の指定のファイル位置にあります。",
+    "info4": "もし、この数値がわからなければ、「シミュレーターの数値を確認する」のサポートページをご確認ください。",
+    "linkLabel": "リンク",
+    "notifications": {
+      "simCommandPassChanged": {
+        "content": "パスワードキーコマンドが変更されました。Racelabを再起動してください。",
+        "title": "設定"
+      },
+      "simConnPassChanged": {
+        "content": "接続パスワードが変更されました。Racelabを再起動してください。",
+        "title": "設定"
+      },
+      "simPortChanged": {
+        "content": "接続ポート設定が変更されました。Racelabを再起動してください。",
+        "title": "設定"
+      }
+    }
+  },
+  "keyAndButtonBindingsPage": {
+    "buttonBindings": {
+      "lockUnlockOverlays": "オーバーレイのロック/アンロック",
+      "openCloseNamedOverlay": "開く/閉じる {{name}} オーバーレイ",
+      "showHideOverlaysAndLayouts": "オーバーレイとレイアウトの表示/非表示",
+      "toggleVr": "VR トグル",
+      "cycledeltabarcomparisonmode": "サイクルデルタバー比較モード",
+      "recenterVr": "VR 再センタリング",
+      "toggleVrDescription": "VRモードのオン/オフ",
+      "recenterVrDescription": "HMD位置を再センタリング",
+      "overlaySetCycleNext": "次のオーバーレイセットへ",
+      "overlaySetCycleNextDescription": "オーバーレイセットを順に切り替える",
+      "overlaySetX": "オーバーレイセット {{name}}",
+      "overlaySetXDescription": "オーバーレイセット {{name}} を有効化",
+      "overlaySetCyclePreviousDescription": "オーバーレイセットを逆順に切り替える",
+      "overlaySetCyclePrevious": "前のオーバーレイセットへ",
+      "pressAnyButton": "任意のボタン/キーを押してください… 👀",
+      "chooseButton": "検出されたボタン/キーをクリックして確定：",
+      "bindingExistsToast": {
+        "title": "キーバインド",
+        "content": "このコマンドにはすでにバインドが設定されています"
+      },
+      "assign": "割り当て",
+      "resetGForceMeter": "Gフォースメーターをリセット",
+      "resetGForceMeterDescription": "Gフォースメーターの値をクリアします"
+    },
+    "resetButtonBindingsBtnLabel": "ボタン設定のリセット",
+    "restartNeededAlert": "ショートカットキーを更新するためにRacelabを再起動してください！"
+  },
+  "overlaySettingsPage": {
+    "livePositionsInputTitle": "生順位",
+    "livePositionsOffInformation": "スタート/フィニッシュラインを通過したときのみ、ポジションが変更されます。このオプションは、車の台数が63台である必要はありませんが、強くお勧めします。",
+    "livePositionsOffTitle": "生順位オフ：",
+    "livePositionsOnInformation": "ライブポジションでは、レース中のポジションの変化をすぐに確認することができます。つまり、誰かを追い越したときに、自分のポジションを確認するために待つ必要がありません。この機能を正しく動作させるためには、iracingの車の台数を63台に設定する必要があります。",
+    "livePositionsOnTitle": "ライブ順位オン:",
+    "notifications": {
+      "resetOverlayPositions": {
+        "content": "オーバーレイ位置はデフォルトにリセットされました。",
+        "title": "設定"
+      },
+      "resetOverlaySettings": {
+        "content": "オーバーレイ設定はデフォルトにリセットされました。",
+        "title": "設定"
+      },
+      "resetVrSettings": {
+        "content": "VR構成はデフォルト構成にリセットされました。",
+        "title": "設定"
+      }
+    },
+    "resetOverlayPositionsBtnLabel": "オーバーレイ位置リセット",
+    "resetOverlaySettingsBtnLabel": "オーバーレイ設定リセット",
+    "resetVrSettingsBtnLabel": "VR設定リセット",
+    "telemetryRecordingInputTitle": "テレメトリ記録",
+    "telemetryRecordingOffInformation": "テレメトリーがサーバーに送信されることはなく、セッション中の最速ラップタイムのテレメトリーが表示されることもなく、あなたのフレンドもテレメトリーを見ることができません。",
+    "telemetryRecordingOffTitle": "テレメトリ記録オフ:",
+    "telemetryRecordingOnInformation": "最速ラップのテレメトリーは、当社のサーバーに送信され、必要なときにいつでも読み込むことができ、フレンドと共有することができます（入力テレメトリー比較機能を使用します）。",
+    "telemetryRecordingOnTitle": "テレメトリ記録オン:",
+    "nativeSimRelativesOffTitle": "ネイティブ相対タイミングオフ:",
+    "nativeSimRelativesOnInformation": "Sim の相対計算を使用する場合は、これを使用します (利用可能な場合)",
+    "nativeSimRelativesOnTitle": "ネイティブ相対タイミングがオン:",
+    "nativeSimRelativesTitle": "ネイティブ相対タイミング",
+    "nativeSimRelativesOffInformation": "Racelab の相対時間計算を使用する場合は、これを使用します。一部のシムはテレメトリに相対的なタイミングを持ち、2 台の車が互いにどのくらい離れているかを知ることができますが、そうでないシムもいます。 Racelab には、シムにそのようなメトリックがない場合に備えて、相対タイミング用の独自の実装があります。これに良いオプションも悪いオプションもありませんが、シミュレーションからの相対タイミングと Racelab からの相対タイミングが 100% 一致することは決してないことを知っておくと良いでしょう。これは、Racelab のタイミングが正確ではないためではなく、相対的なタイミング自体の性質によるものです。メートルやキロなどの正確な単位ではありません。これは、多くの変数に基づいて計算され、「相対距離 (秒)」の指標が得られます。",
+    "addOverlay": "オーバーレイを追加"
+  },
+  "streamingPage": {
+    "instruction": {
+      "enableChatRoles": "enable <strong>chat:read</strong>, <strong>chat:edit</strong>",
+      "generateToken": "トークンを生成",
+      "generateTokenBtn": "トークンを生成",
+      "restartRacelab": "Racelab再起動",
+      "setAccessTokenHere": "ここにアクセストークンを入力",
+      "setChannelNameHere": "チャンネル名（すべて小文字）",
+      "title": "アクセストークンの取得方法"
+    },
+    "twitchAccessTokenInput": "Twitchアクセストークン",
+    "twitchChannelNameInput": "Twitchチャンネル名"
+  },
+  "tabs": {
+    "appSettings": "アプリ設定",
+    "friends": "フレンド",
+    "keyAndButtonBindings": "キー&ボタン設定",
+    "streaming": "配信"
+  },
+  "driverTagsPage": {
+    "savedDriversTitle": "保存したドライバー",
+    "recentlySeenDriversTitle": "最近見た",
+    "startTypingToFilter": "フィルタリングするために入力を開始します…",
+    "cannotAddMoreDrivers": "無料メンバーシップ パッケージではドライバーを追加できません",
+    "refreshListButtonLabel": "リストを更新する",
+    "cancelButtonLabel": "キャンセル",
+    "editButtonLabel": "編集",
+    "saveButtonLabel": "保存",
+    "gettingStartedButtonLabel": "保存されたドライバーを使用して始める",
+    "lockedFeatureNotificationText": "無料ユーザーは最大 5 つのドライバーを保存できます。さらに多くのドライバーを保存するには、プロ メンバーになる必要があります。",
+    "youHaventSavedAnyDriversText": "ドライバーが保存されていないようです。",
+    "clickToLearnHowToGetStarted": "この機能の使用を開始する方法については、下のボタンをクリックしてください...",
+    "haventRacedWithAnyoneRecently": "最近は誰ともレースをしていないようですね。",
+    "whenYouJoinAllDriversWillAppear": "セッションに参加すると、すべてのドライバーがこのリストに表示されます。",
+    "addDriverButtonLabel": "ドライバーを追加",
+    "deleteButtonLabel": "消す",
+    "deleteNoteWarningMessage": "このメモを削除してもよろしいですか?一度削除すると元に戻すことはできません",
+    "deleteDriverWarningMessage": "このドライバーを削除してもよろしいですか?一度削除すると元に戻すことはできません",
+    "notesSectionLabel": "記録"
+  },
+  "vrSettingsPage": {
+    "settings": "設定",
+    "reset": "VR設定をリセット",
+    "resetAll": "すべてリセット",
+    "title": "VR設定",
+    "download": "ダウンロード",
+    "subText": "VRヘッドセットに表示するオーバーレイを設定してください。",
+    "notInstalled": "<strong>RacelabVR</strong>がインストールされていません。VR機能を使用するには別途インストールが必要です。",
+    "overlaysX": "オーバーレイ {{name}}",
+    "overlays": "オーバーレイ",
+    "setX": "セット {{name}}",
+    "tab": {
+      "advancedSettings": "詳細設定",
+      "keyBindings": "キーバインド"
+    },
+    "createNewSet": "新しいセットを作成",
+    "selectOverlay": "オーバーレイを選択",
+    "duplicateSet": "セットを複製",
+    "advancedSettings": {
+      "welcomeOverlayTitle": "ウェルカムオーバーレイを表示",
+      "welcomeOverlayDescription": "VR起動時にウェルカムオーバーレイを表示します。数秒後に自動的にフェードアウトします。初回起動時にRaceLabVRが動作していることを確認するのに役立ちます。",
+      "performanceAndScaling": "パフォーマンスとスケーリング",
+      "fpsLimit": "FPS制限",
+      "worldLockedPositionsTitle": "ワールドロック位置を使用（OpenXR）",
+      "worldLockedPositionsDescription": "このプロパティはデフォルトでオンです。オフにすることでVarjo Base v4.4以降のバグ（ワールドロックオーバーレイが誤った位置に表示される問題）の回避策として機能します。\n\nオフに設定すると、OpenXR APIレイヤーがワールド相対位置をフレームごとに頭部相対位置に変換し、ヘッドロックオーバーレイとして送信します。",
+      "fpsLimitDescription": "オーバーレイのレンダリングFPSを制限します。ゲームのFPSには影響しません。",
+      "mouse": "マウス",
+      "resolutionScale": "解像度スケール",
+      "resolutionScaleDescription": "オーバーレイ解像度のスケーリング係数を調整します。1は変更なし。値を上げると幅と高さの両方がスケールされ、VRAMの使用量が大幅に増加します。1以上への変更は主にVarjoヘッドセットユーザー向けです。",
+      "invertYAxis": "Y軸を反転",
+      "positionSensitivity": "位置感度",
+      "enableOpenXRDescription": "OpenXRサポートを有効にする",
+      "invertYAxisDescription": "マウスコントロール（オーバーレイ配置）のY軸を反転する",
+      "positionSensitivityDescription": "オーバーレイ配置のためのマウス感度",
+      "rotationSensitivity": "回転感度",
+      "rotationSensitivityDescription": "オーバーレイ回転のためのマウス感度",
+      "mouseWheelDelta": "マウスホイール感度",
+      "mouseWheelDeltaDescription": "マウスホイール入力の感度（透明度調整）",
+      "enableOpenXR": "OpenXRを有効にする"
+    },
+    "typeToFilter": "絞り込みを入力…",
+    "disable": "無効化",
+    "delete": "削除",
+    "enable": "有効化",
+    "gazeBasedTransparency": "視線ベースの透明度",
+    "edit": "編集",
+    "gazeBasedTransparencySettings": {
+      "start": "開始",
+      "end": "終了",
+      "title": "開始/終了距離 [m]",
+      "minimumOpacity": "最低不透明度",
+      "description": "視線から離れるほどオーバーレイが透明になります。透明化の開始距離と終了距離を設定してください。透明度は開始点から終了点の間で補間されます。",
+      "minimumOpacityDescription": "距離によって完全にフェードしたときのオーバーレイの透明度。0=完全に透明（非表示）。"
+    },
+    "emptyDescription": "オーバーレイがまだ追加されていません。",
+    "addSample": "サンプルを追加",
+    "empty": "空",
+    "overlaySetActive": "このセットは<strong>アクティブ</strong>です",
+    "overlaySetsDescription": "複数のオーバーレイセットを作成し、レース中でも簡単に切り替えられます。ここで有効化するか、<strong className=\"text-white/80\">キーバインド</strong>を使用してください。",
+    "activate": "有効化",
+    "disabled": "無効",
+    "overlaySets": "オーバーレイセット",
+    "autoStartVr": {
+      "title": "VR自動起動",
+      "description": "Racelab起動時にVRアプリケーションを自動的に起動します。これにより、VRボタンを手動で押さなくても、設定済みのオーバーレイがVRヘッドセット内に自動的に表示されます。"
+    },
+    "addOverlay": "オーバーレイを追加",
+    "gettingStartedBtnLabel": "VRを使い始める"
+  },
+  "keyBindingsSettingsPage": {
+    "initializingDevices": "デバイスを初期化中…",
+    "tabs": {
+      "overlayToggles": "オーバーレイトグル",
+      "misc": "その他",
+      "vr": "VR"
+    },
+    "title": "キーバインド",
+    "bindings": "バインド",
+    "subtitle": "ホイール、ボタンボックス、キーボード、その他の入力デバイスに重要な機能を割り当てます。",
+    "stoppedDescription": "外部キーバインドコンポーネントが停止しました。再起動するまでバインドは機能しません。",
+    "resetAll": "すべてリセット",
+    "stoppedTitle": "警告：",
+    "devices": "デバイス",
+    "noInputDevicesFound": "入力デバイスが見つかりません。キーボードバインドのみ利用できます。",
+    "noDevices": "デバイスなし",
+    "searchPlaceholder": "検索…",
+    "restart": "再起動"
+  },
+  "raceevents": {
+    "title": "レースイベント",
+    "enable": {
+      "title": "レースイベントを有効にする",
+      "text": "レースイベント機能のオン/オフを切り替えます。無効にするとウィンドウが非表示になり、すべてのバックグラウンド処理が停止します。"
+    },
+    "subText": "基本設定を行う",
+    "position": "位置",
+    "gettingStartedBtnLabel": "使い始める",
+    "autoOpen": {
+      "text": "観戦中はレースイベントウィンドウを開き、走行中は閉じます。",
+      "title": "自動開閉"
+    },
+    "welcomeDialog": {
+      "title": "ウェルカムダイアログを表示",
+      "text": "次回レースイベントウィンドウを開いたときにウェルカムダイアログを再表示します。"
+    },
+    "size": "サイズ",
+    "windowPosition": {
+      "title": "ウィンドウ位置"
+    },
+    "resetPosition": "リセット"
+  },
+  "gamebox": {
+    "folderDoesNotExist": "フォルダーが存在しません",
+    "couldNotFindGameFolder": "ゲームフォルダーが見つかりませんでした",
+    "error": "エラー",
+    "gameNotDetected": "ゲームが検出されませんでした",
+    "setupComplete": "セットアップ完了",
+    "instructions": "説明",
+    "setupIncomplete": "セットアップ未完了",
+    "gameRequiresManualSetup": "手動セットアップが必要です"
+  },
+  "gameSetupSettingsPage": {
+    "help": "ヘルプ",
+    "title": "ゲームセットアップ",
+    "subText": "Racelabがデータを受信してオーバーレイを表示できるようゲームを設定します"
+  },
+  "configureButton": {
+    "documentation": "ドキュメント",
+    "openFolder": "フォルダーを開く",
+    "recheck": "設定を再確認",
+    "configure": "設定する"
+  },
+  "checkTag": {
+    "tooltip": "手動ステップです。Racelabはこのステップの状態を自動検出できません。詳細はこのタグをクリックしてください。完了後は無視して構いません。"
+  },
+  "toolsManagerSettingsPage": {
+    "title": "ツールマネージャー",
+    "subText": "サードパーティ製ツールの起動と停止をRaceLabに任せて、手間を省きましょう。",
+    "readGuide": "ガイドを読む",
+    "quickAdd": {
+      "label": "検出されたツール - クイック追加"
+    },
+    "apps": {
+      "label": "アプリ ({{count}})",
+      "description": "このリスト内のアプリは、設定したスケジュールに従ってRaceLabが起動・停止します。",
+      "addBtn": "追加",
+      "emptyTitle": "アプリはまだ設定されていません",
+      "emptyDescription": "「追加」をクリックして手動で追加するか、ツールが検出されていれば上のクイック追加をご利用ください。",
+      "freeLimitNotice": "{{count}} / {{limit}}（Freeプラン）",
+      "freeLimitTooltip": "Freeユーザーは最大{{limit}}個のアプリを設定できます。Proにアップグレードすると無制限になります。",
+      "upgradeForUnlimited": "アップグレードして無制限に"
+    },
+    "closeWhileDriving": {
+      "label": "走行中に閉じる ({{count}})",
+      "description": "このリスト内のアプリは、いずれかのシムが起動したときに自動的に閉じられます。",
+      "addBtn": "追加",
+      "emptyTitle": "走行中に閉じるアプリはまだ設定されていません",
+      "emptyDescription": "シムの起動中に動作させたくないアプリに便利です。"
+    },
+    "card": {
+      "statusRunning": "実行中",
+      "statusStopped": "停止済み",
+      "statusNotRunning": "未実行",
+      "triggerLabel": "トリガー",
+      "triggerCloseOnSim": "シム起動時に閉じる",
+      "startLabel": "起動",
+      "stopLabel": "停止",
+      "simsLabel": "シム",
+      "instancesCount": "{{count}}個のインスタンス",
+      "actionStart": "起動",
+      "actionStop": "停止",
+      "actionCloseNow": "今すぐ閉じる",
+      "actionNotRunning": "未実行",
+      "actionEdit": "編集",
+      "actionDelete": "削除",
+      "actionDrag": "ドラッグして並べ替え",
+      "delayBefore": "起動前",
+      "delayAfter": "起動後",
+      "delayTooltip": "このアプリに設定された自動起動の待機時間"
+    },
+    "editDialog": {
+      "addTitle": "アプリを追加",
+      "editTitle": "アプリを編集",
+      "tabGeneral": "一般",
+      "tabAdvanced": "詳細",
+      "name": "名前",
+      "namePlaceholder": "ツール名",
+      "enabled": "有効",
+      "executablePath": "実行ファイルのパス",
+      "executablePathPlaceholder": "実行ファイルへのパス",
+      "btnBrowse": "参照",
+      "btnFromRunning": "実行中から...",
+      "autoStart": "自動起動",
+      "autoStop": "自動停止",
+      "simFilter": "シムフィルター（空欄=すべてのシム）",
+      "cancel": "キャンセル",
+      "save": "保存",
+      "arguments": "引数",
+      "argumentsPlaceholder": "コマンドライン引数（任意）",
+      "workingDirectory": "作業ディレクトリ",
+      "workingDirectoryPlaceholder": "空欄の場合は実行ファイルのディレクトリを使用",
+      "terminationMode": "終了モード",
+      "terminationModeHelp": "ツールを正常にシャットダウンできるため、グレースフルが推奨されます。ツールが応答しない場合は、強制または名前で強制が役立ちます。",
+      "sendCloseTwice": "クローズ信号を2回送信",
+      "sendCloseTwiceHelp": "一部のツールは最初のクローズ信号でトレイに最小化します。これを有効にすると、遅延後に2回目のクローズ信号を送ります。",
+      "secondCloseDelay": "2回目のクローズまでの遅延（秒）",
+      "autoMinimize": "ウィンドウを自動最小化",
+      "autoMinimizeHelp": "ツールのウィンドウが開いた後、自動的に最小化します。",
+      "autoMinimizeDelay": "最小化までの遅延（秒）",
+      "stopFlash": "タスクバーの点滅を停止",
+      "stopFlashHelp": "最小化後にタスクバーの点滅をクリアします。",
+      "stopFlashDelay": "点滅停止までの遅延（秒）",
+      "preStartDelay": "起動前の待機時間 (ms)",
+      "preStartDelayHelp": "アプリを起動する前にこの時間だけ待機します。先に起動しておく必要があるものに依存する場合に便利です。",
+      "postStartDelay": "起動後の待機時間 (ms)",
+      "postStartDelayHelp": "アプリを起動した後、次のアプリを起動するまでこの時間だけ待機します。初期化に少し時間がかかるツールに便利です。",
+      "protectedError": "RaceLab自身を管理することはできません - 別のアプリケーションを選択してください。"
+    },
+    "closeDialog": {
+      "addTitle": "走行中に閉じるアプリを追加",
+      "editTitle": "走行中に閉じるアプリを編集",
+      "description": "このアプリケーションは、いずれかのシムが起動したときに自動的に閉じられます。",
+      "namePlaceholder": "アプリ名",
+      "appToClose": "閉じるアプリケーション",
+      "appToClosePlaceholder": "実行ファイルへのパス、またはMyApp.exeのような名前",
+      "appToCloseHelp": "イメージ名で照合します。フルパスは必須ではありません。",
+      "terminationModeHelp": "グレースフルが推奨されます。アプリケーションが応答しない場合は、強制または名前で強制をご利用ください。",
+      "protectedError": "RaceLab自身を閉じることはできません - 別のアプリケーションを選択してください。"
+    },
+    "startupMode": {
+      "manual": "手動",
+      "withRacelab": "RaceLabと同時",
+      "withSim": "シムと同時"
+    },
+    "shutdownMode": {
+      "manual": "手動（起動したまま）",
+      "withRacelab": "RaceLabと同時",
+      "withSim": "シムと同時"
+    },
+    "terminationMode": {
+      "graceful": "グレースフル（プロセスにシグナル送信）",
+      "forceTree": "強制",
+      "forceByName": "名前で強制"
+    },
+    "picker": {
+      "title": "実行中のプロセスを選択",
+      "searchPlaceholder": "名前またはパスで検索...",
+      "loading": "プロセスを読み込み中...",
+      "loadError": "プロセスの取得に失敗しました: {{error}}",
+      "noMatches": "一致するプロセスがありません。",
+      "instancesCount": "{{count}}個のインスタンス",
+      "pidLabel": "pid {{pid}}",
+      "pathNotAccessible": "パスにアクセスできません（システムプロセス）",
+      "showSystemProcesses": "システムプロセスを表示（パスなし）",
+      "filteredCount": "{{total}}件中{{filtered}}件",
+      "cancel": "キャンセル"
+    }
+  }
+}

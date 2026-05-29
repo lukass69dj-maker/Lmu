@@ -1,0 +1,32 @@
+{
+  "main": {
+    "pageTitle": "lahjoita Racelabin jäsenyys",
+    "sectionchoosegift": "Valitse lahja",
+    "paymentinfo": {
+      "title": "Tärkeää tietoa",
+      "content": "Kaikki Racelabin lahjoitukset ovat kertamaksuja - sinulta veloitetaan vain kerran, ei toistuvia maksuja."
+    },
+    "sectionchooseuser": "Valitse käyttäjä",
+    "period": {
+      "xyear": "[num] vuotta",
+      "xmonths": "[num] kuukautta",
+      "xlifetime": "elinikäinen"
+    },
+    "infotext": "Voit lahjoittaa Racelab-jäsenyyden kenelle tahansa Racelab-käyttäjälle. Tekemällä kertamaksun voit lahjoittaa joko 3 kuukautta, 6 kuukautta tai koko vuoden. Informoimme ystävääsi lahjastasi isolla ilmoituksella hänen ruudullaan."
+  },
+  "result": {
+    "cancelled": {
+      "message": "O-ou, näyttää siltä että lahjoitussuunnitelmasi löi jarrua!",
+      "submessage": "Jos sinulla on kysyttävää, lähetä sähköposti meille support@racelab.app, tai etsi meidät Discordissa saadaksesi suuntaa!"
+    },
+    "success": {
+      "submessage": "Tiedotamme heitä, ja lisäämme lahjan heidän jäsenyydelleen heti. Kiitoksia Racelab Pron lahjoittamisesta!",
+      "message": "Olet lahjoittanut [packageName] Racelab-jäsenyyden käyttäjälle [giftedUser]"
+    }
+  },
+  "giftnotification": {
+    "messsage": "Sinulle on lahjoitettu [giftedPackage] Racelabin Pro-jäsenyyttä [gifterUserName] toimesta",
+    "closeButtonLabel": "Hyväksy ja sulje",
+    "submesssage": "Ystäväsi <span>[gifterUserName]</span> on lahjoittanut sinulle [giftedPackage] Racelabin jäsenyyttä. <br /> Olemme aktivoineet PRO-jäsenyyden tunnuksellesi tästä hetkestä alkaen!<br /> Voit tarkastella jäsenyystietojasi jäsenyyden sivulta."
+  }
+}

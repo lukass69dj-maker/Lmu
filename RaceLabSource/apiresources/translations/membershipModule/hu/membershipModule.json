@@ -1,0 +1,8 @@
+{
+  "manageMembership": {
+    "currentPlan": "{{name}} előfizetés aktív",
+    "currentPlanExpires": "Jelenlegi előfizetésed lejárati dátuma: {{date}}",
+    "currentPlanRenews": "Jelenlegi előfizetésed megújul: {{date}}",
+    "manageMembershipBtnLabel": "Előfizetés kezelése"
+  }
+}

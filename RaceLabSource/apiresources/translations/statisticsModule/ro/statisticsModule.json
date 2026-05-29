@@ -1,0 +1,35 @@
+{
+  "calendar": {
+    "toolip": "{{date}} - {{raceCount}} curse"
+  },
+  "gainedAndLostIratingGraph": {
+    "gainedLabel": "primit",
+    "lostLabel": "pierdut"
+  },
+  "goodAndBadStats": {
+    "bestCar": "mașina best",
+    "bestQualy": "calif. best",
+    "bestResult": "rezultat best",
+    "bestTrack": "curcuit best",
+    "leastIncidents": "inc. minim",
+    "mostIncidents": "inc. maxim",
+    "mostPositionsGained": "max. poz. câștigate",
+    "mostPositionsLost": "max. poz. pierdute",
+    "worstCar": "mașină slabă",
+    "worstQualy": "calif. slab",
+    "worstResult": "rez. slab",
+    "worstTrack": "circuit slab"
+  },
+  "iratingChartGraphTitle": "iRating",
+  "raceStats": {
+    "averageFinish": "med. finish",
+    "averageStart": "med. start",
+    "poles": "pole-uri",
+    "races": "curse",
+    "top5": "top 5",
+    "win": "win",
+    "winPercent": "win %",
+    "wins": "win-uri"
+  },
+  "weeklyIratingChangesGraphTitle": "schimbări săptămânale iRating"
+}

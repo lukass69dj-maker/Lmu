@@ -1,0 +1,248 @@
+{
+  "discordBtnLabel": "discord server",
+  "helpOnDiscord": "Vi vil hjælpe dig på vores discord server:",
+  "moduleInformation": "Har du brug for ekstra hjælp, måske nogle forslag?",
+  "topics": {
+    "FIRST_STEPS": {
+      "accContent": [
+        "Hvad skal jeg ændre i ACC for at gøre appen fuldt ud kompatibel?",
+        "Følgende indstillinger er afgørende for at få appen til at fungere uden problemer.",
+        "ACC-spil til at køre i vinduestilstand (fuldskærm). Følg følgende trin:",
+        "Start ACC-spil",
+        "Vælg <strong>options</strong>",
+        "Vælg <strong>video</strong>",
+        "Indstil FULDSKÆRM til <strong>DEAKTIVERET</strong>",
+        "Og til sidst skal du tænde for dine telemetridata:",
+        "Åbn din filstifinder",
+        "Naviger til følgende sti:",
+        "Åbn filen og skift dens indhold til følgende:",
+        "Hvis du havde ACC kørende, bedes du afslutte spillet og også genstarte racelab"
+      ],
+      "f1Content": [
+        "Hvad skal jeg ændre i F1 for at gøre appen fuldt ud kompatibel?",
+        "Følgende indstillinger er afgørende for at få appen til at fungere uden problemer.",
+        "F1-spil til at køre i vinduestilstand (fuldskærm). Følg følgende trin:",
+        "Start F1-spil",
+        "Vælg <strong>Game options</strong>",
+        "Vælg <strong>Settings</strong>",
+        "Vælg <strong>Graphics Settings</strong>",
+        "Vælg <strong>Video Mode</strong>",
+        "Sæt <strong>Display Mode</strong> til <strong>Windowed(fullscreen)</strong>",
+        "Og til sidst skal du tænde for dine telemetridata:",
+        "Start F1-spil",
+        "Vælg <strong>Game options</strong>",
+        "Vælg <strong>Settings</strong>",
+        "Vælg <strong>Telemetry Settings</strong>",
+        "Sæt <strong>UDP Format</strong> til den seneste UDP-version. Hvis du spiller med F1 2023, så indstil UDP-versionen til <strong>2022</strong> eller <strong>2023</strong>",
+        "Sæt <strong>UDP Rate</strong> til <strong>60Hz</strong>"
+      ],
+      "iRacingContent": [
+        "Hvad skal jeg ændre i iRacing for at gøre appen fuldt ud kompatibel?",
+        "Følgende indstillinger er afgørende for at få appen til at fungere uden problemer.",
+        "Indstil iRacing vindues- og kantløs tilstand. Du kan finde det i spillet under fanen <strong>grafik</strong>. Fjern markeringen i felterne <strong>Fuld skærm</strong> og <strong>Ramme</strong>. (visuelt vil der ikke være nogen forskel. Windowed kantløs tilstand ser nøjagtigt ud som fuldskærmstilstand. Sørg for at genstarte iRacing efter denne ændring.)",
+        "Indstil <strong>Max Cars</strong> til <strong>63</strong> (dette vil ikke forårsage nogen ydelsespåvirkning, denne indstilling er udelukkende for, hvor mange kørere du får data om fra iRacing)",
+        "Hvis du oplever problemer med standings og kørerpositioner, så sørg for at indstille din netværksbåndbredde i dine iRacing-kontoindstillinger. Du finder det på iRacings hjemmeside under <i>account</i>-siden. Sæt <i>Connection Type</i> til 1Mbit/sec."
+      ],
+      "title": "Første skridt",
+      "rfactor2Content": [
+        "Hvad skal jeg ændre i Rfactor2 for at gøre appen fuldt ud kompatibel?",
+        "Følgende indstillinger er afgørende for at få appen til at fungere uden problemer.",
+        "Download dll-filen:",
+        "Kopier filen til din steam-mappe til følgende sti:",
+        "Start Rfactor2-spil",
+        "Klik på indstillingsikonet",
+        "Sørg for, at du er på fanen GAMEPLAY",
+        "I sektionen PLUGINS skal du slå <strong>rFactor2SharedMemoryMapPlugin.dll</strong> til 'on'",
+        "Naviger til afsnittet GRAFIK",
+        "I DISPLAY-sektionen skal du vælge <strong>uden kant</strong> for videotilstand",
+        "Genstart Rfactor2"
+      ],
+      "assettocorsa": {
+        "step2": {
+          "content2": "Klik på indstillinger i menuen:",
+          "content5": "Genstart Assetto Corsa spillet",
+          "titl": "Indstilling i spillet: Aktiver plugin",
+          "content": "Åbn Assetto Corsa-spillet og klik på 'Main Menu':",
+          "content3": "Klik på den generelle undermenu:",
+          "content4": "Aktiver RacelabLib-plugin:"
+        },
+        "title": "Hvad skal jeg gøre for at konfigurere Racelab med Assetto Corsa?",
+        "step1": {
+          "title": "Installation af Racelab Library Plugin",
+          "content": "Download AC plugin her:",
+          "content2": "Udpak og kopier den til følgende mappe på din computer:"
+        }
+      },
+      "lmu": {
+        "title": "Hvad skal jeg ændre i Le Mans Ultimate-spillet for at gøre appen fuldt ud kompatibel?",
+        "copyToSteamFolder": "Kopier filen til din steam-mappe til følgende sti:",
+        "subtitle": "Følgende indstillinger er vigtige for at få appen til at fungere uden problemer.",
+        "findAndEdit": "Find og åbn følgende fil til redigering:",
+        "saveAndStartGame": "Sørg for, at filen er gemt, og start derefter spillet.",
+        "downloadDll": "Download dll filen:",
+        "addRacelabPlugin": "Tilføj racelab-plugin'et til filen på følgende måde:",
+        "restartGame": "genstart spil",
+        "goToGraphicsMenu": "klik på grafikmenuen",
+        "clickOnSettingsMenu": "klik på indstillingsikonet",
+        "windowModeToBorderless": "indstil vinduestilstand til kantløs",
+        "verticalSyncToVideo": "sæt vertikalsynkronisering til video",
+        "downloadCustomPluginConfig": "(valgfrit) Hvis du ikke har denne fil, kan du downloade den fra følgende link:",
+        "removeRfactor2PluginOption1": "Hvis den ikke er der, er der ingen grund til at gøre noget",
+        "removeRfactor2PluginOption2": "Hvis den er til stede, skal du deaktivere den ved at indstille Aktiver = 0 eller fjerne den helt.",
+        "removeRfactor2Plugin": "Vigtigt! Tjek om 'rFactor2SharedMemoryMapPlugin64' er angivet i din konfigurationsfil."
+      },
+      "ams2Content": [
+        "Hvad skal jeg ændre i AMS2 for at gøre appen fuldt ud kompatibel?",
+        "Indstil kantløs tilstand i de grafiske indstillinger",
+        "Klik på menuen 'Indstillinger'",
+        "Klik på \"Grafik og ydeevne\"",
+        "Indstil 'Window Mode' til 'Borderless'",
+        "Indstil indstillingerne for UPD og Shared Memory til følgende",
+        "Klik på menuen 'Indstillinger'",
+        "Klik på 'System' mulighed",
+        "Indstil 'Brugt delt hukommelse' til 'Project CARS 2'",
+        "Indstil 'UDP-frekvens' til 'Fra'",
+        "Indstil 'UDP Protocol Version' til 'Project CARS 2'"
+      ]
+    },
+    "HOW_MUCH_RESOURCES_WE_USE": {
+      "contents": [
+        "Hvor mange ressourcer/CPU bruger denne applikation?",
+        "Applikationen bygges med fokus på at være effektiv for din CPU, hukommelse og GPU.",
+        "Vi ved alle, hvor tungt iRacing allerede er, og det er vigtigt at have en overlay-applikation, der bruger de mindst mulige ressourcer",
+        "I øjeblikket bruger applikationen ikke mere end 1-5 % CPU på en gennemsnitlig CPU (i5-i7)",
+        "Præcis måling blev foretaget på en AMD 3950 CPU",
+        "<strong>Kører 3 overlays</strong> (Stillinger, Relative Positioner, Avanceret Panel) <strong>bruger 1.5% af CPU</strong> i øjeblikket."
+      ],
+      "title": "Hvor mange ressourcer/CPU bruger denne applikation?"
+    },
+    "HOW_TO_CONFIGURE": {
+      "contents": [
+        "Hvordan konfigurerer jeg overlays?",
+        "Hver overlay kan tilpasses. Det betyder, at du kan ændre, hvilke oplysninger der er synlige på overlays.",
+        "Hver overlay vil vise en forhåndsvisning øverst på siden for at give dig den bedste idé om, hvordan dine ændringer påvirkede overlayet. Det fremhævede område er det sted, hvor forhåndsvisningen er placeret på siden:",
+        "Hvert overlay har et tilpasseligt panel, hvor du kan ændre overlayets opførsel. Tilpasningspanelet er placeret nederst på overlaysiden. <br /> Lad os tage et eksempel med <strong>Relative Positioner</strong>. Det fremhævede område er, hvor du kan anvende dine ændringer på overlayet:",
+        "Konfigurationen er normalt adskilt til mange faner for at gøre det nemmere at finde det, du leder efter.",
+        "Hver gang du ændrer en konfiguration, vil den med det samme blive anvendt på alle de overlays, du har åbne i øjeblikket. Det betyder, at du ikke behøver at lukke og genåbne dine overlays, du kan ændre dem med det samme."
+      ],
+      "title": "Hvordan kan jeg konfigurere overlays?"
+    },
+    "HOW_TO_REPORT_BUG": {
+      "contents": [
+        "Hvordan kan jeg rapportere en fejl?",
+        "Gå til vores discord-server:",
+        "racelab discord server",
+        "Find <strong>#report-bug</strong>-kanalen og send os blot dine resultater. Prøv at være specifik."
+      ],
+      "title": "Hvordan kan jeg rapportere en fejl?"
+    },
+    "HOW_TO_SEND_SUGGESTIONS": {
+      "contents": [
+        "Hvordan kan jeg sende mine ideer/forslag?",
+        "Den nemmeste måde er at bruge vores discord-server:",
+        "racelab discord server",
+        "Find <strong>#suggestions</strong>-kanalen, og send din idé/dit forslag.",
+        "Vi tror på fællesskabets kraft. Del venligst dine ideer for at forbedre den applikation, vi vil elske at bruge."
+      ],
+      "title": "Hvordan kan jeg sende mine ideer/forslag?"
+    },
+    "HOW_TO_UPDATE_THE_APP": {
+      "contents": [
+        "Hvordan opdaterer jeg RacelabApps?",
+        "Der er grundlæggende to måder at opdatere applikationen på. Automatisk eller manuelt.",
+        "<i>Automatiske opdateringer:</i> Når en ny version er tilgængelig, vil applikationen downloade den i baggrunden. Når opdateringen er klar, vil du se en meddelelseslinje øverst på applikationen, der fortæller dig, at der er en tilgængelig opdatering. Når du klikker på download-knappen i meddelelseslinjen, begynder applikationen at opdatere sig selv.",
+        "<i>Manuelle opdateringer:</i> Brug RaceLab-websiden og klik på download-knappen:",
+        "link"
+      ],
+      "title": "Hvordan kan jeg opdatere appen?"
+    },
+    "HOW_TO_USE_OVERLAYS": {
+      "hotToUseOverlayAsStreamer": [
+        "Hvordan bruger jeg overlays som en streamer?",
+        "Klik på menuen <strong>Overlay</strong>",
+        "Vælg et overlay (eks.: <strong>Relatives</strong>)",
+        "Kopier browser-url'en vist på overlaysiden. I vores eksempel er det følgende:",
+        "Hvis du bruger en dual-streaming-opsætning, kan du blot ændre <strong>localhost</strong>-delen til din pc's ip-adresse. For eksempel, hvis din ikke-streaming-pc's ip-adresse er <strong>192.168.1.15</strong>, betyder det, at du bliver nødt til at indlæse overlayet i din streaming-pc med følgende url:",
+        "Hvis du bruger OBS eller lignende streamingapplikation, kan du blot tilføje en ny browserkilde og indsætte den tidligere kopierede browser-url i den",
+        "Start dit spil (deltag til en session)",
+        "Så snart spillet indlæses, vises overlayet på skærmen."
+      ],
+      "howToUseLayouts": [
+        "Hvordan bruger jeg <strong>layouts</strong>?",
+        "Layouts er en fantastisk måde at organisere dine overlays på og bruge et sæt overlays, når du kører racerløb i forskellige sessioner. Layouts giver dig dynamikken til at definere, hvilket overlay der skal vises i forskellige sessioner. De følgende trin er kun en kort introduktion. Layouts er komplekse og funktionsrige, vi foreslår, at du selv udforsker funktionen og/eller ser videoen om layout og hvordan du bruger dem.",
+        "link til video",
+        "Klik på menuen <strong>Layouts</strong>",
+        "Opret eller åbn et layout fra layoutlisten",
+        "Indstil på hvilket skærmlayout der skal vises",
+        "Indstil opløsningen på den skærm",
+        "Tilføj og flyt overlays i layouteditoren fra listen over overlays.",
+        "Klik på knappen 'open layout' for at åbne det gennemsigtige layoutvindue",
+        "Start dit spil (deltag til en session)",
+        "Så snart spillet indlæses, vises layoutet på skærmen. Layouts er ikke flytbare, de er altid i låst tilstand."
+      ],
+      "howToUseOverlays": [
+        "Hvordan bruger jeg overlays",
+        "Der er to måder at bruge overlays på. Brug af <strong>enkeltstående</strong> overlays individuelt eller ved at bruge funktionen <strong>layout</strong>."
+      ],
+      "howToUseStandaloneOverlays": [
+        "Hvordan bruger jeg <strong>enkeltstående</strong> overlays?",
+        "Klik på menuen <strong>Overlay</strong>",
+        "Vælg et overlay (eks.: <strong>Relative Positions</strong>)",
+        "Klik på knappen Åbn overlay for at åbne det gennemsigtige vindue med overlayet kørende indeni",
+        "Start dit spil (deltag til en session)",
+        "Så snart spillet indlæses, vises overlayet på skærmen. Du kan klikke på overlayet og trække dem med musen for at placere den til din foretrukne position",
+        "Lås overlayets position med knappen (lås/lås op)."
+      ],
+      "title": "Hvordan bruger man overlays?"
+    },
+    "HOW_TO_USE_VR_INTEGRATION": {
+      "credits": ["Fuld kredit for den native VR-applikation går til:"],
+      "editMode": [
+        "Redigeringstilstand",
+        "Flyt til venstre - højre - op - ned",
+        "Klik og hold venstre museknap nede for at oversætte vinduet til venstre til højre op og ned på iRacing HUD-planet, når du holder venstre knap nede, klik på Midterste ( musehjul ) knap for at nulstille din oversættelse og dybdeændringer.",
+        "Klik på den midterste ( musehjul ) knap for at nulstille din oversættelse og dybdeændringer.",
+        "Gå tættere på - længere",
+        "Mens du holder venstre knap nede i oversættelsestilstand, hold den højre knap nede, grænsen ændres til ORANGE, du vil være i stand til at redigere dybden af overlayet i iRacing.",
+        "Bevæg derefter musen op og ned for at flytte overlayet frem og tilbage.",
+        "For at nulstille, i oversættelsestilstand, skal du holde venstre klik og klikke på den midterste knap, det nulstiller oversættelsen og dybden.",
+        "Rotation",
+        "Rediger rotationstilstand For at gå ind i Rediger rotationstilstand skal du holde musens midterknap nede, rammen ændres til PINK.",
+        "Mens du holder den midterste knap nede, flytter du musen for at ændre krøjningen og stigningen på overlay.",
+        "Du kan nulstille din rotation ved at klikke på højre museknap, mens du holder den midterste knap nede."
+      ],
+      "howToUseIt": [
+        "Brugsvejledning",
+        "Aktivering af VR-tilstand",
+        "Først skal du aktivere VR-tilstanden.",
+        "Vr-tilstand er i øjeblikket en global indstilling. Hvilket betyder, at når du tænder det, vil det også være aktivt for de andre overlays. Senere vil vi gøre det meget mere tilpasseligt.",
+        "Første løb",
+        "Efter kørsel og første gang vil overlays vises i midten af visningen.",
+        "Redigeringstilstand",
+        "For at redigere Overlay-vinduerne skal du dobbelt trykke på TAB for at gå ind i redigeringstilstanden.",
+        "Når du går ind i redigeringstilstand for et overlay, vil en gul ramme blive vist rundt om den.",
+        "For at vælge det næste vindue skal du trykke på TAB, appen forlader redigeringstilstand, når du trykker på TAB i det sidste Overlay-vindue."
+      ],
+      "howToUseOverlaysInVr": ["Hvordan bruger jeg overlays i VR?", "Hurtig forklaring med en video:"],
+      "installation": [
+        "Installation",
+        "Der er kun 1 krav:",
+        "Sørg for, at følgende software er installeret på din pc, før du bruger VR-tilstand:"
+      ],
+      "tips": [
+        "Tips",
+        "Kvalitet i VR",
+        "For at få den bedste kvalitet i VR skal du indstille 'font size'-indstillingerne for overlays til det maksimale."
+      ],
+      "title": "Hvordan bruger jeg overlays i VR?"
+    },
+    "WHAT_KEYBOARD_SHORTCUTS_AVAILABLE": {
+      "contents": [
+        "Hvilke tastaturgenveje har appen?",
+        "Du kan finde og ændre genvejene og tastebindingerne på siden med indstillinger for nøgle- og knapbindinger:",
+        "link"
+      ],
+      "title": "Hvilke tastaturgenveje har appen?"
+    }
+  }
+}

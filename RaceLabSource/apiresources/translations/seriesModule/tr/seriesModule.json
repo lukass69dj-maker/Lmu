@@ -1,0 +1,66 @@
+{
+  "friendsLapTimes": {
+    "showBestLaptimesFilter": {
+      "best0": "B0",
+      "best0Tooltip": "Listeye en iyi tur zamanlarını dahil etmeyin",
+      "best1": "B1",
+      "best1Tooltip": "listeye en iyi 1 tur zamanını dahil et",
+      "best3": "B3",
+      "best3Tooltip": "listeye en iyi 3 tur zamanını dahil et",
+      "best5": "B5",
+      "best5Tooltip": "listeye en iyi 5 tur zamanını dahil et"
+    },
+    "tableColumns": {
+      "delta": "Fark",
+      "friendsDelta": "Arkadaşların ile Farkın",
+      "iRating": "iRating",
+      "laptime": "tur zamanı",
+      "name": "İsim"
+    },
+    "title": "Arkadaşlar"
+  },
+  "lapTimeTypes": {
+    "qualiLaptimeAverage": "ortalama sıralama tur zamanı",
+    "qualiLaptimeBest": "en iyi tur zamanı",
+    "raceLaptimeAverage": "ortalama yarış tur zamanı",
+    "raceLaptimeBest": "en iyi yarış tur zamanı"
+  },
+  "paceGraph": {
+    "averagePace": "Ortalama Tempo",
+    "badPace": "Kötü Tempo",
+    "fastPace": "Hızlı Tempo",
+    "noPace": "Tempo yok",
+    "offPace": "Temposuz"
+  },
+  "raceStatsTab": {
+    "mostRacesTable": {
+      "columns": {
+        "races": "Yarışlar"
+      }
+    },
+    "mostWinsTable": {
+      "columns": {
+        "irating": "iRating",
+        "name": "İsim",
+        "wins": "Galibiyetler"
+      }
+    },
+    "overallIncidentsTable": {
+      "columns": {
+        "incidents": "Inc"
+      }
+    },
+    "positionsGainedTable": {
+      "columns": {
+        "gained": "Kazanılan"
+      }
+    },
+    "top5HypeTable": {
+      "columns": {
+        "top5": "İlk5"
+      }
+    }
+  },
+  "thisWeekIsOnlyForPro": "Bu haftanın verileri bir Pro üye seviyesi gerektirir.",
+  "requireProMembership": "pro üyelik gerektirir"
+}

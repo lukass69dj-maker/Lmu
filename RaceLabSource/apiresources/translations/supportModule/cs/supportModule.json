@@ -1,0 +1,248 @@
+{
+  "discordBtnLabel": "discord server",
+  "helpOnDiscord": "Pomůžeme vám na našem discord serveru:",
+  "moduleInformation": "Potřebujete další pomoc, máte nějaké návrhy?",
+  "topics": {
+    "FIRST_STEPS": {
+      "accContent": [
+        "Co musím v ACC změnit, aby byla aplikace plně kompatibilní?",
+        "Následující nastavení jsou zásadní pro bezproblémové fungování aplikace.",
+        "Hra ACC, která se má spustit v režimu zobrazení okna (celá obrazovka). Postupujte podle následujících kroků:",
+        "Spusťte hru ACC",
+        "Vyberte <strong>options</strong>",
+        "Vyberte<strong>video</strong>",
+        "Nastavte FULLSCREEN na <strong>DISABLED</strong>",
+        "A nakonec musíte zapnout vaše telemetrická data:",
+        "Otevřete průzkumník souborů",
+        "Přejděte na následující cestu:",
+        "Otevřete soubor a změňte jeho obsah na následující:",
+        "Pokud jste měli spuštěný ACC, ukončete hru a také restartujte racelab"
+      ],
+      "f1Content": [
+        "Co musím změnit v F1, aby byla aplikace plně kompatibilní?",
+        "Následující nastavení jsou zásadní pro bezproblémové fungování aplikace.",
+        "Hra F1, která se má spustit v režimu okna (celá obrazovka). Postupujte podle následujících kroků:",
+        "Spusťte hru F1",
+        "Vyberte <strong>Game options</strong>",
+        "Vyberte<strong>Settings</strong>",
+        "Vyberte <strong>Graphics Settings</strong>",
+        "Vyberte <strong>Video Mode</strong>",
+        "Soubor<strong>Display Mode</strong> to <strong>Windowed(fullscreen)</strong>",
+        "A nakonec musíte zapnout vaše telemetrická data:",
+        "Spusťte hru F1",
+        "Vyberte <strong>Game options</strong>",
+        "Vyberte <strong>Settings</strong>",
+        "Vyberte <strong>Telemetry Settings</strong>",
+        "Nastavte <strong>UDP Formát</strong> na nejnovější verzi UPD. Pokud hrajete s F1 2023, nastavte verzi UDP na <strong>2022</strong>",
+        "Soubor<strong>UDP Rate</strong> to <strong>60Hz</strong>"
+      ],
+      "iRacingContent": [
+        "Co musím v iRacingu změnit, aby byla aplikace plně kompatibilní?",
+        "Následující nastavení jsou zásadní pro bezproblémové fungování aplikace.",
+        "Nastavte režim iRacing v okně a bez okrajů. Najdete ji ve hře pod záložkou <strong>graphics</strong>. Zrušte zaškrtnutí políček <strong>Full Screen</strong> a <strong>Border</strong>. (Vizuálně tam nebude žádný rozdíl. Bezokrajový režim s oknem vypadá úplně stejně jako režim celé obrazovky. Po této změně nezapomeňte restartovat iRacing)",
+        "Nastavte <strong>Max Cars</strong> na <strong>63</strong> (nebude to mít žádný vliv na výkon, toto nastavení se týká pouze počtu řidičů, kteří získáte data z iracingu)",
+        "V případě, že bojujete s problémy s umístěním a pozicemi jezdců, ujistěte se, že jste nastavili správný rozsah pásma sítě v nastavení účtu vašeho iracingu. Najdete ho na webové stránce iracing pod <i>account</i>. Nastavte <i>Connection Type</i> na 1Mbit/sec."
+      ],
+      "title": "První kroky",
+      "rfactor2Content": [
+        "Co musím změnit v Rfactor2, aby byla aplikace plně kompatibilní?",
+        "Následující nastavení jsou zásadní pro bezproblémové fungování aplikace.",
+        "Stáhněte si dll soubor:",
+        "Zkopírujte soubor do složky steam do následující cesty:",
+        "Spusťte hru Rfactor2",
+        "Klikněte na ikonu nastavení",
+        "Ujistěte se, že jste na kartě GAMEPLAY",
+        "V sekci PLUGINS zapněte <strong>rFactor2SharedMemoryMapPlugin.dll</strong>",
+        "Přejděte do sekce GRAFIKA",
+        "V sekci ZOBRAZENÍ vyberte režim videa <strong>bez okrajů</strong>",
+        "Restartujte Rfactor2"
+      ],
+      "assettocorsa": {
+        "title": "Co musím udělat pro nastavení Racelabu s Assetto Corsa?",
+        "step2": {
+          "content5": "Restartujte hru Assetto Corsa",
+          "content": "Otevřete hru Assetto Corsa a klikněte na 'Hlavní menu':",
+          "titl": "Nastavení ve hře: Povolit plugin",
+          "content2": "Klikněte na nabídku možností:",
+          "content3": "Klikněte na obecnou podnabídku:",
+          "content4": "Povolit plugin RacelabLib:"
+        },
+        "step1": {
+          "title": "Instalace pluginu knihovny Racelab",
+          "content": "Stáhněte si AC plugin zde:",
+          "content2": "Rozbalte jej a zkopírujte do následující složky v počítači:"
+        }
+      },
+      "lmu": {
+        "title": "Co musím změnit ve hře Le Mans Ultimate, aby byla aplikace plně kompatibilní?",
+        "copyToSteamFolder": "Zkopíruj soubor do svojí steam složky na následující cestu:",
+        "saveAndStartGame": "Ujisti se, že je soubor uložený, a pak spusť hru.",
+        "subtitle": "Následující nastavení jsou klíčová pro bezproblémové fungování aplikace.",
+        "findAndEdit": "Najdi a otevři následující soubor pro úpravu:",
+        "downloadDll": "Stáhni dll soubor:",
+        "addRacelabPlugin": "Přidej racelab plugin do souboru následujícím způsobem:",
+        "goToGraphicsMenu": "klikni na grafické menu",
+        "clickOnSettingsMenu": "klikni na ikonu nastavení",
+        "restartGame": "restartuj hru",
+        "windowModeToBorderless": "nastav window mode na borderless",
+        "verticalSyncToVideo": "nastav verticalSync na video",
+        "removeRfactor2Plugin": "Důležité! Zkontroluj, jestli je v tvém konfiguračním souboru uveden 'rFactor2SharedMemoryMapPlugin64'.",
+        "downloadCustomPluginConfig": "(volitelné) Pokud tento soubor nemáš, můžeš si ho stáhnout z následujícího odkazu:",
+        "removeRfactor2PluginOption1": "Pokud tam není, není potřeba nic dělat",
+        "removeRfactor2PluginOption2": "Pokud tam je, musíš ho zakázat nastavením Enable = 0 nebo ho úplně odstranit"
+      },
+      "ams2Content": [
+        "Co musím v AMS2 změnit, aby byla aplikace plně kompatibilní?",
+        "Nastav Borderless mode v grafických nastaveních",
+        "Klikni na nabídku 'Options'",
+        "Klikni na možnost 'Graphics & Performance'",
+        "Nastav 'Window Mode' na 'Borderless'",
+        "Nastav UDP a Shared Memory následovně",
+        "Klikni na nabídku 'Options'",
+        "Klikni na možnost 'System'",
+        "Nastav 'Used Shared Memory' na 'Project CARS 2'",
+        "Nastav 'UDP Frequency' na 'Off'",
+        "Nastav 'UDP Protocol Version' na 'Project CARS 2'"
+      ]
+    },
+    "HOW_MUCH_RESOURCES_WE_USE": {
+      "contents": [
+        "Kolik zdrojů/CPU tato aplikace využívá?",
+        "Aplikace je vytvářena se zaměřením na to, aby byla efektivní pro váš CPU, paměť a GPU.",
+        "Všichni už víme, jak náročný je iRacing, a je nezbytné mít overlay aplikaci, která využívá minimální možné zdroje",
+        "V současné době aplikace nevyužívá více než 1-5 % CPU na průměrném CPU (i5-i7)",
+        "Přesné měření bylo provedeno na CPU AMD 3950",
+        "<strong>Spuštění 3 overlays</strong> (Umístění, Relativní pozice, Pokročilý panel) v současnosti <strong>využívá 1,5 % CPU</strong>."
+      ],
+      "title": "Kolik zdrojů/CPU tato aplikace využívá?"
+    },
+    "HOW_TO_CONFIGURE": {
+      "contents": [
+        "Jak nakonfiguruji overlays?",
+        "Každé overlay je přizpůsobitelný. To znamená, že můžete změnit, jaké informace jsou na overlay vrstvě viditelné.",
+        "U každého overlay se v horní části stránky zobrazí náhled, abyste získali nejlepší představu o tom, jak vaše změny ovlivnily overlay . Zvýrazněná oblast je místo, kde se na stránce nachází náhled:",
+        "Každé overlay má přizpůsobitelný panel, kde můžete změnit chování overlay . Panel přizpůsobení se nachází na spodní straně overlay stránky. <br /> Uveďme si příklad s <strong>Relative Positions</strong> Zvýrazněná oblast je místo, kde můžete použít své změny na overlay vrstvu:",
+        "Konfigurace je obvykle rozdělena do mnoha záložek, aby bylo snazší najít to, co hledáte.",
+        "Pokaždé, když změníte konfiguraci, bude okamžitě použita na všechna overlay okna, která máte aktuálně otevřená. To znamená, že overlay vrstvy nemusíte zavírat a znovu otevírat, můžete je měnit za chodu."
+      ],
+      "title": "Jak mohu nakonfigurovat overlays?"
+    },
+    "HOW_TO_REPORT_BUG": {
+      "contents": [
+        "Jak mohu nahlásit chybu?",
+        "Jděte na náš discord server:",
+        "Racelab Discord server",
+        "Najděte kanál <strong>#report-bug</strong> a jednoduše nám pošlete svá zjištění chyb, které jste našli. Zkuste být prosím konkrétní."
+      ],
+      "title": "Jak mohu nahlásit chybu?"
+    },
+    "HOW_TO_SEND_SUGGESTIONS": {
+      "contents": [
+        "Jak mohu poslat své nápady/návrhy?",
+        "Nejjednodušší způsob je použít náš discord server:",
+        "racelab discord server",
+        "Najděte kanál <strong>#suggestions</strong> a pošlete nám svůj nápad/návrh.",
+        "Věříme v sílu komunity, podělte se prosím o své nápady na vylepšení aplikace, kterou budeme rádi používat."
+      ],
+      "title": "Jak mohu poslat své nápady/návrhy?"
+    },
+    "HOW_TO_UPDATE_THE_APP": {
+      "contents": [
+        "Jak aktualizuji RacelabApps?",
+        "Aktualizaci aplikace lze provést v podstatě dvěma způsoby. Automaticky nebo ručně.",
+        "<i>Automatické aktualizace:</i> Kdykoli je k dispozici nová verze, aplikace ji stáhne na pozadí. Jakmile bude aktualizace připravena, v horní části aplikace se zobrazí oznamovací lišta, která vám sdělí, že je k dispozici aktualizace. Po kliknutí na tlačítko stahování v oznamovací liště se aplikace začne sama aktualizovat.",
+        "<i>Ruční aktualizace:</i> Pomocí webové stránky RaceLab a kliknutím na tlačítko stahování:",
+        "odkaz"
+      ],
+      "title": "Jak mohu tuto aplikaci aktualizovat?"
+    },
+    "HOW_TO_USE_OVERLAYS": {
+      "hotToUseOverlayAsStreamer": [
+        "Jak mohu používat overlays jako streamer?",
+        "Klikněte na nabídku <strong>Overlay</strong>",
+        "Vyberte překryvnou vrstvu (např.:<strong>Relative Positions</strong>)",
+        "Zkopírujte adresu URL prohlížeče zobrazenou na překryvné stránce. V našem příkladu je to následující:",
+        "Pokud používáte nastavení duálního streamování, můžete jednoduše změnit část <strong>localhost</strong> na IP adresu vašeho počítače. Pokud je například IP adresa vašeho počítače bez streamování <strong>192.168.1.15</strong>, znamená to, že budete muset do streamovacího počítače načíst overlay vrstvu s následující adresou URL:",
+        "Pokud používáte OBS nebo podobnou streamovací aplikaci, můžete jednoduše přidat nový zdroj prohlížeče a vložit do něj dříve zkopírovanou adresu URL prohlížeče",
+        "Spusťte hru (připojte se do libovolné části závodního víkendu)",
+        "Jakmile se hra načte, overlay se zobrazí na obrazovce."
+      ],
+      "howToUseLayouts": [
+        "Jak se používají <strong>layouts</strong>?",
+        "Layouts jsou skvělý způsob, jak organizovat overlays a používat sadu overlays, když závodíte v různých částech závodního programu. Rozvržení vám poskytuje dynamiku k definování toho, které overlay by se mělo zobrazovat v různých obdobích. Následující kroky jsou pouze stručným úvodem. Layouts jsou složitá a bohatá na funkce, doporučujeme vám, abyste si tuto funkci prozkoumali sami a/nebo se podívali na video o layouts a jejich použití.",
+        "odkaz na video",
+        "Klikněte na nabídku <strong>Layouts</strong> menu",
+        "Vytvořte nebo otevřete layout ze seznamu layout",
+        "Nastavte, na které obrazovce se layout má zobrazit",
+        "Nastavte rozlišení této obrazovky",
+        "Ze seznamu overlays přidejte a přesuňte overlays v layout editoru.",
+        "Kliknutím na tlačítko 'otevřít layout' otevřete průhledné layout okno",
+        "Spusťte hru (připojte se do libovolné části závodního víkendu)",
+        "Jakmile se hra načte, layout se zobrazí na obrazovce. Layouty nejsou pohyblivé, jsou vždy v uzamčeném stavu."
+      ],
+      "howToUseOverlays": [
+        "Jak používat overlays",
+        "Existují dva způsoby použití překryvů. Pomocí <strong>standalone</strong> překryvných vrstev jednotlivě nebo pomocí funkce <strong>layout</strong>."
+      ],
+      "howToUseStandaloneOverlays": [
+        "Jak mohu používat <strong>standalone</strong> overlays?",
+        "Klikněte na nabídku <strong>Overlay</strong>",
+        "Vyberte overlay (např.: <strong>Relative Positions</strong>)",
+        "Kliknutím na tlačítko otevřít overlay otevřete průhledné okno s overlay uvnitř",
+        "Spusťte hru (připojte se do libovolné části závodního víkendu)",
+        "Jakmile se hra načte, overlay vrstva se zobrazí na obrazovce. Můžete kliknout na overlay vrstvu a přetáhnout ji myší, abyste ji umístili na vámi preferovanou pozici",
+        "Uzamkněte polohu překrytí pomocí tlačítka (uzamknout/odemknout)."
+      ],
+      "title": "Jak používat overlays?"
+    },
+    "HOW_TO_USE_VR_INTEGRATION": {
+      "credits": ["Vážné uznání za nativní aplikaci VR patří:"],
+      "editMode": [
+        "Režim úprav",
+        "Pohyb doleva - doprava - nahoru - dolů",
+        "Kliknutím a podržením levého tlačítka myši přesunete okno zleva doprava nahoru a dolů na rovině iRacing HUD, když držíte levé tlačítko, klikněte na prostřední tlačítko (kolečko myši) pro resetování vašich úprav překladu a hloubky.",
+        "Klepnutím na prostřední tlačítko (kolečko myši) resetujete své úpravy překladu a hloubky.",
+        "Přibližte se - dále",
+        "Zatímco držíte levé tlačítko v režimu překladu, držte pravé tlačítko, rámeček se změní na ORANŽOVÝ, budete moci upravit hloubku overlay v rovině iRacing.",
+        "Poté pohybem myši nahoru a dolů posuňte overlay tam a zpět.",
+        "Chcete-li resetovat, v režimu překladu podržte levé tlačítko a klepněte na prostřední tlačítko, čímž se resetuje překlad a hloubka.",
+        "Rotace",
+        "Režim úpravy Rotace. Pro vstup do režimu úpravy rotace podržte prostřední tlačítko myši, okraj se změní na RŮŽOVÝ.",
+        "Podržte prostřední tlačítko a pohybem myši změňte vychýlení a sklon overlay.",
+        "Svou rotaci můžete resetovat kliknutím pravým tlačítkem myši a současně držením prostředního tlačítka."
+      ],
+      "howToUseIt": [
+        "Jak to použít",
+        "Aktivace režimu VR",
+        "Nejprve musíte aktivovat režim VR.",
+        "Režim VR je aktuálne v globálním nastavení. To znamená, že jakmile jej zapnete, bude aktivní i pro ostatní overlay-e. Později to uděláme mnohem přizpůsobivější.",
+        "První spuštení",
+        "Po prvním spuštění se overlay-e objeví ve středu zobrazení.",
+        "Režim úprav",
+        "Chcete-li upravit overlay okna, dvakrát stiskněte klávesu TAB a přejděte do režimu úprav.",
+        "Při vstupu do režimu úprav overlay-e se kolem ní zobrazí žlutý rámeček.",
+        "Chcete-li vybrat další okno, stiskněte klávesu TAB, aplikace ukončí režim úprav po stisknutí klávesy TAB v posledním okne overlay."
+      ],
+      "howToUseOverlaysInVr": ["Jak mohu používat overlay-e ve VR?", "Rychlé vysvětlení s videem:"],
+      "installation": [
+        "Instalace",
+        "Existuje pouze 1 požadavek:",
+        "Před použitím režimu VR se prosím ujistěte, že je na vašem počítači nainstalován následující software:"
+      ],
+      "tips": [
+        "Tipy",
+        "Kvalita ve VR",
+        "Chcete-li dosáhnout nejlepší kvality ve VR, nastavte „velikost písma“ pro overlay na maximum."
+      ],
+      "title": "Jak mohu používat overlay ve VR?"
+    },
+    "WHAT_KEYBOARD_SHORTCUTS_AVAILABLE": {
+      "contents": [
+        "Jaké klávesové zkratky aplikace má?",
+        "Zkratky a vazby kláves můžete najít a změnit na stránce nastavení vazeb kláves a tlačítek:",
+        "odkaz"
+      ],
+      "title": "Jaké klávesové zkratky aplikace má?"
+    }
+  }
+}

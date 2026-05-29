@@ -1,0 +1,397 @@
+{
+  "appSettingsPage": {
+    "enableHardwareAcceleration": "donanım hızlandırmayı etkinleştir",
+    "enableHardwareAccelerationTooltip": "Kaplamalarda şeffaflık görmüyorsanız (tüm kaplamalar için tam siyah arka plan), donanım hızlandırmayı kapatmanız önerilir",
+    "notifications": {
+      "resetCache": {
+        "content": "Uygulama önbelleği temizlendi. Lütfen RaceLab'ı şimdi yeniden başlatın.",
+        "title": "Ayarlar"
+      }
+    },
+    "startMinimized": "küçültmeye başla",
+    "startWithWindows": "pencerelerle başla"
+  },
+  "connectionSettingsPage": {
+    "info1": "Bu, yarış simülatörüne bağlantı noktasıdır.",
+    "info2": "Hemen hemen her yarış simülatörü, RaceLab'ın bağlanabileceği bir bağlantı noktası belirtir. Bu, uygulamanın yarış simülatörüne bağlanabilmesi için belirtmeniz gereken bir sayıdır.",
+    "info3": "Bu değeri genellikle sim içindeki menüde veya dosya sisteminizde belirli bir konumda bulabilirsiniz.",
+    "info4": "Bu değerin nerede olduğundan emin değilseniz, lütfen destek sayfasına bakın - seçtiğiniz sim için bu değeri nerede bulacağınızı öğrenmek için ilk adımlar.",
+    "linkLabel": "bağlantı",
+    "notifications": {
+      "simCommandPassChanged": {
+        "content": "'Komut Şifre Anahtarı' ayarları değiştirildi. Bu yeni değişikliği uygulamak için RaceLab'ı yeniden başlatmanız gerekir.",
+        "title": "Ayarlar"
+      },
+      "simConnPassChanged": {
+        "content": "'bağlantı Şifresi' ayarları değiştirildi. Bu yeni değişikliği uygulamak için RaceLab'ı yeniden başlatmanız gerekir.",
+        "title": "Ayarlar"
+      },
+      "simPortChanged": {
+        "content": "Bağlantı noktası ayarları değiştirildi. Bu yeni değişikliği uygulamak için RaceLab'ı yeniden başlatmanız gerekir.",
+        "title": "Ayarlar"
+      }
+    }
+  },
+  "keyAndButtonBindingsPage": {
+    "buttonBindings": {
+      "lockUnlockOverlays": "Katmanları Kilitle/Kilidi Aç",
+      "openCloseNamedOverlay": "{{name}} Katmanını Aç/Kapat",
+      "showHideOverlaysAndLayouts": "Katmanlar ve Düzenleri Göster/Gizle",
+      "toggleVr": "VR'yi aç/kapat",
+      "cycledeltabarcomparisonmode": "döngü delta çubuğu karşılaştırma modu",
+      "recenterVr": "VR'ı Yeniden Düzenle",
+      "toggleVrDescription": "VR modunu açma ve kapatma",
+      "overlaySetCycleNext": "Sonraki Kaplama Setini Döndür",
+      "recenterVrDescription": "HMD konumunu yeniden ayarlayın",
+      "overlaySetX": "Kaplama Seti {{name}}",
+      "overlaySetCycleNextDescription": "Sonraki Kaplama Setini Döndür",
+      "overlaySetCyclePrevious": "Önceki Kaplama Setini Döndür",
+      "overlaySetCyclePreviousDescription": "Kaplama setleri arasında ters sırada geçiş yapma",
+      "overlaySetXDescription": "Kaplama Setini Etkinleştir {{name}}",
+      "pressAnyButton": "Herhangi bir Düğmeye / Tuşa basın... 👀",
+      "chooseButton": "Onaylamak için algılanan düğmeye/tuşa tıklayın:",
+      "bindingExistsToast": {
+        "title": "Anahtar Bağlama",
+        "content": "Düğme zaten bu komuta bağlı"
+      },
+      "assign": "Atama",
+      "resetGForceMeter": "G Kuvveti Ölçerini Sıfırla",
+      "resetGForceMeterDescription": "G Kuvveti Ölçer değerlerini sıfırlar."
+    },
+    "resetButtonBindingsBtnLabel": "Tuşları Sıfırla",
+    "restartNeededAlert": "Tüm yeni kısayolların etkinleştirilmesi için lütfen Racelab'ı yeniden başlatın!"
+  },
+  "overlaySettingsPage": {
+    "livePositionsInputTitle": "canlı pozisyonlar",
+    "livePositionsOffInformation": "Pozisyonlar sadece başlangıç/bitiş çizgisini geçtiğinizde değişecektir. Bu seçenek, şiddetle tavsiye edilmesine rağmen, araba sayısının 63'te olmasını gerektirmez.",
+    "livePositionsOffTitle": "Canlı Pozisyonlar Kapalı:",
+    "livePositionsOnInformation": "Canlı pozisyonlar, yarış sırasında pozisyon değişikliklerini anında görmenizi sağlar. Bu, birini sollarsanız konumunuzu görmek için beklemeniz gerekmediği anlamına gelir. Bunun düzgün çalışması için ircing'deki araba sayısını 63'e ayarlamanız gerekiyor.",
+    "livePositionsOnTitle": "Canlı Pozisyonlar Açık:",
+    "nativeSimRelativesOffInformation": "Racelab'in göreli zaman hesaplamasının kullanılmasını istiyorsanız bunu kullanın. Bazı sims'lerin telemetrilerinde göreceli zamanlamalar vardır, iki arabanın birbirinden ne kadar uzakta olduğunu söyleyebilirler, diğerleri yok. Racelab, sim'in böyle bir metriğe sahip olmaması durumunda göreceli zamanlamalar için kendi uygulamasına sahiptir. Bunun için iyi ya da kötü bir seçenek yoktur, ancak simden gelen göreceli zamanlamanın ve Racelab'den gelen göreceli zamanlamanın asla %100 eşleşmeyeceğini bilmek güzel. Bunun nedeni Racelab'ın zamanlamasının doğru olmaması değil, göreceli zamanlamanın kendisinin doğasıdır. Metre veya kg gibi kesin bir metrik değildir. Bu, 'saniye cinsinden göreceli mesafe' ölçümüyle sonuçlanan birçok değişkene dayalı bir hesaplamadır.",
+    "nativeSimRelativesOffTitle": "Yerel Göreli Zamanlamalar Kapalı:",
+    "nativeSimRelativesOnInformation": "Sim göreli hesaplamanın kullanılmasını istiyorsanız (varsa) bunu kullanın.",
+    "nativeSimRelativesOnTitle": "Yerel Göreli Zamanlamalar Açık:",
+    "nativeSimRelativesTitle": "Yerel Göreli Zamanlamalar",
+    "notifications": {
+      "resetOverlayPositions": {
+        "content": "Katman konumları varsayılan yapılandırmasına sıfırlandı.",
+        "title": "Ayarlar"
+      },
+      "resetOverlaySettings": {
+        "content": "Katman ayarları varsayılan yapılandırmasına sıfırlandı.",
+        "title": "Ayarlar"
+      },
+      "resetVrSettings": {
+        "content": "VR yapılandırması varsayılan yapılandırmasına sıfırlandı.",
+        "title": "Ayarlar"
+      }
+    },
+    "resetOverlayPositionsBtnLabel": "katman konumlarını sıfırla",
+    "resetOverlaySettingsBtnLabel": "katman konumlarını sıfırla",
+    "resetVrSettingsBtnLabel": "vr ayarlarını sıfırla",
+    "telemetryRecordingInputTitle": "telemetri kaydı",
+    "telemetryRecordingOffInformation": "Sunucularımıza hiçbir telemetri gönderilmeyecek, oturumlar arasında en hızlı tur zamanınızın telemetrisini görmeyeceksiniz, arkadaşlarınız da telemetrinizden hiçbirini göremeyecek.",
+    "telemetryRecordingOffTitle": "Telemetri Kaydı Kapalı:",
+    "telemetryRecordingOnInformation": "En hızlı tur telemetriniz sunucularımıza gönderilecek ve daha sonra ihtiyaç duyduğunuz her zaman yükleyebilecek ve arkadaşlarınızla paylaşabileceksiniz (giriş telemetri karşılaştırma özelliğini kullanarak).",
+    "telemetryRecordingOnTitle": "Telemetri Kaydı Açık:",
+    "addOverlay": "Kaplama Ekle"
+  },
+  "streamingPage": {
+    "instruction": {
+      "enableChatRoles": "<strong>chat:read</strong>, <strong>chat:edit</strong>'i etkinleştirin",
+      "generateToken": "Jeton Oluştur",
+      "generateTokenBtn": "Jeton Oluştur",
+      "restartRacelab": "Racelab'i YENİDEN BAŞLAT",
+      "setAccessTokenHere": "erişim belirtecini buraya ayarla",
+      "setChannelNameHere": "kanal adınızı ayarlayın (tüm harfler küçük)",
+      "title": "Erişim belirteci alma talimatları"
+    },
+    "twitchAccessTokenInput": "Twitch Erişim Simgesi",
+    "twitchChannelNameInput": "Twitch Kanal Adı"
+  },
+  "tabs": {
+    "appSettings": "Uygulama Ayarları",
+    "friends": "Arkadaş",
+    "keyAndButtonBindings": "Klavye & tuşlar bağlantıları",
+    "streaming": "Canlı Yayın"
+  },
+  "driverTagsPage": {
+    "savedDriversTitle": "kayıtlı sürücülerim",
+    "recentlySeenDriversTitle": "yakın zamanda görüldü",
+    "cannotAddMoreDrivers": "Ücretsiz üyelik paketine daha fazla sürücü ekleyemezsiniz",
+    "deleteButtonLabel": "sil",
+    "cancelButtonLabel": "iptal et",
+    "editButtonLabel": "düzenle",
+    "saveButtonLabel": "kaydet",
+    "gettingStartedButtonLabel": "Kaydedilmiş sürücüleri kullanmaya başlarken",
+    "youHaventSavedAnyDriversText": "Herhangi bir sürücü kaydetmemişsiniz gibi görünüyor.",
+    "clickToLearnHowToGetStarted": "Bu özellikle nasıl başlayacağınızı öğrenmek için aşağıdaki düğmeyi tıklayın...",
+    "haventRacedWithAnyoneRecently": "Son zamanlarda kimseyle yarışmamış gibisin.",
+    "whenYouJoinAllDriversWillAppear": "Bir oturuma katıldığınızda, tüm sürücüler bu listede görünecektir.",
+    "startTypingToFilter": "filtrelemek için yazmaya başlayın…",
+    "refreshListButtonLabel": "Listeyi yenile",
+    "addDriverButtonLabel": "sürücü ekle",
+    "deleteDriverWarningMessage": "Bu sürücüyü silmek istediğinizden emin misiniz? Silindikten sonra geri alınamaz",
+    "notesSectionLabel": "notlar",
+    "lockedFeatureNotificationText": "Ücretsiz kullanıcılar 5 sürücüye kadar kaydedebilir. Daha fazla sürücü kaydetmek için profesyonel üye olmanız gerekir.",
+    "deleteNoteWarningMessage": "Bu notu silmek istediğinizden emin misiniz? Silindikten sonra geri alınamaz"
+  },
+  "vrSettingsPage": {
+    "addOverlay": "Kaplama Ekle",
+    "advancedSettings": {
+      "invertYAxisDescription": "Fare kontrolleri için Y eksenini ters çevirin (yer paylaşımlarını konumlandırma)",
+      "performanceAndScaling": "Performans ve Ölçeklendirme",
+      "welcomeOverlayTitle": "Karşılama katmanını göster",
+      "welcomeOverlayDescription": "VR başladığında bir karşılama kaplaması görüntüler. Birkaç saniye sonra otomatik olarak kaybolur. İlk kez kullananların RaceLabVR'nin çalıştığını doğrulamasına yardımcı olur, özellikle de kaplamalar başlangıçta görünmüyorsa.",
+      "worldLockedPositionsTitle": "Dünya Kilitli Pozisyonlarını Kullanın (OpenXR)",
+      "worldLockedPositionsDescription": "Bu özellik varsayılan olarak doğrudur. false olarak ayarlamak, dünya kilitli kaplamaların yanlış konumda görünmesine veya hiç görünmemesine neden olan bir hataya sahip olan Varjo Base v4.4 ve üstü için geçici bir çözüm görevi görür.\n\nfalse olarak ayarlandığında, OpenXR API katmanı her karede dünyaya göreli konumları başa göreli konumlara dönüştürür ve kaplamaları bunun yerine başa kilitli kaplamalar olarak gönderir.",
+      "fpsLimit": "FPS Sınırı",
+      "fpsLimitDescription": "Kaplama oluşturmanın FPS'sini sınırlar. Oyunun FPS'sini etkilemez.",
+      "resolutionScale": "Çözünürlük Ölçeği",
+      "resolutionScaleDescription": "Kaplama çözünürlüğü için ölçeklendirme faktörünü kontrol eder. 1 değeri ölçekleme olmadığı anlamına gelir. Bu değerin artırılması hem genişliği hem de yüksekliği ölçeklendirir, bu da toplam piksel sayısını dört kat artırır - bu da önemli ölçüde daha yüksek VRAM kullanımına neden olur. Bu değeri 1'in üzerinde değiştirmek, Varjo bindirmeleri birleştirirken düşük kaliteli ölçekleme gerçekleştirdiğinden, Varjo kulaklık kullanıcıları için faydalıdır. Diğer kulaklıklarda bu değerin artırılması metin netliğini ve keskin kenarları iyileştirebilir, ancak aşırı VRAM kullanımı nedeniyle genellikle önerilmez.",
+      "positionSensitivity": "Pozisyon Hassasiyeti",
+      "invertYAxis": "Y Eksenini Ters Çevir",
+      "mouse": "Fare",
+      "rotationSensitivity": "Rotasyon Hassasiyeti",
+      "positionSensitivityDescription": "Yer paylaşımlarını konumlandırmak için fare hassasiyeti",
+      "mouseWheelDelta": "Fare Tekerleği Delta",
+      "mouseWheelDeltaDescription": "Fare tekerleği girişi için hassasiyet (şeffaflığı ayarlama)",
+      "rotationSensitivityDescription": "Dönen kaplamalar için fare hassasiyeti",
+      "enableOpenXR": "OpenXR'yi Etkinleştir",
+      "enableOpenXRDescription": "OpenXR desteğini etkinleştirin"
+    },
+    "autoStartVr": {
+      "title": "Otomatik Başlat VR",
+      "description": "Racelab başladığında VR uygulamasını otomatik olarak başlatır. Bu, Racelab'da VR düğmesine manuel olarak basmadan VR başlığınızda daha önce kurduğunuz tüm kaplamalara otomatik olarak sahip olacağınız anlamına gelir."
+    },
+    "settings": "ayarlar",
+    "title": "VR Ayarları",
+    "subText": "VR başlığınızda gösterilen Kaplamalarınızı yapılandırın.",
+    "notInstalled": "<strong>RacelabVR</strong> yüklü değil. VR özelliklerini etkinleştirmek için gereken ayrı bir uygulamadır.",
+    "overlays": "Kaplamalar",
+    "download": "İndir",
+    "tab": {
+      "advancedSettings": "Gelişmiş Ayarlar",
+      "keyBindings": "Anahtar Bağlamaları"
+    },
+    "createNewSet": "Yeni Set Oluştur",
+    "overlaysX": "Kaplamalar {{name}}",
+    "duplicateSet": "Kopya Set",
+    "setX": "Set {{name}}",
+    "selectOverlay": "Katmanı Seçin",
+    "typeToFilter": "filtrelemek için yazın…",
+    "delete": "Sil",
+    "disable": "Devre dışı",
+    "gazeBasedTransparency": "Bakış Temelli Şeffaflık",
+    "enable": "Etkinleştir",
+    "edit": "Düzenle",
+    "gazeBasedTransparencySettings": {
+      "start": "Başlat",
+      "title": "Başlangıç/Bitiş Mesafesi [m]",
+      "minimumOpacity": "Minimum Opaklık",
+      "end": "Bitiş",
+      "description": "Kaplamalar, siz onlardan uzağa baktıkça daha saydam hale gelir. Bunun başlayacağı ve biteceği mesafeyi ayarlayın. Şeffaflık başlangıç ve bitiş noktaları arasında enterpole edilir ve bitiş mesafesinde minimum alfaya ulaşır. Mesafe, kaplamanın 3D uzayda yansıtılan bakış ışınınızın merkezinden ne kadar uzakta olduğudur.",
+      "minimumOpacityDescription": "Mesafeye göre tamamen soldurulduğunda kaplamaların ne kadar şeffaf olacağını ayarlar. 0 -> tamamen şeffaf (görünmez)."
+    },
+    "addSample": "Örnek Ekle",
+    "empty": "Boş",
+    "emptyDescription": "Henüz hiçbir kaplama eklenmedi.",
+    "overlaySetsDescription": "Birden fazla kaplama seti oluşturun ve yarış sırasında bile aralarında kolayca geçiş yapın. Bunları burada veya <strong className=\"text-white/80\">tuş bağlamalarını</strong> kullanarak etkinleştirin.",
+    "activate": "Etkinleştir",
+    "overlaySetActive": "Bu Set <strong>aktif</strong>",
+    "disabled": "devre dışı",
+    "overlaySets": "Kaplama Setleri",
+    "reset": "VR yapılandırmasını sıfırla",
+    "resetAll": "Tümünü Sıfırla",
+    "gettingStartedBtnLabel": "VR'ye Başlarken"
+  },
+  "gamebox": {
+    "folderDoesNotExist": "Klasör mevcut değil",
+    "couldNotFindGameFolder": "Oyun klasörü bulunamadı",
+    "error": "Hata",
+    "gameNotDetected": "Oyun algılanmadı",
+    "setupComplete": "kurulum tamamlandı",
+    "instructions": "Talimatlar",
+    "setupIncomplete": "kurulum tamamlanmadı",
+    "gameRequiresManualSetup": "Oyun manuel kurulum gerektiriyor"
+  },
+  "gameSetupSettingsPage": {
+    "help": "Yardım",
+    "title": "Oyun Kurulumu",
+    "subText": "Racelab'ın veri alabilmesi ve kaplamalar gösterebilmesi için oyunları yapılandır"
+  },
+  "configureButton": {
+    "documentation": "Belgeler",
+    "openFolder": "Klasörü Aç",
+    "recheck": "Yapılandırmayı Yeniden Kontrol Et",
+    "configure": "Yapılandır"
+  },
+  "checkTag": {
+    "tooltip": "Manuel adım. Racelab bu adımın durumunu otomatik olarak algılayamaz. Daha fazla bilgi için bu etikete tıkla. Tamamlandıktan sonra yok sayılabilir."
+  },
+  "keyBindingsSettingsPage": {
+    "restart": "Yeniden Başlat",
+    "title": "Anahtar Bağlamaları",
+    "subtitle": "Önemli işlevleri Tekerleğinize, Düğme Kutularınıza, Klavyenize veya başka bir giriş cihazına bağlayın.",
+    "bindings": "Bağlar",
+    "resetAll": "Tümünü Sıfırla",
+    "stoppedTitle": "Uyarı:",
+    "noInputDevicesFound": "Giriş aygıtı bulunamadı. Yalnızca Klavye bağları kullanılabilir.",
+    "devices": "Cihazlar",
+    "noDevices": "Cihaz yok",
+    "tabs": {
+      "overlayToggles": "Kaplama Geçişleri",
+      "vr": "VR",
+      "misc": "Çeşitli"
+    },
+    "searchPlaceholder": "Ara…",
+    "initializingDevices": "cihazlar başlatılıyor…",
+    "stoppedDescription": "Harici anahtar bağlama bileşeni çalışmayı durdurdu. Bağlamalar yeniden başlatılana kadar çalışmayacaktır."
+  },
+  "raceevents": {
+    "enable": {
+      "title": "Yarış Etkinliklerini Etkinleştir",
+      "text": "Yarış Etkinlikleri özelliğini açın veya kapatın. Devre dışı bırakıldığında, pencere gizlenecek ve tüm arka plan işlemleri durdurulacaktır."
+    },
+    "subText": "Temel ayarları yapılandırın",
+    "gettingStartedBtnLabel": "Başlarken",
+    "title": "Yarış Etkinlikleri",
+    "autoOpen": {
+      "text": "Seyir halindeyken yarış etkinlikleri penceresini açar, sürüş yaparken kapatır.",
+      "title": "Otomatik Açma & Kapama"
+    },
+    "welcomeDialog": {
+      "title": "Hoş Geldiniz Diyaloğunu Göster",
+      "text": "Yarış Etkinlikleri penceresini bir sonraki açışınızda hoş geldin diyalogunu tekrar göster."
+    },
+    "windowPosition": {
+      "title": "Pencere Pozisyonu"
+    },
+    "position": "Pozisyon",
+    "resetPosition": "Sıfırla",
+    "size": "Boyut"
+  },
+  "toolsManagerSettingsPage": {
+    "title": "Araç Yöneticisi",
+    "subText": "Üçüncü taraf araçlarını başlatma ve durdurma işini RaceLab halletsin, sen rahat et.",
+    "readGuide": "Rehberi oku",
+    "quickAdd": {
+      "label": "algılanan araçlar - hızlı ekle"
+    },
+    "apps": {
+      "label": "uygulamalar ({{count}})",
+      "description": "Bu listedeki uygulamalar, belirlediğin zamanlamaya göre RaceLab tarafından başlatılır ve durdurulur.",
+      "addBtn": "Ekle",
+      "emptyTitle": "Henüz uygulama yapılandırılmadı",
+      "emptyDescription": "Manuel eklemek için \"Ekle\"ye tıkla veya araçlar algılandıysa yukarıdaki hızlı eklemeyi kullan.",
+      "freeLimitNotice": "{{count}} / {{limit}} Free planında.",
+      "freeLimitTooltip": "Free kullanıcılar en fazla {{limit}} uygulama yapılandırabilir. Sınırsız için Pro'ya geç.",
+      "upgradeForUnlimited": "Sınırsız için Pro'ya geç"
+    },
+    "closeWhileDriving": {
+      "label": "sürüş sırasında kapatılanlar ({{count}})",
+      "description": "Bu listedeki uygulamalar, herhangi bir sim başladığında otomatik olarak kapatılır.",
+      "addBtn": "Ekle",
+      "emptyTitle": "Henüz sürüş sırasında kapatılacak uygulama yapılandırılmadı",
+      "emptyDescription": "Sim açıkken çalışmaması gereken uygulamalar için kullanışlıdır."
+    },
+    "card": {
+      "statusRunning": "Çalışıyor",
+      "statusStopped": "Durduruldu",
+      "statusNotRunning": "Çalışmıyor",
+      "triggerLabel": "Tetikleyici",
+      "triggerCloseOnSim": "Herhangi bir sim başlayınca kapatılır",
+      "startLabel": "Başlat",
+      "stopLabel": "Durdur",
+      "simsLabel": "Sim'ler",
+      "instancesCount": "{{count}} örnek",
+      "actionStart": "Başlat",
+      "actionStop": "Durdur",
+      "actionCloseNow": "Şimdi kapat",
+      "actionNotRunning": "Çalışmıyor",
+      "actionEdit": "Düzenle",
+      "actionDelete": "Sil",
+      "actionDrag": "Sıralamak için sürükle",
+      "delayBefore": "başlamadan önce",
+      "delayAfter": "başladıktan sonra",
+      "delayTooltip": "Bu uygulama için yapılandırılmış otomatik başlatma gecikmeleri"
+    },
+    "editDialog": {
+      "addTitle": "uygulama ekle",
+      "editTitle": "uygulama düzenle",
+      "tabGeneral": "Genel",
+      "tabAdvanced": "Gelişmiş",
+      "name": "Ad",
+      "namePlaceholder": "Araç adı",
+      "enabled": "Etkin",
+      "executablePath": "Çalıştırılabilir Yol",
+      "executablePathPlaceholder": "Çalıştırılabilir dosyanın yolu",
+      "btnBrowse": "Gözat",
+      "btnFromRunning": "Çalışanlardan...",
+      "autoStart": "Otomatik Başlat",
+      "autoStop": "Otomatik Durdur",
+      "simFilter": "Sim Filtresi (boş = tüm sim'ler)",
+      "cancel": "İptal",
+      "save": "Kaydet",
+      "arguments": "Argümanlar",
+      "argumentsPlaceholder": "Komut satırı argümanları (isteğe bağlı)",
+      "workingDirectory": "Çalışma Dizini",
+      "workingDirectoryPlaceholder": "Çalıştırılabilir dosyanın dizinini kullanmak için boş bırak",
+      "terminationMode": "Sonlandırma Modu",
+      "terminationModeHelp": "Aracın temiz şekilde kapanmasına izin verdiği için Graceful önerilir. Bir araç yanıt vermezse Force ve Force by name işi halleder.",
+      "sendCloseTwice": "Kapatma sinyalini iki kez gönder",
+      "sendCloseTwiceHelp": "Bazı araçlar ilk kapatma sinyalinde tepsiye küçülür. Bir gecikmeden sonra ikinci bir kapatma göndermek için bunu etkinleştir.",
+      "secondCloseDelay": "İkinci kapatmadan önceki gecikme (saniye)",
+      "autoMinimize": "Pencereyi otomatik küçült",
+      "autoMinimizeHelp": "Araç penceresi açıldıktan sonra küçült.",
+      "autoMinimizeDelay": "Küçültme gecikmesi (saniye)",
+      "stopFlash": "Görev çubuğu yanıp sönmesini durdur",
+      "stopFlashHelp": "Küçülttükten sonra görev çubuğu yanıp sönmesini temizle.",
+      "stopFlashDelay": "Yanıp sönmeyi durdurma gecikmesi (saniye)",
+      "preStartDelay": "Başlatma öncesi gecikme (ms)",
+      "preStartDelayHelp": "Uygulamayı başlatmadan önce bu kadar bekle. Önce başka bir şeyin açık olmasına bağlıysa kullanışlıdır.",
+      "postStartDelay": "Başlatma sonrası gecikme (ms)",
+      "postStartDelayHelp": "Başlattıktan sonra sıradaki uygulamayı başlatmadan önce bu kadar bekle. Açılmak için biraz zamana ihtiyacı olan araçlar için kullanışlıdır.",
+      "protectedError": "RaceLab kendini yönetemez - farklı bir uygulama seç."
+    },
+    "closeDialog": {
+      "addTitle": "sürüş sırasında kapatılacak uygulama ekle",
+      "editTitle": "sürüş sırasında kapatılacak uygulamayı düzenle",
+      "description": "Bu uygulama, herhangi bir sim başladığında otomatik olarak kapatılacak.",
+      "namePlaceholder": "Uygulama adı",
+      "appToClose": "Kapatılacak uygulama",
+      "appToClosePlaceholder": "Çalıştırılabilir yol veya sadece MyApp.exe",
+      "appToCloseHelp": "Image adına göre eşleştirilir. Tam yol gerekli değildir.",
+      "terminationModeHelp": "Graceful önerilir. Uygulama yanıt vermezse Force veya Force by name kullan.",
+      "protectedError": "RaceLab kendini kapatamaz - farklı bir uygulama seç."
+    },
+    "startupMode": {
+      "manual": "Manuel",
+      "withRacelab": "RaceLab ile",
+      "withSim": "Sim ile"
+    },
+    "shutdownMode": {
+      "manual": "Manuel (çalışır bırak)",
+      "withRacelab": "RaceLab ile",
+      "withSim": "Sim ile"
+    },
+    "terminationMode": {
+      "graceful": "Graceful (process'e sinyal gönder)",
+      "forceTree": "Force",
+      "forceByName": "Force by name"
+    },
+    "picker": {
+      "title": "çalışan bir process seç",
+      "searchPlaceholder": "Ada veya yola göre ara...",
+      "loading": "Process'ler yükleniyor...",
+      "loadError": "Process'ler listelenemedi: {{error}}",
+      "noMatches": "Eşleşen process yok.",
+      "instancesCount": "{{count}} örnek",
+      "pidLabel": "pid {{pid}}",
+      "pathNotAccessible": "Yola erişilemiyor (sistem process'i)",
+      "showSystemProcesses": "Sistem process'lerini göster (yolu olmayan)",
+      "filteredCount": "{{total}} içinden {{filtered}}",
+      "cancel": "İptal"
+    }
+  }
+}

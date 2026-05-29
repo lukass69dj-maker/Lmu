@@ -1,0 +1,397 @@
+{
+  "appSettingsPage": {
+    "enableHardwareAcceleration": "activează accelerarea HW",
+    "enableHardwareAccelerationTooltip": "Dacă overlay-urile nu sunt transparente (fundal negru pentru toate overlay-urile), atunci este recomandat să dezactivați această opțiune",
+    "notifications": {
+      "resetCache": {
+        "content": "Cache-ul aplicației a fost curățat. Vă rugăm redeschideți RaceLab.",
+        "title": "Setări"
+      }
+    },
+    "startMinimized": "deschide în fundal",
+    "startWithWindows": "deschide cu windows"
+  },
+  "connectionSettingsPage": {
+    "info1": "Acesta este port-ul de conectare la simulator.",
+    "info2": "Aproape fiecare simulator specifică un port unde RaceLab se poate conecta. Aceta este un număr care trebuie specificat ca aplicația să se poată conecta la simulator.",
+    "info3": "Poți găsi de obicei această valoare in meniul simulatorului sau intr-o locație specifică din fișierele de sistem.",
+    "info4": "Dacă nu ești sigur unde este această valoare, te rugăm să verifici pagina de suport - primii pași pentru a găsi unde este această aloare pentrul sim-ul tău.",
+    "linkLabel": "link",
+    "notifications": {
+      "simCommandPassChanged": {
+        "content": "Setările 'commandPasswordKey' au fost schimbate. Redeschide RaceLab pentru a avea efect.",
+        "title": "Setări"
+      },
+      "simConnPassChanged": {
+        "content": "Setările 'connectionPassword' au fost schimbate. Redeschide RaceLab pentru a avea efect.",
+        "title": "Setări"
+      },
+      "simPortChanged": {
+        "content": "Setările portului de conectare au fost schimbate. Redeschide RaceLab pentru a avea efect.",
+        "title": "Setări"
+      }
+    }
+  },
+  "keyAndButtonBindingsPage": {
+    "buttonBindings": {
+      "lockUnlockOverlays": "Blochează/Deblochează Overlay-uri",
+      "openCloseNamedOverlay": "Deschide/Închide Overlay-ul {{name}}",
+      "showHideOverlaysAndLayouts": "Arată/Ascunde overlay-uri și presetări",
+      "toggleVr": "Activează/Dezactivează VR",
+      "cycledeltabarcomparisonmode": "mod comparație ciclu bară delta",
+      "recenterVr": "Recentrează VR",
+      "toggleVrDescription": "Activează și dezactivează modul VR",
+      "recenterVrDescription": "Recentrează poziția HMD",
+      "overlaySetCycleNext": "Ciclu set overlay următor",
+      "overlaySetCycleNextDescription": "Parcurge seturile de overlay-uri",
+      "overlaySetX": "Set overlay {{name}}",
+      "overlaySetXDescription": "Activează setul de overlay-uri {{name}}",
+      "overlaySetCyclePreviousDescription": "Parcurge seturile de overlay-uri în ordine inversă",
+      "overlaySetCyclePrevious": "Ciclu set overlay anterior",
+      "pressAnyButton": "Apasă orice buton / tastă… 👀",
+      "chooseButton": "Click pe butonul/tasta detectat pentru confirmare:",
+      "bindingExistsToast": {
+        "title": "Key Binding",
+        "content": "Butonul este deja atribuit acestei comenzi"
+      },
+      "assign": "Atribuie",
+      "resetGForceMeter": "Resetează contor G-Force",
+      "resetGForceMeterDescription": "Șterge valorile contorului G-Force"
+    },
+    "resetButtonBindingsBtnLabel": "resetează bind-uri",
+    "restartNeededAlert": "Redeschideți RaceLab pentru a avea toate shortkey-urile activate!"
+  },
+  "overlaySettingsPage": {
+    "livePositionsInputTitle": "poziții live",
+    "livePositionsOffInformation": "Pozițiile se vor schimba după ce treci linia de start/finish. Această opțiune nu necesită ca numărul de mașini să fie de 63, dar este recomandat.",
+    "livePositionsOffTitle": "Poziții Live Oprite:",
+    "livePositionsOnInformation": "Pozițiile live îți vor arăta imediat schimbările de poziții în cursă. Înseamnă că nu trebuie să aștepți pentru a-ți vedea poziția după ce depășești pe cineva. Pentru a merge corespunzător, trebuie setat numărul maxim de mașini în iRacing la 63.",
+    "livePositionsOnTitle": "Poziții Live Pornite:",
+    "nativeSimRelativesOffInformation": "Folosește această opțiune dacă vrei să folosești calcularea timpului relativ Racelab. Unele sim-uri au timpi relativi ăn telemetrie, arătând cât de depărtate sunt 2 mașini, altele nu. Racelab are propria implementare pentru timpi relativi în cazul in care un sim nu are această metrică. Nu există opțiuni bune sau rele aici, dar este bine de știut că timpii relativi din sim nu vor corespunde 100% cu cei din Racelab niciodată. Nu este pentru că timpii Racelab nu sunt corecți, ci pentru că diferă natura timpilor relativi. Nu este o metrică exactă precum metri sau kg. Este un calcul bazat pe multe variabile care au ca rezultat o metrică pentru \"distanța relativă în secunde\".",
+    "nativeSimRelativesOffTitle": "Timpi Relativi Nativi Opriți:",
+    "nativeSimRelativesOnInformation": "Folosește această opțiune dacă vrei să folosești calcuarea relativă a Sim-ului (dacă se poate).",
+    "nativeSimRelativesOnTitle": "Timpi Relativi Nativi Porniți:",
+    "nativeSimRelativesTitle": "Timpi Relativi Nativi",
+    "notifications": {
+      "resetOverlayPositions": {
+        "content": "Pozițiile overlay-urilor au fost resetate la cele de bază.",
+        "title": "Setări"
+      },
+      "resetOverlaySettings": {
+        "content": "Setările overlay-urilor au fost resetate la cele de bază.",
+        "title": "Setări"
+      },
+      "resetVrSettings": {
+        "content": "Configurarea VR a fost resetată la cea de bază.",
+        "title": "Setări"
+      }
+    },
+    "resetOverlayPositionsBtnLabel": "resetează poziții overlay",
+    "resetOverlaySettingsBtnLabel": "resetează setări overlay",
+    "resetVrSettingsBtnLabel": "resetează setări vr",
+    "telemetryRecordingInputTitle": "înregistrare telemetrie",
+    "telemetryRecordingOffInformation": "Telemetria nu va fi trimisă pe serverele noastre, tu nu vei putea vedea telemetria tururilor rapide din sesiuni, iar nici prietenii tăi nu o vor putea vedea.",
+    "telemetryRecordingOffTitle": "Înregistrare Telemetrie Oprită:",
+    "telemetryRecordingOnInformation": "Telemetria turului tău cel mai rapid va fi trimisă pe serverele noastre pentru a o putea încărca de fiecare dată când ai nevoie de ea sau pentru a o împărtăși prietenilor (care folosesc opțiunea de comparare telemetrie).",
+    "telemetryRecordingOnTitle": "Înregistrare Telemetrie Pornită:",
+    "addOverlay": "Adaugă overlay"
+  },
+  "streamingPage": {
+    "instruction": {
+      "enableChatRoles": "activează <strong>chat:read</strong>, <strong>chat:edit</strong>",
+      "generateToken": "Generează Token",
+      "generateTokenBtn": "Generează token",
+      "restartRacelab": "RESTART RaceLab",
+      "setAccessTokenHere": "setează token acces aici",
+      "setChannelNameHere": "setează numele canalului (fără majuscule)",
+      "title": "Instrucțiuni pentru a obține token de acces"
+    },
+    "twitchAccessTokenInput": "Token Acces Twitch",
+    "twitchChannelNameInput": "Nume Canal Twitch"
+  },
+  "tabs": {
+    "appSettings": "Setări App",
+    "friends": "Prieteni",
+    "keyAndButtonBindings": "Bind-uri",
+    "streaming": "Streaming"
+  },
+  "driverTagsPage": {
+    "savedDriversTitle": "piloții mei salvați",
+    "recentlySeenDriversTitle": "văzuți recent",
+    "cannotAddMoreDrivers": "Nu mai puteți adăuga alți piloți cu pachetul de membru gratuit",
+    "cancelButtonLabel": "anulează",
+    "editButtonLabel": "edit",
+    "saveButtonLabel": "salvează",
+    "gettingStartedButtonLabel": "cum să folosești opțiunea de salvare a piloților",
+    "lockedFeatureNotificationText": "Utilizatorii free pot salva maxim 5 piloți. Pentru a salva mai mulți piloți, va fi nevoie să deveniți membru pro.",
+    "youHaventSavedAnyDriversText": "Nu ați salvat nici un pilot.",
+    "clickToLearnHowToGetStarted": "Click pe butonul de mai jos pentru a vedea cum se folosește această opțiune...",
+    "haventRacedWithAnyoneRecently": "Nu ați avut curse recent.",
+    "whenYouJoinAllDriversWillAppear": "Când intrați într-o sesiune, toți piloții vor apărea în această listă.",
+    "startTypingToFilter": "scrieți pentru a filtra…",
+    "refreshListButtonLabel": "Refresh la listă",
+    "addDriverButtonLabel": "adaugă pilot",
+    "deleteButtonLabel": "șterge",
+    "deleteNoteWarningMessage": "Sunteți sigur că vreți să ștergeți asta? Nu mai poate fi recuperată după ștergere",
+    "deleteDriverWarningMessage": "Sunteți sigur că vreți să ștergeți acest pilot? După ștergere, nu mai poate fi recuperat",
+    "notesSectionLabel": "Notițe"
+  },
+  "vrSettingsPage": {
+    "settings": "Setări",
+    "reset": "Resetează configurarea VR",
+    "resetAll": "Resetează tot",
+    "title": "Setări VR",
+    "download": "Descarcă",
+    "subText": "Configurează overlay-urile afișate în căștile VR.",
+    "notInstalled": "<strong>RacelabVR</strong> nu este instalat. Este o aplicație separată necesară pentru a activa funcțiile VR.",
+    "overlaysX": "Overlay-uri {{name}}",
+    "overlays": "Overlay-uri",
+    "setX": "Set {{name}}",
+    "tab": {
+      "advancedSettings": "Setări avansate",
+      "keyBindings": "Key Bindings"
+    },
+    "createNewSet": "Creează set nou",
+    "selectOverlay": "Alege overlay",
+    "duplicateSet": "Dublează set",
+    "advancedSettings": {
+      "welcomeOverlayTitle": "Arată overlay de bun venit",
+      "welcomeOverlayDescription": "Afișează un overlay de bun venit când pornește VR. Dispare automat după câteva secunde. Ajută utilizatorii noi să confirme că RaceLabVR rulează, mai ales dacă overlay-urile sunt inițial în afara câmpului vizual.",
+      "performanceAndScaling": "Performanță & Scalare",
+      "fpsLimit": "Limită FPS",
+      "worldLockedPositionsTitle": "Folosește poziții blocate în lume (OpenXR)",
+      "worldLockedPositionsDescription": "Această proprietate este activă implicit. Dezactivarea acționează ca soluție pentru Varjo Base v4.4 și versiunile ulterioare, care au un bug ce determină overlay-urile blocate în lume să apară în poziția greșită sau deloc.\n\nCând este dezactivat, stratul API OpenXR va converti pozițiile relative la lume în poziții relative la cap la fiecare cadru, transmițând overlay-urile ca overlay-uri blocate pe cap.",
+      "fpsLimitDescription": "Limitează FPS-ul redării overlay-urilor. Nu afectează FPS-ul jocului.",
+      "mouse": "Mouse",
+      "resolutionScale": "Scară rezoluție",
+      "resolutionScaleDescription": "Controlează factorul de scalare al rezoluției overlay-ului. O valoare de 1 înseamnă fără scalare. Creșterea valorii scalează atât lățimea cât și înălțimea, mărind numărul total de pixeli pătratic — rezultând un consum semnificativ mai mare de VRAM. Schimbarea acestei valori peste 1 este utilă în principal pentru utilizatorii cu căști Varjo, deoarece Varjo efectuează o scalare de calitate scăzută la compozitarea overlay-urilor. Pe alte căști, creșterea valorii poate îmbunătăți claritatea textului și marginile clare, dar nu este în general recomandată din cauza consumului excesiv de VRAM.",
+      "invertYAxis": "Inversează axa Y",
+      "positionSensitivity": "Sensibilitate poziție",
+      "enableOpenXRDescription": "Activează suportul OpenXR",
+      "invertYAxisDescription": "Inversează axa Y pentru controalele mouse-ului (poziționarea overlay-urilor)",
+      "positionSensitivityDescription": "Sensibilitatea mouse-ului pentru poziționarea overlay-urilor",
+      "rotationSensitivity": "Sensibilitate rotație",
+      "rotationSensitivityDescription": "Sensibilitatea mouse-ului pentru rotirea overlay-urilor",
+      "mouseWheelDelta": "Delta roată mouse",
+      "mouseWheelDeltaDescription": "Sensibilitate pentru intrarea rotii mouse-ului (ajustarea transparenței)",
+      "enableOpenXR": "Activează OpenXR"
+    },
+    "typeToFilter": "scrie pentru a filtra…",
+    "disable": "Dezactivează",
+    "delete": "Șterge",
+    "enable": "Activează",
+    "gazeBasedTransparency": "Transparență bazată pe privire",
+    "edit": "Editează",
+    "gazeBasedTransparencySettings": {
+      "start": "Start",
+      "end": "Final",
+      "title": "Distanță start/final [m]",
+      "minimumOpacity": "Opacitate minimă",
+      "description": "Overlay-urile devin mai transparente pe măsură ce privești mai departe de ele. Setează distanța la care aceasta începe și se termină. Transparența este interpolată între punctele de start și final și va atinge alfa minim la distanța finală. Distanța este cât de departe este overlay-ul față de centrul razei tale de privire, proiectat în spațiul 3D.",
+      "minimumOpacityDescription": "Setează cât de transparente devin overlay-urile când sunt estompate complet de distanță. 0 -> complet transparent (invizibil)."
+    },
+    "emptyDescription": "Nu au fost adăugate overlay-uri încă.",
+    "addSample": "Adaugă exemplu",
+    "empty": "Gol",
+    "overlaySetActive": "Acest set este <strong>activ</strong>",
+    "overlaySetsDescription": "Creează mai multe seturi de overlay-uri și comută între ele ușor chiar în timpul unei curse. Activează-le aici sau folosind <strong className=\"text-white/80\">keybindings</strong>.",
+    "activate": "Activează",
+    "disabled": "dezactivat",
+    "overlaySets": "Seturi overlay",
+    "autoStartVr": {
+      "title": "Pornire automată VR",
+      "description": "Lansează automat aplicația VR când pornește Racelab. Asta înseamnă că vei avea automat toate overlay-urile în căștile VR, configurate anterior, fără să apeși manual butonul VR în Racelab."
+    },
+    "addOverlay": "Adaugă overlay",
+    "gettingStartedBtnLabel": "Cum se folosește VR"
+  },
+  "keyBindingsSettingsPage": {
+    "initializingDevices": "se inițializează dispozitivele…",
+    "tabs": {
+      "overlayToggles": "Comutare overlay",
+      "misc": "Diverse",
+      "vr": "VR"
+    },
+    "title": "Key Bindings",
+    "bindings": "Bind-uri",
+    "subtitle": "Atribuie funcții importante la volan, cutii de butoane, tastatură sau orice alt dispozitiv de intrare.",
+    "stoppedDescription": "Componenta externă de key binding s-a oprit. Bind-urile nu vor funcționa până la repornire.",
+    "resetAll": "Resetează tot",
+    "stoppedTitle": "Avertisment:",
+    "devices": "Dispozitive",
+    "noInputDevicesFound": "Nu s-au găsit dispozitive de intrare. Sunt disponibile doar bind-uri de tastatură.",
+    "noDevices": "Fără dispozitive",
+    "searchPlaceholder": "caută…",
+    "restart": "Repornește"
+  },
+  "raceevents": {
+    "title": "Race Events",
+    "enable": {
+      "title": "Activează Race Events",
+      "text": "Activează sau dezactivează funcția Race Events. Când este dezactivată, fereastra va fi ascunsă și toate procesele în fundal se vor opri."
+    },
+    "subText": "Configurează setările de bază",
+    "position": "Poziție",
+    "gettingStartedBtnLabel": "Cum se folosește",
+    "autoOpen": {
+      "text": "Deschide fereastra race events când ești spectator și o închide când conduci.",
+      "title": "Deschidere & Închidere automată"
+    },
+    "welcomeDialog": {
+      "title": "Arată dialogul de bun venit",
+      "text": "Afișează din nou dialogul de bun venit data viitoare când deschizi fereastra Race Events."
+    },
+    "size": "Dimensiune",
+    "windowPosition": {
+      "title": "Poziție fereastră"
+    },
+    "resetPosition": "Resetează"
+  },
+  "gamebox": {
+    "folderDoesNotExist": "Folderul nu există",
+    "couldNotFindGameFolder": "Nu s-a putut găsi folderul jocului",
+    "error": "Eroare",
+    "gameNotDetected": "Jocul nu a fost detectat",
+    "setupComplete": "configurare completă",
+    "instructions": "Instrucțiuni",
+    "setupIncomplete": "configurare incompletă",
+    "gameRequiresManualSetup": "Jocul necesită configurare manuală"
+  },
+  "gameSetupSettingsPage": {
+    "help": "Ajutor",
+    "title": "Configurare joc",
+    "subText": "Configurează jocurile pentru ca racelab să primească date și să afișeze overlay-uri"
+  },
+  "configureButton": {
+    "documentation": "Documentație",
+    "openFolder": "Deschide folder",
+    "recheck": "Reverifică configurarea",
+    "configure": "Configurează"
+  },
+  "checkTag": {
+    "tooltip": "Pas manual. Racelab nu poate detecta automat starea acestui pas. Click pe acest tag pentru mai multe informații. Odată completat, poate fi ignorat."
+  },
+  "toolsManagerSettingsPage": {
+    "title": "Tools Manager",
+    "subText": "Lasă RaceLab să se ocupe de pornirea și oprirea tool-urilor terțe pentru tine.",
+    "readGuide": "Citește ghidul",
+    "quickAdd": {
+      "label": "tool-uri detectate - adăugare rapidă"
+    },
+    "apps": {
+      "label": "aplicații ({{count}})",
+      "description": "Aplicațiile din această listă sunt pornite și oprite de RaceLab pe baza programului configurat de tine.",
+      "addBtn": "Adaugă",
+      "emptyTitle": "Nicio aplicație configurată",
+      "emptyDescription": "Click pe \"Adaugă\" pentru a adăuga manual una, sau folosește adăugarea rapidă de mai sus dacă sunt detectate tool-uri.",
+      "freeLimitNotice": "{{count}} / {{limit}} pe Free.",
+      "freeLimitTooltip": "Utilizatorii Free pot configura până la {{limit}} aplicații. Fă upgrade la Pro pentru număr nelimitat.",
+      "upgradeForUnlimited": "Upgrade pentru nelimitat"
+    },
+    "closeWhileDriving": {
+      "label": "închise în timpul condusului ({{count}})",
+      "description": "Aplicațiile din această listă sunt închise automat ori de câte ori pornește un sim.",
+      "addBtn": "Adaugă",
+      "emptyTitle": "Nicio aplicație configurată pentru a fi închisă în timpul condusului",
+      "emptyDescription": "Util pentru aplicații care nu ar trebui să ruleze cât timp un sim este pornit."
+    },
+    "card": {
+      "statusRunning": "Pornit",
+      "statusStopped": "Oprit",
+      "statusNotRunning": "Nu rulează",
+      "triggerLabel": "Declanșator",
+      "triggerCloseOnSim": "Închis când pornește orice sim",
+      "startLabel": "Pornire",
+      "stopLabel": "Oprire",
+      "simsLabel": "Sim-uri",
+      "instancesCount": "{{count}} instanțe",
+      "actionStart": "Pornește",
+      "actionStop": "Oprește",
+      "actionCloseNow": "Închide acum",
+      "actionNotRunning": "Nu rulează",
+      "actionEdit": "Editează",
+      "actionDelete": "Șterge",
+      "actionDrag": "Trage pentru a reordona",
+      "delayBefore": "înainte de start",
+      "delayAfter": "după start",
+      "delayTooltip": "Întârzieri pornire automată configurate pentru această aplicație"
+    },
+    "editDialog": {
+      "addTitle": "adaugă aplicație",
+      "editTitle": "editează aplicație",
+      "tabGeneral": "General",
+      "tabAdvanced": "Avansat",
+      "name": "Nume",
+      "namePlaceholder": "Nume tool",
+      "enabled": "Activat",
+      "executablePath": "Calea executabilului",
+      "executablePathPlaceholder": "Calea către executabil",
+      "btnBrowse": "Caută",
+      "btnFromRunning": "Din cele care rulează...",
+      "autoStart": "Pornire automată",
+      "autoStop": "Oprire automată",
+      "simFilter": "Filtru Sim (gol = toate sim-urile)",
+      "cancel": "Anulează",
+      "save": "Salvează",
+      "arguments": "Argumente",
+      "argumentsPlaceholder": "Argumente linie de comandă (opțional)",
+      "workingDirectory": "Director de lucru",
+      "workingDirectoryPlaceholder": "Lasă gol pentru a folosi directorul executabilului",
+      "terminationMode": "Mod terminare",
+      "terminationModeHelp": "Graceful este recomandat deoarece permite tool-ului să se închidă curat. Dacă un tool nu răspunde, Force și Force by name vor rezolva treaba.",
+      "sendCloseTwice": "Trimite semnalul de închidere de două ori",
+      "sendCloseTwiceHelp": "Unele tool-uri se minimizează în tray la primul semnal de închidere. Activează asta pentru a trimite un al doilea semnal după o întârziere.",
+      "secondCloseDelay": "Întârziere înainte de al doilea close (secunde)",
+      "autoMinimize": "Minimizează automat fereastra",
+      "autoMinimizeHelp": "Minimizează fereastra tool-ului după ce se deschide.",
+      "autoMinimizeDelay": "Întârziere minimizare (secunde)",
+      "stopFlash": "Oprește pâlpâirea taskbar-ului",
+      "stopFlashHelp": "Șterge pâlpâirea taskbar-ului după minimizare.",
+      "stopFlashDelay": "Întârziere oprire pâlpâire (secunde)",
+      "preStartDelay": "Întârziere înainte de pornire (ms)",
+      "preStartDelayHelp": "Așteaptă acest interval înainte de a lansa aplicația. Util dacă depinde de altceva care trebuie să pornească mai întâi.",
+      "postStartDelay": "Întârziere după pornire (ms)",
+      "postStartDelayHelp": "Așteaptă acest interval după lansare înainte de a porni următoarea aplicație. Util pentru tool-uri care au nevoie de un moment pentru a se inițializa.",
+      "protectedError": "RaceLab nu se poate gestiona singur - alege altă aplicație."
+    },
+    "closeDialog": {
+      "addTitle": "adaugă aplicație de închis în timpul condusului",
+      "editTitle": "editează aplicația de închis în timpul condusului",
+      "description": "Această aplicație va fi închisă automat ori de câte ori pornește un sim.",
+      "namePlaceholder": "Nume aplicație",
+      "appToClose": "Aplicația de închis",
+      "appToClosePlaceholder": "Calea către executabil, sau doar MyApp.exe",
+      "appToCloseHelp": "Identificat după numele imaginii. Calea completă nu este necesară.",
+      "terminationModeHelp": "Graceful este recomandat. Folosește Force sau Force by name dacă aplicația nu răspunde.",
+      "protectedError": "RaceLab nu se poate închide singur - alege altă aplicație."
+    },
+    "startupMode": {
+      "manual": "Manual",
+      "withRacelab": "Cu RaceLab",
+      "withSim": "Cu Sim"
+    },
+    "shutdownMode": {
+      "manual": "Manual (lasă pornit)",
+      "withRacelab": "Cu RaceLab",
+      "withSim": "Cu Sim"
+    },
+    "terminationMode": {
+      "graceful": "Graceful (trimite semnal procesului)",
+      "forceTree": "Force",
+      "forceByName": "Force by name"
+    },
+    "picker": {
+      "title": "alege un proces care rulează",
+      "searchPlaceholder": "Caută după nume sau cale...",
+      "loading": "Se încarcă procesele...",
+      "loadError": "Nu s-au putut enumera procesele: {{error}}",
+      "noMatches": "Niciun proces care să corespundă.",
+      "instancesCount": "{{count}} instanțe",
+      "pidLabel": "pid {{pid}}",
+      "pathNotAccessible": "Calea nu este accesibilă (proces de sistem)",
+      "showSystemProcesses": "Arată procesele de sistem (fără cale)",
+      "filteredCount": "{{filtered}} din {{total}}",
+      "cancel": "Anulează"
+    }
+  }
+}

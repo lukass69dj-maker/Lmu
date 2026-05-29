@@ -1,0 +1,32 @@
+{
+    "main": {
+        "pageTitle": "presentear assinatura racelab",
+        "paymentinfo": {
+            "title": "Informações importantes",
+            "content": "Todos os presentes do Racelab são pagamentos únicos — você será cobrado apenas uma vez e nenhum pagamento recorrente será feito."
+        },
+        "sectionchoosegift": "escolha um presente",
+        "sectionchooseuser": "escolha um usuário",
+        "infotext": "Você pode presentear uma assinatura do Racelab para qualquer um dos seus usuários do Racelab: fazendo um pagamento único, você pode presentear 3 meses, 6 meses ou um ano inteiro. Vamos informar seu amigo sobre o presente na forma de um grande anúncio na tela do painel dele.",
+        "period": {
+            "xyear": "[num] ano",
+            "xmonths": "[num] meses",
+            "xlifetime": "vitalício"
+        }
+    },
+    "result": {
+        "success": {
+            "message": "você presenteou [packageName] de assinatura racelab para [giftedUser]",
+            "submessage": "Vamos avisá-lo e adicionar isso à conta imediatamente. Obrigado por presentear o Racelab Pro!"
+        },
+        "cancelled": {
+            "message": "Ops, parece que seu plano de presente bateu no freio!",
+            "submessage": "Caso tenha alguma dúvida, envie um e-mail para support@racelab.app ou nos encontre no Discord para obter ajuda!"
+        }
+    },
+    "giftnotification": {
+        "messsage": "Você recebeu [giftedPackage] de assinatura PRO do Racelab de [gifterUserName]",
+        "submesssage": "Seu amigo <span>[gifterUserName]</span> presenteou você com [giftedPackage] de assinatura do Racelab. <br /> Por isso, ativamos a assinatura PRO na sua conta a partir de agora! <br /> Você pode ver os detalhes da sua assinatura na página de assinaturas.",
+        "closeButtonLabel": "Aceitar e fechar"
+    }
+}

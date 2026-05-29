@@ -1,0 +1,66 @@
+{
+  "friendsLapTimes": {
+    "showBestLaptimesFilter": {
+      "best0": "B0",
+      "best0Tooltip": "Voeg geen beste rondetijd toe aan de lijst",
+      "best1": "B1",
+      "best1Tooltip": "zet 1 beste rondetijd op de lijst",
+      "best3": "B3",
+      "best3Tooltip": "zet 3 beste rondetijden op de lijst",
+      "best5": "B5",
+      "best5Tooltip": "zet 5 beste rondetijden op de lijst"
+    },
+    "tableColumns": {
+      "delta": "Delta",
+      "friendsDelta": "Delta van vrienden",
+      "iRating": "iRating",
+      "laptime": "Rondetijd",
+      "name": "Naam"
+    },
+    "title": "Vrienden"
+  },
+  "lapTimeTypes": {
+    "qualiLaptimeAverage": "Gemiddelde kwalificatie rondetijd",
+    "qualiLaptimeBest": "Beste kwalificatie rondetijd",
+    "raceLaptimeAverage": "gemiddelde race rondetijd",
+    "raceLaptimeBest": "beste race rondetijd"
+  },
+  "paceGraph": {
+    "averagePace": "Gemiddeld snelheid",
+    "badPace": "Langzaam",
+    "fastPace": "Snel",
+    "noPace": "Geen snelheid",
+    "offPace": "Niet op snelheid"
+  },
+  "raceStatsTab": {
+    "mostRacesTable": {
+      "columns": {
+        "races": "Races"
+      }
+    },
+    "mostWinsTable": {
+      "columns": {
+        "irating": "iRating",
+        "name": "Naam",
+        "wins": "Overwinningen"
+      }
+    },
+    "overallIncidentsTable": {
+      "columns": {
+        "incidents": "Inc."
+      }
+    },
+    "positionsGainedTable": {
+      "columns": {
+        "gained": "Gestegen"
+      }
+    },
+    "top5HypeTable": {
+      "columns": {
+        "top5": "Top5"
+      }
+    }
+  },
+  "thisWeekIsOnlyForPro": "Voor de gegevens van deze week is een Pro-lidmaatschap vereist.",
+  "requireProMembership": "Pro-lidmaatschap vereist"
+}

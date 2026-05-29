@@ -1,0 +1,248 @@
+{
+  "discordBtnLabel": "discord szerver",
+  "helpOnDiscord": "Segítünk a discord szerverünkön:",
+  "moduleInformation": "Extra segítségre van szükséged, esetleg ötleteid is vannak?",
+  "topics": {
+    "FIRST_STEPS": {
+      "accContent": [
+        "Mit kell változtatnom az ACC-ben, hogy az alkalmazás teljesen kompatibilis legyen?",
+        "A következő beállítások elengedhetetlenek ahhoz, hogy az alkalmazás problémamentesen működjön.",
+        "Az ACC-nek windowed (fullscreen) módban kell futnia. Kövesd ezeket a lépéseket:",
+        "Indítsd el az ACC-t",
+        "Menj az <strong>options</strong>-be",
+        "Válaszd ki a <strong>video</strong>-t",
+        "Állítsd a FULLSCREEN-t <strong>DISABLED</strong>-re",
+        "Végül pedig kapcsold be a telemetriát:",
+        "Nyisd meg a fájlkezelőt",
+        "Navigálj ide:",
+        "Nyisd meg a fájlt, és módosítsd a tartalmát a következőre:",
+        "Ha már fut az ACC, lépj ki a játékból és indítsd újra a RaceLab-ot is"
+      ],
+      "f1Content": [
+        "Mit kell változtatnom az F1-ben, hogy az alkalmazás teljesen kompatibilis legyen?",
+        "A következő beállítások elengedhetetlenek ahhoz, hogy az alkalmazás problémamentesen működjön.",
+        "Az F1-nek windowed (fullscreen) módban kell futnia. Kövesd ezeket a lépéseket:",
+        "Indítsd el az F1-et",
+        "Válaszd ki a <strong>Game options</strong>-t",
+        "Menj a <strong>Settings</strong>-be",
+        "Válaszd ki a <strong>Graphics Settings</strong>-et",
+        "Válaszd ki a <strong>Video Mode</strong>-ot",
+        "Állítsd a <strong>Display Mode</strong>-ot <strong>Windowed(fullscreen)</strong> módba",
+        "Végül pedig kapcsold be a telemetriát:",
+        "Indítsd el az F1-et",
+        "Válaszd ki a <strong>Game options</strong>-t",
+        "Menj a <strong>Settings</strong>-be",
+        "Válaszd ki a <strong>Telemetry Settings</strong>-et",
+        "Állítsd be az <strong>UDP Format</strong>-ot a legujabb verziora. Ha F1 2023-al jatsszol akkor allitsd az UDP verziot <strong>2022</strong>-ra vagy <strong>2023</strong>-ra",
+        "Állítsd az <strong>UDP Rate</strong>-t <strong>60Hz</strong>-re"
+      ],
+      "iRacingContent": [
+        "Mit kell változtatnom az iRacingben, hogy az alkalmazás teljesen kompatibilis legyen?",
+        "A következő beállítások elengedhetetlenek ahhoz, hogy az alkalmazás problémamentesen működjön.",
+        "Állítsd be az iRacinget windowed és borderless módba. A játékon belül a <strong>Graphics</strong> lapon találod meg. Vedd ki a pipát a <strong>Full Screen</strong> és a <strong>Border</strong> beállítások mellől. (Vizuálisan nem lesz különbség. Az ablakos szegély nélküli mód pontosan úgy néz ki, mint a teljes képernyős mód. A változtatás után mindenképp indítsd újra az iRacinget.)",
+        "Állítsd a <strong>Max Cars</strong>-ot <strong>63</strong>-ra (ez nem befolyásolja a teljesítményt, ez a beállítás csupán arra vonatkozik, hogy hány pilótától kapsz adatot az iracingtől)",
+        "Abban az esetben, ha problémáid vannak a rangsorral és a pozíciókkal, győződj meg arról, hogy beállítottad a hálózati beállításokat az iracingben. Ez az iracing weboldalán az <i>account</i> oldalon található. A <i>Connection Type</i> értéket állítsd 1 Mbit/s-re."
+      ],
+      "title": "Első lépések",
+      "rfactor2Content": [
+        "Mit kell megváltoztatnom az rFactor 2-ben, hogy az alkalmazás teljes mértékben kompatibilis legyen?",
+        "Az alábbi beállítások létfontosságúak az alkalmazás hibamentes működéséhez.",
+        "Töltsd le a DLL fájlt:",
+        "Másold be a fájlt a steam mappádba az alábbi elérési útvonalra:",
+        "Indítsd el az rFactor 2 játékot",
+        "Kattints a beállítások ikonjára",
+        "Győződj meg róla, hogy a GAMEPLAY/JÁTÉK fülön vagy",
+        "A PLUGINEK résznél kapcsold be a <strong>rFactor2SharedMemoryMapPlugin.dll</strong> lehetőséget",
+        "Navigálj a GRAFIKA részhez",
+        "A DISPLAY résznél válaszd ki a <strong>borderless</strong> opciót a videó módhoz",
+        "Indítsd újra az rFactor 2 játékot"
+      ],
+      "assettocorsa": {
+        "title": "Mit kell tennem hogy beállítsam a Racelab-ot Assetto Corsa-hoz?",
+        "step1": {
+          "title": "Racelab Library Plugin Telepítés",
+          "content2": "Kicsomagolás és bemásolás a következő mappába a saját számítógépen:",
+          "content": "AC plugin letöltés itt:"
+        },
+        "step2": {
+          "content": "Indítsd el az Assetto Corsa játékot és kattints a 'Main Menu'-re:",
+          "content2": "Kattints az 'options' menüre:",
+          "content3": "Kattints a 'general' almenüre:",
+          "content4": "RacelabLib plugin engedélyezés:",
+          "titl": "Játék beállítások: 'Enable Plugin'",
+          "content5": "Assetto Corsa játék újraindítása"
+        }
+      },
+      "lmu": {
+        "title": "Mit kell tennem a Le Mans Ultimate játékban, hogy az alkalmazás teljesen kompatibilis legyen?",
+        "copyToSteamFolder": "Másold a filet a steam mappádba a következő elérési útvonalra:",
+        "findAndEdit": "Keresd meg és nyisd meg a következő filet szerkesztésre:",
+        "downloadDll": "dll file letöltése:",
+        "addRacelabPlugin": "Add hozzá a racelab plugint a fájlhoz a következő módon:",
+        "saveAndStartGame": "Győződj meg róla, hogy a fájl el van mentve, majd indítsd el a játékot.",
+        "subtitle": "A következő beállítások elengedhetetlenek ahhoz, hogy az alkalmazás problémamentesen működjön.",
+        "restartGame": "játék újraindítása",
+        "clickOnSettingsMenu": "Kattints a beállítások gombra",
+        "windowModeToBorderless": "ablak mód beállítása keret nélkülire",
+        "verticalSyncToVideo": "vertikális szinkronizáció beállítása videóra",
+        "goToGraphicsMenu": "kattints a grafikai beállítások menüre",
+        "removeRfactor2PluginOption1": "Ha nincs ott, nincs teendő",
+        "downloadCustomPluginConfig": "(opcionális) Ha nincs ilyen fájlod, letöltheted a következő linkről:",
+        "removeRfactor2Plugin": "Fontos! Ellenőrizd hogy a 'rFactor2SharedMemoryMapPlugin64' szerepel-e a konfigurációs fájlban.",
+        "removeRfactor2PluginOption2": "Ha szerepel benne, akkor tíltsd le az Enable = 0 beállítással, vagy távolítsd el teljesen"
+      },
+      "ams2Content": [
+        "Mit szükséges változtatnom az AMS2-ben, hogy az alkalmazás teljesen kompatibilis legyen?",
+        "'Borderless' mód beállítása a grafikus beállításoknál",
+        "Kattints a 'Options' menüre",
+        "Kattints a 'Graphics & Performance' lehetőségre",
+        "Engedélyezd a 'Borderless' lehetőséget az 'Window Mode'-nál",
+        "Állítsd az UPD és 'Shared Memory' beállítást a következőre",
+        "Kattints a 'Options' menüre",
+        "Kattints a 'System' lehetőségre",
+        "Állítsd be a 'Used Shared Memory' a 'Project CARS 2'-nek",
+        "Állítsd az 'UDP Frequency'-r 'Off'-ra",
+        "Állítsd az 'UDP Protocol Version'-t 'Project CARS 2'-re"
+      ]
+    },
+    "HOW_MUCH_RESOURCES_WE_USE": {
+      "contents": [
+        "Mennyi erőforrást/CPU-t használ ez az alkalmazás?",
+        "Az alkalmazás úgy készült, hogy CPU-, memória- és GPU-hatékony legyen.",
+        "Mindannyian tudjuk, hogy az iRacing mennyire erőforrásigényes, ezért elengedhetetlen, hogy a felületalkalmazásunk a lehető legkevesebb erőforrást használja",
+        "Jelenleg az alkalmazás nem használ több, mint 1-5% CPU-t egy átlagos processzoron (i5-i7)",
+        "A pontos tesztelés egy AMD 3950 CPU-n történt",
+        "<strong>3 felület futtatása</strong> (Rangsor, Relatív, műszerfal) jelenleg <strong>1.5% CPU-t használ</strong>."
+      ],
+      "title": "Mennyi erőforrást/CPU-t használ ez az alkalmazás?"
+    },
+    "HOW_TO_CONFIGURE": {
+      "contents": [
+        "Hogyan tudom beállítani a felületeimet?",
+        "Minden felület testreszabható. Ez azt jelenti, hogy meg tudod változtatni, milyen információ jelenjen meg a felületen.",
+        "Minden felületnek lesz egy előnézete a képernyő tetején, hogy pontosan tudd, mit változtattál rajta. A kiemelt területen találod az előnézetet:",
+        "Minden felületnek van egy testreszabható felülete, ahol meg tudod változtatni a beállításait. A testreszabás a felület oldalának alján található. <br /> Például a <strong>Relatív Pozícióknál</strong> a kiemelt területen tudod változtatni a felületed beállításaid:",
+        "A beállítások általában több oldalra vannak szétbontva, hogy könnyebben megtaláld, amit keresel.",
+        "Minden egyes alkalommal, amikor megváltoztatsz egy beállítást, az azonnal érvénybe lép minden megnyitott felületen. Ez azt jelenti, hogy nem kell ki-be lépni a felületeidből, hanem menet közben is tudod állítani."
+      ],
+      "title": "Hogy tudom testreszabni a felületeimet?"
+    },
+    "HOW_TO_REPORT_BUG": {
+      "contents": [
+        "Hogyan jelenthetek egy hibát?",
+        "Lépj be a discord szerverünkre:",
+        "RaceLab discord csatorna",
+        "Keresd meg a <strong>#report-bug</strong> csatornát, és küldd el a hibát, amit találtal. Kérlek, próbáld meg minél pontosabb leírni a hibát."
+      ],
+      "title": "Hogyan jelenthetek egy hibát?"
+    },
+    "HOW_TO_SEND_SUGGESTIONS": {
+      "contents": [
+        "Hogy küldhetem el az ötleteimet?",
+        "Ennek a legegyszerűbb módja a discord szerverünk használata:",
+        "RaceLab discord csatorna",
+        "Keresd meg a <strong>#suggestions</strong> csatornát, és küldd el az ötletedet.",
+        "Hiszünk a közösség erejében, ezért kérlek, ha felmerül egy ötlet, amitől jobb lehet az alkalmazás, mindenképp oszd meg velünk."
+      ],
+      "title": "Hogy küldhetem el az ötleteimet?"
+    },
+    "HOW_TO_UPDATE_THE_APP": {
+      "contents": [
+        "Hogy tudom frissíteni a RaceLab alkalmazást?",
+        "Két módon lehetséges: automatikusan vagy manuálisan.",
+        "<i>Automatikus frissítések:</i> Amikor egy új verzió elérhető, az alkalmazás letölti azt a háttérben. Amint a frissítés készen áll, az alkalmazás tetején megjelenik egy értesítési sáv, amely jelzi, hogy egy új frissítés érhető el. Miután rákattintasz a letöltés gombra az értesítési sávban, az alkalmazás elkezdi frissíteni magát.",
+        "<i>Manuális frissítések:</i> A RaceLab weboldal használatával, a letöltés gombra kattintva:",
+        "link"
+      ],
+      "title": "Hogy tudom frissíteni az appot?"
+    },
+    "HOW_TO_USE_OVERLAYS": {
+      "hotToUseOverlayAsStreamer": [
+        "Hogy használhatom a felületeket streamerként?",
+        "Kattints a <strong>Felület</strong> menüre",
+        "Válassz egy felületet (például: <strong>Relatívok</strong>)",
+        "Másold ki a felület oldalon található URL-t. Például:",
+        "Ha külön streamer PC-t használasz, egyszerűen változtasd meg a <strong>localhost</strong> beállítást a PC-d IP címére. Például, ha a nem streamelésre használd PC-d IP címe <strong>192.168.1.15</strong>, akkor azon a PC-n amiről streamelsz, a következő URL-el kell a felületet betöltened:",
+        "Ha OBS-t vagy hasonló alkalmazást használsz közvetítésre, szimplán hozzáadhatsz egy új böngeszőforrást és beillesztheted az előző URL-t",
+        "Indítsd el a játékot (csatlakozz egy sessionhöz)",
+        "Amint betölt a játék, a felület meg fog jelenni a képernyőn."
+      ],
+      "howToUseLayouts": [
+        "Hogy érdemes használnom az <strong>elrendezéseket</strong>?",
+        "Az elrendezések egyszerűvé teszik a felületeid rendszerezését, és különféle felületeket is beállíthatsz a különböző sessionökhöz. Az elrendezések segítségével beállíthatod, hogy melyik felület nyíljon meg különböző sessionökben. A következő lépések csak egy rövid betekintést adnak. Az elrendezések összetettek és tele vannak különböző beállításokkal, mindenképp ajánljuk, hogy magadtól fedezd fel a lehetőségeket és/vagy nézd meg a videónkat a használatukról.",
+        "Link a videóhoz",
+        "Kattints az <strong>Elrendezések</strong> menüre",
+        "Készíts, vagy nyiss meg egy elrendezést az elrendezéslistáról",
+        "Válaszd ki, melyik képernyőn nyíljon meg az elrendezés",
+        "Állítsd be a képernyőd felbontását",
+        "A felületlistáról adj hozzá vagy helyezz át felületeket az elrendezésszerkesztőhöz.",
+        "Kattints az 'Elrendezés megnyítása' gombra hogy megnyisd az átlátszó elrendezés ablakot",
+        "Indítsd el a játékot (csatlakozz egy sessionhöz)",
+        "Amint betölt a játék, az elrendezések meg fognak jelenni a képernyőn. A elrendezéseket nem tudod mozgatni, mindig le vannak zárva."
+      ],
+      "howToUseOverlays": [
+        "Hogy használhatom a felületeket",
+        "Két módja van a felületek használatának. Használhatod őket <strong>különállóan</strong> vagy az <strong>elrendezések</strong> segítségével."
+      ],
+      "howToUseStandaloneOverlays": [
+        "Hogy használhatom a <strong>különálló</strong> felületeket?",
+        "Kattints a <strong>Felület</strong> menüre",
+        "Válassz egy felületet (például <strong>Relatív</strong>)",
+        "Kattints a felület megnyitása gombra, hogy megnyisd az átlátszó ablakot, melyben a felület fut",
+        "Indítsd el a játékot (lépj be egy sessionbe)",
+        "Amint betölt a játék, a felület meg fog jelenni a képernyőn. Kattints a felületre es húzd az egereddel a számodra megfelelő pozícióba",
+        "Zároldd le a felület helyzetét a (zárolás/feloldás) gombbal."
+      ],
+      "title": "Hogy használhatom a felületeket?"
+    },
+    "HOW_TO_USE_VR_INTEGRATION": {
+      "credits": ["A natív VR alkalmazást köszönjük:"],
+      "editMode": [
+        "Szerkesztés mód",
+        "Mozgatás balra - jobbra - fel - le",
+        "Kattints a bal egérgombbal és tarts lenyomva az ablak balra, jobbra, le és felfordításához az iRacing HUD síkján. Miközben lenyomva tartod a bal egérgombot, kattins a középső (görgő) gombbal, hogy visszaállítsd a forgatást és mélységet alapbeállításokra.",
+        "Kattins a középső (görgő) gombbal, hogy visszaállítsd a fordítást és mélységet alapbeállításokra.",
+        "Menj közelebb - távolabb",
+        "Miközben lenyomva tartod a bal egérgombot Fordítás módban, tartsd lenyomva a jobb gombot is. A szegély NARANCSSÁRGÁRA változik, és ilyenkor módosíthatod a felület mélységet az iRacing síkján.",
+        "Ezután mozgasd az egeret fel és le a felület oda-vissza mozgatásához.",
+        "A visszaállításhoz Fordítás módban tartsd lenyomva a bal gombot és nyomd meg a középső gombot, ezzel visszaállítva a fordítást és mélységet.",
+        "Forgatás",
+        "Lépj be a Forgatás szerkesztése módba, tartsd nyomva a középső egérgombot, ilyenkor az egér RÓZSASZÍNRE változik.",
+        "A középső gomb nyomva tartásával tudod változtatni a felület forgatását és dőlésszögét.",
+        "Visszaállíthatod a forgatást, ha megnyomod a jobb egérgombot, miközben lenyomva tartod a középső egérgombot."
+      ],
+      "howToUseIt": [
+        "Használata",
+        "VR mód aktiválása",
+        "Először aktiválnod kell a VR módot.",
+        "A VR mód jelenleg globális beállítás, ami azt jelenti, hogy miután bekapcsoltad, a többi felületen is aktív lesz. Később ezt sokkal testreszabhatóbbá tesszük.",
+        "Első futtatás",
+        "Miután először elindítottad, a Felületek mindig a nézőpont közepén fognak megjelenni.",
+        "Szerkesztőmód",
+        "A Felületek ablak szerkesztéséhez nyomd le kétszer a TAB gombot.",
+        "Amikor szerkeszted, a felület körül egy sárga keret jelenik meg.",
+        "A következő ablak kiválasztásához nyomd le a TAB gombot. Az alkalmazás ki fog lépni a Szerkesztőből az utolsó felület után."
+      ],
+      "howToUseOverlaysInVr": ["Hogyan használhatok felületeket VR-ben?", "Gyors magyarázat videóval:"],
+      "installation": [
+        "Telepítés",
+        "Csak 1 követelmény van:",
+        "A VR mód használata előtt győződj meg arról, hogy a következő szoftver telepítve van a PC-dre:"
+      ],
+      "tips": [
+        "Tippek",
+        "Minőség a VR-ban",
+        "A VR legjobb minőségének elérése érdekében állítsd a felület betűméretét a maximumra."
+      ],
+      "title": "Hogyan használhatok felületeket VR-ben?"
+    },
+    "WHAT_KEYBOARD_SHORTCUTS_AVAILABLE": {
+      "contents": [
+        "Milyen gyorsgombok érhetőek el az alkalmazásban?",
+        "A gyorsgombokat és billentyűparancsokat a beállításokban találod, a \"Gombok és billentyűparancsok\" oldalon:",
+        "link"
+      ],
+      "title": "Milyen gyorsgombok vannak az alkalmazásban?"
+    }
+  }
+}

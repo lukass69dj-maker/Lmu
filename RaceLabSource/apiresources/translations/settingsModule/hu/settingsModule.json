@@ -1,0 +1,397 @@
+{
+  "appSettingsPage": {
+    "enableHardwareAcceleration": "hardveres gyorsítás engedélyezése",
+    "enableHardwareAccelerationTooltip": "Ha a felületeid nem átlátszóak (teljes fekete háttér minden felületen), akkor ajánlott kikapcsolni a hardveres gyorsítást",
+    "notifications": {
+      "resetCache": {
+        "content": "Az alkalmazás gyorsítótára kiürült. Kérlek, indítsd újra a RaceLabet.",
+        "title": "Beállítások"
+      }
+    },
+    "startMinimized": "indítás minimalizálva",
+    "startWithWindows": "indítás a windows-szal"
+  },
+  "connectionSettingsPage": {
+    "info1": "Ez a csatlakozási port a szimulátorhoz.",
+    "info2": "Szinte minden versenyszimulátor megad egy portot, amelyhez a RaceLab csatlakozhat. Ezt a számot kell megadnod, hogy az alkalmazás csatlakozhasson a szimulátorhoz.",
+    "info3": "Ezt az értéket általában a szimulátor menüjében, vagy egy adott helyen találod a fájlrendszeredben.",
+    "info4": "Ha nem vagy biztos benne, hol találod, kérlek, tekinsd meg a Segítség - első lépések oldalt, hogy megtudd, ez az érték hol található.",
+    "linkLabel": "link",
+    "notifications": {
+      "simCommandPassChanged": {
+        "content": "A „commandPasswordKey” beállításai megváltoztak. Az új beállítás alkalmazásához indítsd újra a RaceLabet.",
+        "title": "Beállítások"
+      },
+      "simConnPassChanged": {
+        "content": "A „connectionPassword” beállításai megváltoztak. Az új beállítás alkalmazásához indítsd újra a RaceLabet.",
+        "title": "Beállítások"
+      },
+      "simPortChanged": {
+        "content": "A csatlakozási port beállításai módosultak. Az új beállítás alkalmazásához indítsd újra a RaceLabet.",
+        "title": "Beállítások"
+      }
+    }
+  },
+  "keyAndButtonBindingsPage": {
+    "buttonBindings": {
+      "lockUnlockOverlays": "Felületek zárolása/feloldása",
+      "openCloseNamedOverlay": "{{name}} felület megnyitása/bezárása",
+      "showHideOverlaysAndLayouts": "Felületek es elrendezések megjelenítése/elrejtése",
+      "toggleVr": "VR bekapcsolása",
+      "cycledeltabarcomparisonmode": "összehasonlítási mód rotálása",
+      "recenterVr": "VR Középre Állítása",
+      "toggleVrDescription": "VR mód be- és kikapcsolása",
+      "recenterVrDescription": "HMD pozíció középre állítása",
+      "overlaySetCycleNext": "Következő overlay készlet váltása",
+      "overlaySetCycleNextDescription": "Váltás az overlay készletek között",
+      "overlaySetX": "Overlay beállítás {{name}}",
+      "overlaySetCyclePrevious": "Váltás az előző overlay készletre",
+      "overlaySetCyclePreviousDescription": "Váltás visszafelé az overlay készletek között",
+      "overlaySetXDescription": "Aktiváld az Overlay Készletet {{name}}",
+      "pressAnyButton": "Nyomj meg bármilyen gombot / billentyűt… 👀",
+      "chooseButton": "Kattints a felismert gombra/billentyűre a megerősítéshez:",
+      "bindingExistsToast": {
+        "title": "Gombbeállítás",
+        "content": "A gomb már hozzárendelve ehhez a parancshoz"
+      },
+      "assign": "Hozzárendelés",
+      "resetGForceMeter": "G-erőmérő visszaállítása",
+      "resetGForceMeterDescription": "Törli a G-erőmérő értékeit"
+    },
+    "resetButtonBindingsBtnLabel": "billentyűparancsok visszaállítása",
+    "restartNeededAlert": "Kérlek, indítsd újra a RaceLabet az összes új gyorsbillentyű aktiválásához!"
+  },
+  "overlaySettingsPage": {
+    "livePositionsInputTitle": "élő helyezések",
+    "livePositionsOffInformation": "A pozíciók csak akkor változnak, amikor áthaladsz a rajt/célvonalon. Ehhez az opcióhoz nem szükséges, hogy az autók számát 63-ra állítsd, bár erősen ajánlott.",
+    "livePositionsOffTitle": "Élő helyezések ki:",
+    "livePositionsOnInformation": "Az élő pozíciók segítségével azonnal láthatod a pozícióváltozásokat a verseny alatt. Ez azt jelenti, hogy nem kell várnod egy előzés után a pozíciód frissülésére. Annak érdekében, hogy ez megfelelően működjön, az autók számát 63-ra kell állítanod az iRacingben.",
+    "livePositionsOnTitle": "Élő helyezések be:",
+    "notifications": {
+      "resetOverlayPositions": {
+        "content": "A felületpozíciók visszaálltak az alapértelmezett beállításokra.",
+        "title": "Beállítások"
+      },
+      "resetOverlaySettings": {
+        "content": "A felületbeállítások visszaálltak az alapértelmezett beállításokra.",
+        "title": "Beállítások"
+      },
+      "resetVrSettings": {
+        "content": "A VR-konfiguráció visszaállt az alapértelmezett beállításokra.",
+        "title": "Beállítások"
+      }
+    },
+    "resetOverlayPositionsBtnLabel": "Felületpozíciók visszaállítása",
+    "resetOverlaySettingsBtnLabel": "Felületbeállítások visszaállítása",
+    "resetVrSettingsBtnLabel": "vr beállítások visszaállítása",
+    "telemetryRecordingInputTitle": "telemetriarögzítés",
+    "telemetryRecordingOffInformation": "Nem küldünk telemetriát a szervereinkre, nem fogod látni a leggyorsabb köridejeid telemetriáját más sessionökben, és a barátaid sem fogják látni a telemetriádat.",
+    "telemetryRecordingOffTitle": "Telemetria Rögzítés Ki:",
+    "telemetryRecordingOnInformation": "A leggyorsabb köröd telemetriája el lesz küldve a szervereinkre, így bármikor be tudjuk tölteni, amikor szükséges, és meg tudod osztani a barátaiddal a beviteli telemetria-összehasonlítás funkcióval.",
+    "telemetryRecordingOnTitle": "Telemetria Rögzítés Be:",
+    "nativeSimRelativesOnTitle": "Natív relatív időzítés bekapcsolva:",
+    "nativeSimRelativesTitle": "Natív relatív időzítés",
+    "nativeSimRelativesOffInformation": "Használd ezt, ha azt szeretnéd, hogy a Racelab relatív idő számítást használjon. Néhány szimulátor rendelkezik relatív időzítéssel a telemetriában, amely lehetővé teszi, hogy megtudd, mennyire van egymástól távol két autó, míg másoknak nincs ilyen. A Racelabnek saját implementációja van a relatív időzítésekhez, ha egy szimulátornak nincs ilyen metrikája. Nincs jó vagy rossz választás ebben a tekintetben, de fontos tudni, hogy a szimulátorban lévő relatív időzítések és a Racelab relatív időzítései soha nem fognak 100%-ban megegyezni. Ez nem azért van, mert a Racelab időzítései nem pontosak, hanem az időzítések sajátosságából adódik. Ez nem pontos metrika, mint a méter vagy a kilogramm. Ez egy sok változót figyelembe vevő számítás eredménye, amely \"másodpercben kifejezett relatív távolság\" metrikát eredményez.",
+    "nativeSimRelativesOffTitle": "Natív relatív időzítés kikapcsolva:",
+    "nativeSimRelativesOnInformation": "Ezt használd, ha azt szeretnéd, hogy a szimulátor saját relatív számítása legyen használva (ha rendelkezésre áll).",
+    "addOverlay": "Felület hozzáadása"
+  },
+  "streamingPage": {
+    "instruction": {
+      "enableChatRoles": "<strong>chat:olvasás</strong>, <strong>chat:szerkesztés</strong> engedélyezése",
+      "generateToken": "Token generálása",
+      "generateTokenBtn": "Token generálása",
+      "restartRacelab": "Indítsd újra a RaceLab-et",
+      "setAccessTokenHere": "access token beállítása",
+      "setChannelNameHere": "állítsd be a csatornád nevét (mindent kisbetűvel)",
+      "title": "Útmutató az access token megszerzéséhez"
+    },
+    "twitchAccessTokenInput": "Twitch Access Token",
+    "twitchChannelNameInput": "Twitch csatorna neve"
+  },
+  "tabs": {
+    "appSettings": "Alkalmazás beállításai",
+    "friends": "Barátok",
+    "keyAndButtonBindings": "Gombok és billentyűparancsok",
+    "streaming": "Közvetítés"
+  },
+  "driverTagsPage": {
+    "savedDriversTitle": "mentett versenyzőim",
+    "clickToLearnHowToGetStarted": "Kattints az alábbi gombra, hogy megtudd, hogyan kezdheted el használni ezt a funkciót...",
+    "recentlySeenDriversTitle": "nemrég látott",
+    "startTypingToFilter": "Kezdj el gépelni a szűréshez…",
+    "cannotAddMoreDrivers": "Nem tudsz további versenyzőket hozzáadni az ingyenes csomagban",
+    "refreshListButtonLabel": "Lista frissítése",
+    "addDriverButtonLabel": "Versenyző hozzáadása",
+    "cancelButtonLabel": "mégse",
+    "editButtonLabel": "szerkesztés",
+    "saveButtonLabel": "mentés",
+    "deleteDriverWarningMessage": "Biztosan törölni szeretnéd ezt a versenyzőt? Miután törölöd, már nem lehet visszaállítani",
+    "gettingStartedButtonLabel": "nézd meg hogyan menthetsz el versenyzőket",
+    "lockedFeatureNotificationText": "Az ingyenes felhasználók legfeljebb 5 versenyzőt menthetnek. További versenyzők mentéséhez pro tagságra lesz szükséged.",
+    "youHaventSavedAnyDriversText": "Úgy tűnik, hogy nem mentettél el egyetlen versenyzőt sem.",
+    "haventRacedWithAnyoneRecently": "Úgy tűnik, hogy nem versenyeztél mostanában senkivel.",
+    "whenYouJoinAllDriversWillAppear": "Amikor csatlakozol egy játék session-hez, az összes versenyző meg fog jelenni ezen a listán.",
+    "deleteButtonLabel": "törlés",
+    "deleteNoteWarningMessage": "Biztosan törölni szeretnéd ezt a megjegyzést? Miután törölöd, ezt később nem lehet visszaállítani",
+    "notesSectionLabel": "Megjegyzések"
+  },
+  "vrSettingsPage": {
+    "addOverlay": "Felület hozzáadása",
+    "autoStartVr": {
+      "title": "VR Automatikus Indítása",
+      "description": "A Racelab indítása automatikusan elindítja a VR alkalmazást. Ez azt jelenti, hogy automatikusan megkapod az összes korábban beállított felületet a VR headsetedben anélkül, hogy manuálisan megnyomnád a VR gombot a Racelabban."
+    },
+    "advancedSettings": {
+      "worldLockedPositionsDescription": "Ez a tulajdonság alapértelmezés szerint igaz. Ha hamisra állítjuk, az megoldásként szolgál a Varjo Base v4.4 és újabb verzióihoz, amelyekben egy hiba miatt a \"World Locked\" átfedések rossz helyen jelennek meg, vagy egyáltalán nem jelennek meg.\n\nHa hamisra van állítva, az OpenXR API réteg minden egyes képkockában a világra vonatkozó pozíciókat fejhez viszonyított pozíciókká alakítja, és a rögzített átfedéseket fejhez igazítva küldi be.",
+      "fpsLimitDescription": "Korlátozza a felület renderelés FPS-ét. Nem befolyásolja a játék FPS-ét.",
+      "performanceAndScaling": "Teljesítmény és Skálázás",
+      "fpsLimit": "FPS korlát",
+      "welcomeOverlayTitle": "Üdvözlő felület megjelenítése",
+      "welcomeOverlayDescription": "Üdvözlő felületet jelenít meg, amikor a VR elindul. Néhány másodperc után automatikusan eltűnik. Segít az első alkalommal használóknak megerősíteni, hogy a RaceLabVR működik, különösen, ha az átfedések kezdetben nem láthatók.",
+      "worldLockedPositionsTitle": "Használj \"World Locked\" pozíciókat (OpenXR)",
+      "mouse": "Egér",
+      "resolutionScale": "Felbontási arány",
+      "resolutionScaleDescription": "Irányítja a felület felbontásának méretezési arányát. Az 1-es érték azt jelenti, hogy nincs méretezés. Ennek az értéknek a növelése mind a szélességet, mind a magasságot méretezi, ami négyzetesen növeli a teljes pixel számot — így jelentősen magasabb VRAM használatot eredményez. Ennek az értéknek 1 fölé állítása főként a Varjo headset felhasználóknak előnyös, mivel a Varjo gyenge minőségű méretezést végez a felületek összetételénél. Más headsetek esetében ennek az értéknek a növelése javíthatja a szöveg élességét és a tiszta éleket, de általában nem ajánlott a túlzott VRAM használat miatt.",
+      "invertYAxis": "Y-tengely megfordítása",
+      "positionSensitivity": "Pozícióérzékenység",
+      "positionSensitivityDescription": "Egérérzékenység a pozicionáló felületekhez",
+      "invertYAxisDescription": "Invertálja az Y tengelyt az egérvezérléshez (felületek pozicionálása)",
+      "rotationSensitivityDescription": "Egérérzékenység a forgó felületekhez",
+      "rotationSensitivity": "Forgási érzékenység",
+      "mouseWheelDeltaDescription": "Érzékenység az egérgörgő bemenethez (átlátszóság állítása)",
+      "mouseWheelDelta": "Egérgörgő Delta",
+      "enableOpenXR": "Az OpenXR engedélyezése",
+      "enableOpenXRDescription": "Az OpenXR támogatás engedélyezése"
+    },
+    "overlaySetsDescription": "Hozz létre több felület készletet, és könnyedén válts közöttük akár verseny közben is. Aktiváld őket itt vagy a <strong className=\"text-white/80\">billentyűparancsok</strong> használatával.",
+    "settings": "Beállítások",
+    "reset": "VR konfiguráció alaphelyzetbe állítása",
+    "resetAll": "Mindent alaphelyzetbe állít",
+    "title": "VR beállítások",
+    "subText": "Állítsd be a felületeket, amelyeket a VR headsetedben látsz.",
+    "overlaysX": "Felületek{{name}}",
+    "notInstalled": "A <strong>RacelabVR</strong> nincs telepítve. Ez egy külön alkalmazás, amely szükséges a VR funkciók engedélyezéséhez.",
+    "overlays": "Felületek",
+    "download": "Letöltés",
+    "setX": "Beállítás {{name}}",
+    "createNewSet": "Új készlet létrehozása",
+    "tab": {
+      "advancedSettings": "Fejlett beállítások",
+      "keyBindings": "Gombbeállítások"
+    },
+    "duplicateSet": "Készlet duplázása",
+    "selectOverlay": "Felület kiválasztása",
+    "typeToFilter": "írj a szűréshez…",
+    "delete": "Törlés",
+    "enable": "Engedélyezés",
+    "disable": "Letiltás",
+    "gazeBasedTransparency": "Nézet alapú átlátszóság",
+    "gazeBasedTransparencySettings": {
+      "start": "Kezdés",
+      "end": "Vége",
+      "minimumOpacity": "Minimális átlátszóság",
+      "title": "Kezdő/Vége távolság [m]",
+      "description": "A felület egyre átlátszóbbá válnak, ahogy távolabb nézel tőlük. Állítsd be azt a távolságot, ahol ez elkezdődik és véget ér. Az átlátszóság a kezdő és a végpontok között interpolálódik, és a végső távolságnál eléri a minimális alfa értéket. A távolság azt jelenti, hogy a felület mennyire van eltolva a tekintet sugár(gaze eye), 3D térre vetítve.",
+      "minimumOpacityDescription": "Beállítja, hogy az átlátszó felületek mennyire válnak átlátszóvá, amikor teljesen elhalványulnak a távolság miatt. 0 -> teljesen átlátszó (láthatatlan)."
+    },
+    "edit": "Szerkesztés",
+    "addSample": "Minta Hozzáadása",
+    "empty": "Üres",
+    "overlaySetActive": "Ez a beállítás <strong>aktív</strong>",
+    "emptyDescription": "Még nincsenek hozzáadva felületek.",
+    "activate": "Aktiválás",
+    "disabled": "letiltva",
+    "overlaySets": "Felület Beállítások",
+    "gettingStartedBtnLabel": "Első lépések a VR-rel"
+  },
+  "keyBindingsSettingsPage": {
+    "restart": "Újraindítás",
+    "bindings": "Hozzárendelések",
+    "title": "Gombbeállítások",
+    "subtitle": "Kösd össze a fontos funkciókat a kormányoddal, gombboxaiddal, billentyűzeteddel vagy bármely más bemeneti eszközzel.",
+    "stoppedDescription": "A külső billentyűzet-hozzárendelési komponens leállt. A hozzárendelés nem fog működni, amíg újra nem indítják.",
+    "tabs": {
+      "misc": "Vegyes",
+      "overlayToggles": "Felület Kapcsolói",
+      "vr": "VR"
+    },
+    "resetAll": "Mindent alaphelyzetbe állít",
+    "stoppedTitle": "Figyelem:",
+    "noInputDevicesFound": "Nem található bemeneti eszköz. Csak billentyűzet-hozzárendelések érhetők el.",
+    "devices": "Eszközök",
+    "noDevices": "Nincsenek eszközök",
+    "initializingDevices": "eszközök inicializálása…",
+    "searchPlaceholder": "keresés…"
+  },
+  "raceevents": {
+    "title": "Verseny Események",
+    "enable": {
+      "title": "Versenyesemények engedélyezése",
+      "text": "Kapcsold be vagy ki a Verseny Események funkciót. Ha le van tiltva, az ablak eltűnik és minden háttérfeldolgozás leáll."
+    },
+    "subText": "Alapbeállítások konfigurálása",
+    "position": "Helyezés",
+    "gettingStartedBtnLabel": "Kezdő Lépések",
+    "autoOpen": {
+      "text": "Megnyitja a verseny események ablakát, amikor nézelődsz, és bezárja, amikor vezetsz.",
+      "title": "Auto. megnyitás és bezárás"
+    },
+    "size": "Méret",
+    "welcomeDialog": {
+      "text": "A következő alkalommal, amikor megnyitod a Verseny Események ablakot, ismét megjelenik az üdvözlő párbeszédablak.",
+      "title": "Üdvözlő párbeszédablak megjelenítése"
+    },
+    "windowPosition": {
+      "title": "Ablak pozíció"
+    },
+    "resetPosition": "Visszaállítás"
+  },
+  "gamebox": {
+    "folderDoesNotExist": "A mappa nem létezik",
+    "error": "Hiba",
+    "couldNotFindGameFolder": "Nem található a játék mappa",
+    "instructions": "Utasítások",
+    "setupIncomplete": "a beállítás hiányos",
+    "gameNotDetected": "A játék nem észlelhető",
+    "gameRequiresManualSetup": "A játék manuális beállítást igényel",
+    "setupComplete": "a beállítás kész"
+  },
+  "gameSetupSettingsPage": {
+    "title": "Játékbeállítások",
+    "subText": "Állítsd be a játékokat, hogy a Racelab adatokat kapjon és megjelenítse az overlayeket",
+    "help": "Segítség"
+  },
+  "configureButton": {
+    "openFolder": "Mappa megnyitása",
+    "documentation": "Dokumentáció",
+    "configure": "Beállítás",
+    "recheck": "Ellenőrizd újra a konfigurációt"
+  },
+  "checkTag": {
+    "tooltip": "Kézi beállítás. A Racelab nem tudja automatikusan észlelni ennek a lépésnek az állapotát. Kattints erre a címkére további információkért. Miután befejezted, figyelmen kívül hagyhatod."
+  },
+  "toolsManagerSettingsPage": {
+    "title": "Eszközkezelő",
+    "subText": "Bízd a RaceLabre a külső eszközeid indítását és leállítását a kényelmed érdekében.",
+    "readGuide": "Útmutató elolvasása",
+    "quickAdd": {
+      "label": "észlelt eszközök - gyors hozzáadás"
+    },
+    "apps": {
+      "label": "appok ({{count}})",
+      "description": "A listán szereplő appokat a RaceLab indítja és állítja le az általad beállított rend szerint.",
+      "addBtn": "Hozzáadás",
+      "emptyTitle": "Még nincs beállítva app",
+      "emptyDescription": "Kattints a „Hozzáadás” gombra a kézi hozzáadáshoz, vagy használd a fenti gyors hozzáadást, ha vannak észlelt eszközök.",
+      "freeLimitNotice": "{{count}} / {{limit}} a Free csomagban.",
+      "freeLimitTooltip": "A Free felhasználók legfeljebb {{limit}} appot állíthatnak be. Válts Pro csomagra a korlátlan használatért.",
+      "upgradeForUnlimited": "Válts Pro-ra a korlátlan használatért"
+    },
+    "closeWhileDriving": {
+      "label": "vezetés közben bezárva ({{count}})",
+      "description": "A listán szereplő appokat a RaceLab automatikusan bezárja, amikor bármely sim elindul.",
+      "addBtn": "Hozzáadás",
+      "emptyTitle": "Még nincs beállítva vezetés közben bezárandó app",
+      "emptyDescription": "Hasznos olyan appokhoz, amelyek nem futhatnak, amíg egy sim be van kapcsolva."
+    },
+    "card": {
+      "statusRunning": "Fut",
+      "statusStopped": "Leállítva",
+      "statusNotRunning": "Nem fut",
+      "triggerLabel": "Indító",
+      "triggerCloseOnSim": "Bezárás bármely sim indításakor",
+      "startLabel": "Indítás",
+      "stopLabel": "Leállítás",
+      "simsLabel": "Simek",
+      "instancesCount": "{{count}} példány",
+      "actionStart": "Indítás",
+      "actionStop": "Leállítás",
+      "actionCloseNow": "Bezárás most",
+      "actionNotRunning": "Nem fut",
+      "actionEdit": "Szerkesztés",
+      "actionDelete": "Törlés",
+      "actionDrag": "Húzd az átrendezéshez",
+      "delayBefore": "indítás előtt",
+      "delayAfter": "indítás után",
+      "delayTooltip": "Az apphoz beállított automatikus indítási késleltetések"
+    },
+    "editDialog": {
+      "addTitle": "app hozzáadása",
+      "editTitle": "app szerkesztése",
+      "tabGeneral": "Általános",
+      "tabAdvanced": "Haladó",
+      "name": "Név",
+      "namePlaceholder": "Eszköz neve",
+      "enabled": "Engedélyezve",
+      "executablePath": "Futtatható fájl útvonala",
+      "executablePathPlaceholder": "Útvonal a futtatható fájlhoz",
+      "btnBrowse": "Tallózás",
+      "btnFromRunning": "Futóból...",
+      "autoStart": "Automatikus indítás",
+      "autoStop": "Automatikus leállítás",
+      "simFilter": "Sim szűrő (üres = összes sim)",
+      "cancel": "Mégse",
+      "save": "Mentés",
+      "arguments": "Argumentumok",
+      "argumentsPlaceholder": "Parancssori argumentumok (opcionális)",
+      "workingDirectory": "Munkakönyvtár",
+      "workingDirectoryPlaceholder": "Hagyd üresen a futtatható fájl könyvtárának használatához",
+      "terminationMode": "Leállítási mód",
+      "terminationModeHelp": "A Graceful mód ajánlott, mert lehetővé teszi az eszköz tiszta leállítását. Ha egy eszköz nem válaszol, a Force és a Force by name elvégzi a feladatot.",
+      "sendCloseTwice": "Bezárás jel kétszeri küldése",
+      "sendCloseTwiceHelp": "Néhány eszköz az első bezárás jelre a tálcára minimalizálódik. Engedélyezd ezt egy második bezárás jel késleltetett küldéséhez.",
+      "secondCloseDelay": "Késleltetés a második bezárás előtt (másodperc)",
+      "autoMinimize": "Ablak automatikus minimalizálása",
+      "autoMinimizeHelp": "Minimalizálja az eszköz ablakát a megnyitás után.",
+      "autoMinimizeDelay": "Minimalizálás késleltetése (másodperc)",
+      "stopFlash": "Tálca villogásának leállítása",
+      "stopFlashHelp": "Törli a tálca villogását a minimalizálás után.",
+      "stopFlashDelay": "Villogás leállításának késleltetése (másodperc)",
+      "preStartDelay": "Indítás előtti késleltetés (ms)",
+      "preStartDelayHelp": "Várj ennyi ideig az app elindítása előtt. Hasznos, ha valami olyantól függ, aminek előbb el kell indulnia.",
+      "postStartDelay": "Indítás utáni késleltetés (ms)",
+      "postStartDelayHelp": "Várj ennyi ideig az indítás után, mielőtt a következő app elindulna. Hasznos olyan eszközökhöz, amelyeknek időre van szükségük az inicializáláshoz.",
+      "protectedError": "A RaceLab nem tudja saját magát kezelni - válassz másik alkalmazást."
+    },
+    "closeDialog": {
+      "addTitle": "vezetés közben bezárandó app hozzáadása",
+      "editTitle": "vezetés közben bezárandó app szerkesztése",
+      "description": "Ezt az alkalmazást a RaceLab automatikusan bezárja, amikor bármely sim elindul.",
+      "namePlaceholder": "App neve",
+      "appToClose": "Bezárandó alkalmazás",
+      "appToClosePlaceholder": "Útvonal a futtatható fájlhoz, vagy csak MyApp.exe",
+      "appToCloseHelp": "A folyamatkép neve alapján egyezik. A teljes útvonal nem szükséges.",
+      "terminationModeHelp": "A Graceful mód ajánlott. Használd a Force vagy Force by name módot, ha az alkalmazás nem válaszol.",
+      "protectedError": "A RaceLab nem tudja saját magát bezárni - válassz másik alkalmazást."
+    },
+    "startupMode": {
+      "manual": "Kézi",
+      "withRacelab": "RaceLabbel",
+      "withSim": "Simmel"
+    },
+    "shutdownMode": {
+      "manual": "Kézi (hagyd futni)",
+      "withRacelab": "RaceLabbel",
+      "withSim": "Simmel"
+    },
+    "terminationMode": {
+      "graceful": "Graceful (jelzés a folyamatnak)",
+      "forceTree": "Force",
+      "forceByName": "Force by name"
+    },
+    "picker": {
+      "title": "válassz egy futó folyamatot",
+      "searchPlaceholder": "Keresés név vagy útvonal alapján...",
+      "loading": "Folyamatok betöltése...",
+      "loadError": "A folyamatok listázása sikertelen: {{error}}",
+      "noMatches": "Nincs egyező folyamat.",
+      "instancesCount": "{{count}} példány",
+      "pidLabel": "pid {{pid}}",
+      "pathNotAccessible": "Útvonal nem elérhető (rendszerfolyamat)",
+      "showSystemProcesses": "Rendszerfolyamatok megjelenítése (útvonal nélkül)",
+      "filteredCount": "{{filtered}} / {{total}}",
+      "cancel": "Mégse"
+    }
+  }
+}

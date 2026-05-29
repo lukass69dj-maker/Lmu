@@ -1,0 +1,32 @@
+{
+  "main": {
+    "pageTitle": "darovat racelab členství",
+    "paymentinfo": {
+      "title": "Důležité informace",
+      "content": "Všechna Racelab darovaná členství jsou jednorázové platby — bude ti účtováno pouze jednou a nebudou se strhávat opakované platby."
+    },
+    "sectionchoosegift": "vyber dárek",
+    "sectionchooseuser": "vyber uživatele",
+    "infotext": "Členství Racelab můžeš darovat komukoli z uživatelů Racelabu: jednorázovou platbou můžeš darovat 3 měsíce, 6 měsíců nebo celý rok. Tvého přítele o dárku informujeme formou velkého oznámení na jeho dashboardu.",
+    "period": {
+      "xyear": "[num] rok",
+      "xmonths": "[num] měsíců",
+      "xlifetime": "doživotně"
+    }
+  },
+  "result": {
+    "success": {
+      "message": "daroval jsi [packageName] racelab členství uživateli [giftedUser]",
+      "submessage": "Dáme mu vědět a okamžitě mu dárek přidáme na účet. Děkujeme, že jsi daroval Racelab Pro!"
+    },
+    "cancelled": {
+      "message": "Sakra, vypadá to, že darování narazilo na brzdy!",
+      "submessage": "Pokud máš jakékoli dotazy, napiš nám na support@racelab.app nebo nás najdi na Discordu, kde ti rádi pomůžeme!"
+    }
+  },
+  "giftnotification": {
+    "messsage": "Dostal jsi dárek [giftedPackage] PRO Racelab členství od [gifterUserName]",
+    "submesssage": "Tvůj přítel <span>[gifterUserName]</span> ti daroval [giftedPackage] Racelab členství. <br /> Z tohoto důvodu jsme ti od teď aktivovali PRO členství na tvém účtu! <br /> Detaily členství najdeš na stránce členství.",
+    "closeButtonLabel": "Přijmout a zavřít"
+  }
+}

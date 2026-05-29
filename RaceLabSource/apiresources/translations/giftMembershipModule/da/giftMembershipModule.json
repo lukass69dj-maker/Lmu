@@ -1,0 +1,32 @@
+{
+  "result": {
+    "cancelled": {
+      "message": "åh-åh, det ser ud til din gave har trådt på bremsen!",
+      "submessage": "I tilfælde af spørgsmål, så send os en email til support@racelab.app eller find os på Discord for assistance!"
+    },
+    "success": {
+      "message": "Du har givet [packageName] Racelab medlemskab til [giftedUser]",
+      "submessage": "Vi giver personen besked, og tilføjer det til deres eksisterende konto med det samme. Tak for at give Racelab Pro i gave!"
+    }
+  },
+  "main": {
+    "infotext": "Du kan give et Racelab-medlemskab i gave til enhver af dine Racelab-brugere: Ved at lave et engangskøb kan du give 3 måneder, 6 måneder eller et helt år. Vi informerer din ven om din gave med en stor besked på vedkommendes dashboard.",
+    "sectionchoosegift": "vælg gave",
+    "paymentinfo": {
+      "title": "vigtig info",
+      "content": "Alle Racelab gaver er engangskøb - du vil kun blive opkrævet en gang."
+    },
+    "sectionchooseuser": "vælg en bruger",
+    "period": {
+      "xyear": "[num] år",
+      "xmonths": "[num] måneder",
+      "xlifetime": "livstid"
+    },
+    "pageTitle": "giv racelab medlemskab"
+  },
+  "giftnotification": {
+    "messsage": "Du har fået [giftedPackage] PRO Racelab medlemskab af [gifterUserName]",
+    "closeButtonLabel": "Accepter og luk",
+    "submesssage": "Din ven <span>[gifterUserName]</span> har givet dig [giftedPackage] Racelab medlemskab. <br /> Derfor har vi aktiveret PRO medlemskabet på din konto med øjeblikkelig virkning! <br /> Du kan se detaljer omkring dit medlemskab på medlemskabssiden."
+  }
+}

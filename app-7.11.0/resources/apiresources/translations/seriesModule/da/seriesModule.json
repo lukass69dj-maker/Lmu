@@ -1,0 +1,66 @@
+{
+  "friendsLapTimes": {
+    "showBestLaptimesFilter": {
+      "best0": "B0",
+      "best0Tooltip": "Inkluder ikke nogen bedste omgangstid på listen",
+      "best1": "B1",
+      "best1Tooltip": "inkluder 1 bedste omgangstid til listen",
+      "best3": "B3",
+      "best3Tooltip": "inkluder 3 bedste omgangstider til listen",
+      "best5": "B5",
+      "best5Tooltip": "inkluder 5 bedste omgangstider til listen"
+    },
+    "tableColumns": {
+      "delta": "Delta",
+      "friendsDelta": "Venners Delta",
+      "iRating": "iRating",
+      "laptime": "Omgangstid",
+      "name": "Navn"
+    },
+    "title": "venner"
+  },
+  "lapTimeTypes": {
+    "qualiLaptimeAverage": "gennemsnitlig kvalifikationstid",
+    "qualiLaptimeBest": "bedste kvalifikationstid",
+    "raceLaptimeAverage": "gennemsnitlig løbstid",
+    "raceLaptimeBest": "bedste løbstid"
+  },
+  "paceGraph": {
+    "averagePace": "Gennemsnitligt tempo",
+    "badPace": "Dårligt tempo",
+    "fastPace": "Hurtigt tempo",
+    "noPace": "Intet tempo",
+    "offPace": "Off pace"
+  },
+  "raceStatsTab": {
+    "mostRacesTable": {
+      "columns": {
+        "races": "Løb"
+      }
+    },
+    "mostWinsTable": {
+      "columns": {
+        "irating": "iRating",
+        "name": "Navn",
+        "wins": "Sejre"
+      }
+    },
+    "overallIncidentsTable": {
+      "columns": {
+        "incidents": "Inc."
+      }
+    },
+    "positionsGainedTable": {
+      "columns": {
+        "gained": "vundet"
+      }
+    },
+    "top5HypeTable": {
+      "columns": {
+        "top5": "Top5"
+      }
+    }
+  },
+  "thisWeekIsOnlyForPro": "Denne uges data kræver et Pro-medlemsniveau.",
+  "requireProMembership": "kræver pro-medlemskab"
+}

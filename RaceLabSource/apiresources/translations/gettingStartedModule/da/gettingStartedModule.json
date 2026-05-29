@@ -1,0 +1,87 @@
+{
+  "drivertags": {
+    "section1Title": "hold styr på dine modstandere",
+    "section1Content": "Den nye Driver Tags-funktion lader dig markere dine modstandere for hurtig og nem genkendelse. Måske har du mødt en aggressiv kører med dårlig internetforbindelse, og du vil minde dig selv om det, hvis du møder dem igen - eller måske havde du en fantastisk kamp med nogen, og du vil markere dem som en ren kører eller endda en ven. Det kan du nu - og du vil se disse tags på tværs af dine overlays, efterhånden som vi ruller opdateringer ud, startende med standings.",
+    "section2Title": "sådan tilføjer du kørere",
+    "section2Content": "Hver gang du går ind i en session, vil de kørere, du konkurrerer mod, dukke op i listen \"recently raced\". Hvis du klikker på \"Add driver\", gemmes den kører i \"My saved drivers\", hvor du så kan tagge dem og tilføje noter.",
+    "section2HighlightedMsg": "Alle tags du tildeler gemmes lokalt og deles ikke med nogen - medmindre du streamer!",
+    "section3Title": "sådan administrerer du dine taggede kørere",
+    "section3Content": "Når kørere først er på din \"saved drivers\"-liste, kan du tilføje så mange tags du vil. Disse tags vises på dine overlays, så du nemt kan identificere kørerne. Du kan også tilføje tekstnoter til enhver kører for at registrere specifik information eller hændelser."
+  },
+  "statbot": {
+    "section1Title": "skab en forbindelse",
+    "section1Content": "Bygget specielt til streamere lader den nye StatBot-funktion dit publikum føle sig endnu mere forbundet med dig. De kan skrive et fast sæt spørgsmål i din chat, og StatBot svarer dem med statistik i realtid - svarene kan spænde fra din podiumprocent til dit aktuelle brændstofniveau og banetemperaturen.",
+    "section1HighlightedMsg": "din Twitch-konto skal være linket, for at denne funktion virker",
+    "section2Title": "tilpas din statbot",
+    "section2Content": "Da vi byggede StatBot, var målet at give dig så meget kontrol som muligt; du kan tilpasse alt, hvad den gør. Du kan slå specifikke kommandoer til og fra, og du kan endda begrænse bestemte kommandoer til kun at være tilgængelige for dine Twitch-abonnenter."
+  },
+  "vrintegration": {
+    "videoTitle": "Video overblik",
+    "welcome": {
+      "title": "Velkommen til Racelab VR!",
+      "content": "Racelab VR bringer dine sim raceroverlays ind i virtual reality med den bedste ydeevne, den mest jævne interaktion og fuld headsetkompatibilitet. Denne integration sikrer, at dine overlays føles naturlige og responsive, samtidig med at systempåvirkningen holdes så lav som muligt."
+    },
+    "compability": {
+      "title": "Kompatibilitet",
+      "content": "Understøttede platforme: OpenXR, OpenVR og OpenComposite understøttes.",
+      "btnlabel": "Lær mere"
+    },
+    "overlaysets": {
+      "title": "Overlay sæt",
+      "item1": "Opret flere overlayssæt",
+      "item2": "Placer overlays i VR præcis hvor du vil have dem.",
+      "item3": "Skift hurtigt mellem sæt ved hjælp af en tastebinding.",
+      "content2": "Dette giver dig fleksibiliteten til at tilpasse dine overlays til enhver løbssituation med det samme.",
+      "content1": "Med overlay-sæt kan du oprette forskellige konfigurationer af overlays til forskellige scenarier."
+    },
+    "moreinfo": {
+      "title": "Mere information",
+      "content": "Besøg vores dokumentation for at få flere oplysninger, herunder installation, brug, avancerede indstillinger og mere.",
+      "btnlabel": "Besøgs dokumentation"
+    },
+    "featureName": "Kom i gang med VR"
+  },
+  "raceevents": {
+    "featureName": "Race Event",
+    "section1": {
+      "title": "Gennemgå højdepunkter",
+      "p1": "Brug Race event for løbsbegivenheder til at hoppe direkte til vigtige øjeblikke i din session, så du ikke længere skal spole i replay.",
+      "p2": "Flyt/ændr størrelsen på vinduet efter dine præferencer, det vil huske dets position og størrelse."
+    },
+    "section2": {
+      "title": "Fane: Modstandere",
+      "content": "Vælg en eller flere kørere for at vise deres begivenheder sammen med dine egne, hvilket gør det nemt at se, hvordan de klarer sig."
+    },
+    "section3": {
+      "title": "Fane: Stilling",
+      "content": "Naviger til enhver kørers synspunkt direkte fra stillingen for at se kampe, tempoændringer og løbets udvikling."
+    },
+    "section4": {
+      "title": "Fane: Lap Spy",
+      "content": "Ser du nogen, der konsekvent er hurtigere? Vælg dem i Lap Spy for øjeblikkeligt at gennemgå deres hurtigste omgang og finde ud af, hvor de har vundet tid."
+    },
+    "section5": {
+      "title": "Gennemgå Markering",
+      "content": "Tryk på tasten 'Review Mark', mens du kører, for at placere en brugerdefineret begivenhedsmarkør og hurtigt gense øjeblikket efter løbet."
+    }
+  },
+  "gamesetup": {
+    "featureName": "Spilopsætning",
+    "section1": {
+      "title": "Oversigt",
+      "content": "For de fleste understøttede spil kan Racelab automatisk konfigurere forbindelsen mellem spillet og Racelab."
+    },
+    "section2": {
+      "title": "LMU og rFactor2",
+      "content": "For rFactor2 og LMU skal Racelab kende installationsmappen for at fuldføre opsætningen. Da begge titler er Steam-eksklusive, fungerer automatisk detektion normalt godt for dig. En manuel overstyring er ikke tilgængelig. Bemærk venligst, at når du for nylig har foretaget ændringer i dit Steam-bibliotek (installeret spillet), kan en Steam-genstart være nødvendig for at opdatere manifesterne og give Racelab mulighed for at registrere installationsmappen korrekt."
+    },
+    "section3": {
+      "title": "Spil installeret, men ikke fundet",
+      "content": "Hvis dit Steam-spil er installeret og vises som installeret i Steam, men ikke registreres her, kan du prøve at genstarte Steam. Nogle gange opdateres Steam-manifesterne eller cachen ikke korrekt, og en genstart af Steam løser problemet."
+    },
+    "section4": {
+      "title": "Manuel opsætning",
+      "content": "Hvis du foretrækker, at Racelab ikke konfigurerer dit spil automatisk, kan du altid udføre opsætningen manuelt. Følg vejledningerne på <link /> for at konfigurere dine spil. Du kan stadig komme hertil og kontrollere, om din opsætning er korrekt."
+    }
+  }
+}

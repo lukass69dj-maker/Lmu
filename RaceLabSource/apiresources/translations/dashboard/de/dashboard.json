@@ -1,0 +1,15 @@
+{
+  "gopromodule": {
+    "content": "Mit einer Pro Mitgliedschaft erhältst du extra Möglichkeiten und Anpassungen. Darüber hinaus unterstützt du das RaceLab-Team, um weitere nützliche Inhalte für diese App zu veröffentlichen.",
+    "title": "Unterstütze diese App, werde Pro!"
+  },
+  "rlroadmap": {
+    "title": "Racelab Roadmap",
+    "description": "Trage deine Rückmeldungen und Ideen bei! Bringe dich in unseren Entwicklungsplan ein."
+  },
+  "giftmembership": {
+    "description": "Verschenke eine Mitgliedschaft von 3 Monaten, 6 Monaten oder einem Jahr an deine Freunde mit der neuen Funktion Geschenkmitgliedschaft",
+    "giftButtonLabel": "Geschenkmitgliedschaft",
+    "title": "Verschenke eine Racelab-Mitgliedschaft"
+  }
+}

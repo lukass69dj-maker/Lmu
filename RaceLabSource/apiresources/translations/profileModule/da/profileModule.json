@@ -1,0 +1,22 @@
+{
+  "addSocialLoginLabel": "tilføj endnu en login-metode",
+  "connectedSocialLoginsTitle": "tilknyttede sociale logins",
+  "linkProviderBtnLabel": "Link {{provider}}",
+  "logoutBtnLabel": "log ud",
+  "messages": {
+    "socialLoginLinked": "Din sociale konto blev tilknyttet.",
+    "socialLoginLinkedTitle": "Tilknyttet",
+    "socialLoginUnlinkFailed": "Kunne ikke fjerne {{provider}}. Prøv igen.",
+    "socialLoginUnlinkFailedTitle": "Fjernelse fejlede",
+    "socialLoginUnlinked": "{{provider}} blev fjernet fra din konto.",
+    "socialLoginUnlinkedTitle": "Fjernet"
+  },
+  "unlinkBtnLabel": "Fjern",
+  "unlinkBtnTitle": "Fjern dette sociale login",
+  "unlinkCancelBtnLabel": "Annuller",
+  "unlinkConfirmBtnLabel": "Fjern",
+  "unlinkConfirmLabel": "Fjern?",
+  "currentLoginBadgeLabel": "Aktuel",
+  "steamNotVerifiedBadgeLabel": "Ikke verificeret",
+  "steamNotVerifiedTooltip": "Tilknyt Steam for at verificere"
+}

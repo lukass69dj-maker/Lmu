@@ -1,0 +1,35 @@
+{
+  "calendar": {
+    "toolip": "{{date}} - {{raceCount}} løb"
+  },
+  "gainedAndLostIratingGraph": {
+    "gainedLabel": "vundet",
+    "lostLabel": "tabt"
+  },
+  "goodAndBadStats": {
+    "bestCar": "bedste bil",
+    "bestQualy": "bedste kvalifikation",
+    "bestResult": "bedste resultat",
+    "bestTrack": "bedste bane",
+    "leastIncidents": "færrest inc.",
+    "mostIncidents": "flest inc.",
+    "mostPositionsGained": "flest pos. vundet",
+    "mostPositionsLost": "flest pos. tabt",
+    "worstCar": "værste bil",
+    "worstQualy": "værste kvalifikation",
+    "worstResult": "værste resultat",
+    "worstTrack": "værste bane"
+  },
+  "iratingChartGraphTitle": "iRating",
+  "raceStats": {
+    "averageFinish": "gns. resultat",
+    "averageStart": "gns. start",
+    "poles": "poles",
+    "races": "løb",
+    "top5": "top 5",
+    "win": "sejr",
+    "winPercent": "sejr %",
+    "wins": "sejre"
+  },
+  "weeklyIratingChangesGraphTitle": "ugentlig iRating ændringer"
+}

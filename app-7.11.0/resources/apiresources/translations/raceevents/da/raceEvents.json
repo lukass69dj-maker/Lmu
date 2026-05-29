@@ -1,0 +1,147 @@
+{
+  "eventsTable": {
+    "observingYourself": {
+      "detail": "Se dine events i <link>Personlig</link> fanen.",
+      "line1": "Du ser dig selv."
+    },
+    "startRacing": "Begynd at køre",
+    "minor": "mindre",
+    "orAdjustFilterIn": "eller juster filter i",
+    "overtakes": "overhalinger",
+    "unknownDriver": "Ukendt kører",
+    "settings": "Indstillinger",
+    "events": "Events",
+    "majorCrash": "stort (uheld?)",
+    "flag": "Flag:",
+    "selectDriverMessage": "<span>Vælg en kører</span> for at se deres events.",
+    "noEventsFound": "Ingen events fundet.",
+    "offTrack": "Off-Track",
+    "reviewMark": "Review Mark",
+    "incidentPoints": "Incident Points",
+    "incident": "Incident",
+    "position": "Position:",
+    "radio": "radio",
+    "finishedBestLap": "Afsluttede bedste omgang",
+    "pit": "Pit",
+    "entered": "ind",
+    "exited": "ud",
+    "slowDown": "Slow Down",
+    "lap": "Omgang"
+  },
+  "lapSpyTable": {
+    "lastLap": "Sidste omgang",
+    "lap": "Omgang",
+    "deltaToBest": "Delta til bedste",
+    "fastestLap": "Hurtigste omgang",
+    "best5Laps": "Bedste 5 omgange",
+    "driver": "Kører",
+    "laps": "Omgange",
+    "last5Avg": "Sidste 5 gns.",
+    "lapTime": "Omgangstid"
+  },
+  "lapSpyTab": {
+    "subtitle": "Gennemgå omgange fra andre",
+    "title": "Lap Spy"
+  },
+  "standingsTable": {
+    "p": "P",
+    "pov": "POV",
+    "fastestLap": "Hurtigste omgang",
+    "driver": "Kører"
+  },
+  "standingsTab": {
+    "title": "Stillinger",
+    "subtitle": "Hop hurtigt til POV for andre kørere"
+  },
+  "raceEventsOverlay": {
+    "personal": "Personlig",
+    "lapSpy": "Lap Spy",
+    "opponents": "Modstandere",
+    "referenceCar": "Referencebil",
+    "standings": "Stilling"
+  },
+  "welcomeDialog": {
+    "ok": "OK",
+    "disableFeature": "Deaktiver funktion",
+    "title": "Velkommen til Race Events!",
+    "moveResizeMessage": "<b1>Flyt/ændr størrelsen</b1> på dette vindue efter din smag, det vil <b2>huske</b2> dets størrelse og placering.",
+    "reviewMarks": "<b>Review Marks:</b> Har du nogensinde ønsket at huske et bestemt øjeblik under dit løb for at gennemgå det senere? Gå til <button>Key Bindings</button> og opret en binding til <b2>Create Review Mark</b2>.",
+    "intro": "Dette vindue hjælper dig med at finde vigtige øjeblikke i din session. Det kan automatisk vises/skjules, når du går ind i/forlader cockpittet.",
+    "disableAutoOpen": "<b>Deaktiver automatisk åbning:</b> Foretrækker du at åbne/lukke den manuelt? Indstil en tastebinding i <button>Key Bindings</button> for at åbne dette vindue.",
+    "autoOpenClose": "Automatisk åbning/lukning af <span>dette vindue ved ind-/udstigning fra cockpittet</span>",
+    "settings": "Indstillinger"
+  },
+  "driverSelect": {
+    "selectAll": "Vælg alle",
+    "placeholder": "Vælg kører"
+  },
+  "statusBar": {
+    "sessionTime": "Sessionstid",
+    "autoScroll": "Auto-scroll",
+    "autoScrollTooltip": "Scroll automatisk ned til bunden, når nye events tilføjes",
+    "selectDriver": "Vælg kører",
+    "seekLeadTimeTooltip": "Hvor mange sekunder før eventets afspilning skal starte",
+    "selectSubjectDriverTooltip": "Når du søger til et event, vælges automatisk den kører eventet handler om",
+    "replayerTime": "Replayer tid"
+  },
+  "settingsDrawer": {
+    "autoOpenClose": "Automatisk åbning/lukning",
+    "autoOpenCloseDescription": "Åbner/lukker automatisk vinduet for løbsbegivenheder, når du går ind i/forlader cockpittet, og afspilleren vises. Standardindstillingen er <b>sand</b>.",
+    "invertTableDescription": "Vis de nyeste begivenheder øverst.",
+    "autoOpenCloseHint": "<b>Tip:</b> Brug tastekombinationer til at åbne/lukke manuelt.",
+    "selectEventTypesDescription": "Vælg de begivenhedstyper, du vil se",
+    "autoOpen": "Automatisk åben",
+    "invertTable": "Inverter tabel",
+    "filter": "Filter",
+    "general": "Generelt"
+  },
+  "carClassSelect": {
+    "placeholder": "Vælg bilklasse"
+  },
+  "eventDescriptions": {
+    "incident": {
+      "title": "Incident",
+      "description": "Viser, hvornår hændelser opstår, uanset om det er et styrt eller en mindre fejl."
+    },
+    "position": {
+      "title": "Position",
+      "description": "Viser, når din løbsposition ændrer sig"
+    },
+    "radio": {
+      "description": "Viser, når kørere taler i radioen",
+      "title": "Radio"
+    },
+    "incidentPoints": {
+      "description": "Viser, hvornår din hændelsestæller stiger",
+      "title": "Incident Points"
+    },
+    "overtake": {
+      "description": "Viser, når du overhaler eller bliver overhalet af en anden kører",
+      "title": "Overhaling"
+    },
+    "offTrack": {
+      "title": "Off Track",
+      "description": "Viser, når du kommer ud af kurs (ikke nødvendigvis en hændelse)"
+    },
+    "personalFastestLap": {
+      "title": "Personlig hurtigste omgang",
+      "description": "Viser, når du sætter en ny personlig hurtigste omgang i sessionen"
+    },
+    "flag": {
+      "title": "Flag",
+      "description": "Viser flagændringer under sessionen"
+    },
+    "reviewMark": {
+      "title": "Review Mark",
+      "description": "Manuel markør du kan oprette under løb ved hjælp af en key binding"
+    },
+    "pitEntry": {
+      "title": "Ind-/udgang fra pit",
+      "description": "Viser, hvornår en bil kører ind i eller ud af pitten"
+    },
+    "slowdown": {
+      "title": "Slowdown",
+      "description": "Viser slowdown-straffe udstedt af stewards"
+    }
+  }
+}

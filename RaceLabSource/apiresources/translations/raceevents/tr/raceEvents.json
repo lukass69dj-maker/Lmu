@@ -1,0 +1,147 @@
+{
+  "eventsTable": {
+    "observingYourself": {
+      "detail": "<link>Kişisel</link> sekmesinde etkinliklerinizi görüntüleyin.",
+      "line1": "Kendini gözlemliyorsun."
+    },
+    "flag": "Bayrak:",
+    "incidentPoints": "Uyarı Puanları",
+    "incident": "Olay",
+    "position": "Pozisyon:",
+    "entered": "girdi",
+    "finishedBestLap": "En İyi Turu Tamamladı",
+    "startRacing": "Yarışmaya Başla",
+    "minor": "küçük",
+    "orAdjustFilterIn": "veya Filtreyi ayarlayın",
+    "overtakes": "geçişler",
+    "unknownDriver": "Bilinmeyen Sürücü",
+    "settings": "ayarlar",
+    "events": "Etkinlikler",
+    "noEventsFound": "Hiçbir etkinlik bulunamadı.",
+    "offTrack": "Pist dışı",
+    "selectDriverMessage": "Lütfen <span>bir sürücü seçin</span> etkinliklerini görmek için.",
+    "majorCrash": "büyük (kaza?)",
+    "radio": "radyo",
+    "reviewMark": "Mark'ı İncele",
+    "pit": "Pit alanı",
+    "exited": "çıktı",
+    "slowDown": "Yavaşla",
+    "lap": "Tur."
+  },
+  "raceEventsOverlay": {
+    "lapSpy": "Tur Gözcüsü",
+    "opponents": "Rakipler",
+    "personal": "Kişisel",
+    "referenceCar": "Referans Araba",
+    "standings": "Sıralamalar"
+  },
+  "statusBar": {
+    "sessionTime": "Seans Süresi",
+    "seekLeadTimeTooltip": "Olayın oynatılmasına kaç saniye kala başlamalı?",
+    "selectSubjectDriverTooltip": "Bir etkinliğe katılırken, etkinliğin konu sürücüsünü otomatik olarak seçin.",
+    "autoScroll": "Otomatik Kaydırma",
+    "selectDriver": "Sürücü Seçin",
+    "autoScrollTooltip": "Yeni etkinlikler eklendiğinde otomatik olarak en alta kaydır.",
+    "replayerTime": "Yeniden İzleme Süresi"
+  },
+  "settingsDrawer": {
+    "autoOpenCloseDescription": "Kokpite girdiğinizde/çıktığınızda Yarış Etkinlikleri penceresini otomatik olarak açar/kapatır ve tekrar oynatıcı gösterilir. Varsayılan olarak <b>doğru</b>.",
+    "autoOpenCloseHint": "<b>İpucu:</b> Manuel olarak açmak/kapatmak için Tuş Atamalarını kullanın.",
+    "invertTable": "Tabloyu ters çevir",
+    "autoOpen": "Otomatik açılma",
+    "autoOpenClose": "Otomatik açma/kapatma",
+    "general": "Genel",
+    "invertTableDescription": "En yeni etkinlikleri en üstte göster.",
+    "filter": "Filtre",
+    "selectEventTypesDescription": "Görmek istediğiniz etkinlik türlerini seçin."
+  },
+  "eventDescriptions": {
+    "overtake": {
+      "title": "Geçiş yapmak",
+      "description": "Başka bir sürücüyü geçtiğinizde veya geçildiğinizde gösterir."
+    },
+    "personalFastestLap": {
+      "description": "Seans içinde yeni kişisel en hızlı tur zamanınızı ayarladığınızda gösterir.",
+      "title": "Kişisel En Hızlı Tur"
+    },
+    "flag": {
+      "title": "Bayrak",
+      "description": "Seans sırasında bayrak değişikliklerini gösterir."
+    },
+    "reviewMark": {
+      "title": "Mark'ı İncele",
+      "description": "Yarış sırasında bir tuş ataması kullanarak oluşturabileceğiniz manuel işaretçi."
+    },
+    "pitEntry": {
+      "description": "Bir aracın pit alanına girdiği veya çıktığı anı gösterir.",
+      "title": "Pit Girişi/Çıkışı"
+    },
+    "incidentPoints": {
+      "description": "Olay sayacınızın arttığını gösterir.",
+      "title": "Olay Puanları"
+    },
+    "position": {
+      "title": "Pozisyon",
+      "description": "Yarış pozisyonunuzun değiştiğini gösterir."
+    },
+    "incident": {
+      "title": "Olay",
+      "description": "Kazaların veya daha küçük hataların meydana geldiği anları gösterir."
+    },
+    "offTrack": {
+      "title": "Pist Dışı",
+      "description": "Pist dışına çıktığınızda gösterir (mutlaka bir kaza değil)."
+    },
+    "radio": {
+      "title": "Radyo",
+      "description": "Sürücülerin radyo üzerinden iletim yaptığı anları gösterir."
+    },
+    "slowdown": {
+      "title": "Yavaşlama",
+      "description": "Görevli tarafından verilen yavaşlama cezasını gösterir."
+    }
+  },
+  "welcomeDialog": {
+    "ok": "Tamam",
+    "intro": "Bu pencere, oturumunuzun önemli anlarını bulmanıza yardımcı olacaktır. Kokpite girdiğinizde/çıktığınızda otomatik olarak gösterilip gizlenebilir.",
+    "title": "Yarış Etkinliklerine Hoş Geldiniz!",
+    "disableFeature": "Özelliği Devre Dışı Bırak",
+    "moveResizeMessage": "<b1>Taşı/Yeniden Boyutlandır</b1> bu pencereyi istediğiniz gibi, <b2>boyutunu</b2> ve konumunu hatırlayacaktır.",
+    "autoOpenClose": "Kokpite girerken/çıkarken bu pencereyi otomatik aç/kapa <span></span>",
+    "settings": "ayarlar",
+    "reviewMarks": "<b>İnceleme İşaretleri:</b> Yarışınız sırasında daha sonra gözden geçirmek için belirli bir anı hatırlamak ister misiniz? <button>Tuş Atamaları</button> bölümüne gidin ve <b2>İnceleme İşareti Oluştur</b2> için bir tuş ataması oluşturun.",
+    "disableAutoOpen": "<b>Otomatik açmayı devre dışı bırak:</b> Bunu manuel olarak açıp kapatmayı mı tercih ediyorsun? Bu pencereyi açmak için <button>Tuş Atamaları</button> bölümünde bir tuş ataması ayarla."
+  },
+  "standingsTab": {
+    "title": "Klasman",
+    "subtitle": "Diğer sürücülerin bakış açısına hızla geçin"
+  },
+  "standingsTable": {
+    "pov": "Bakış Açısı",
+    "fastestLap": "En hızlı tur",
+    "p": "P",
+    "driver": "Sürücü"
+  },
+  "lapSpyTable": {
+    "best5Laps": "En iyi 5 Tur",
+    "driver": "Sürücü",
+    "laps": "Turlar",
+    "fastestLap": "En hızlı tur",
+    "last5Avg": "Son 5 turun ortalaması",
+    "lap": "Tur",
+    "lapTime": "Tur Zamanı",
+    "lastLap": "Son tur",
+    "deltaToBest": "En iyi tura fark"
+  },
+  "lapSpyTab": {
+    "title": "Tur Gözcüsü",
+    "subtitle": "Diğerlerinin turlarını incele"
+  },
+  "driverSelect": {
+    "selectAll": "Tümünü Seç",
+    "placeholder": "Sürücü seçin"
+  },
+  "carClassSelect": {
+    "placeholder": "Araç sınıfını seçin"
+  }
+}

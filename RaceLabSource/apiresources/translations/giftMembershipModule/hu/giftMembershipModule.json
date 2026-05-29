@@ -1,0 +1,32 @@
+{
+  "main": {
+    "sectionchooseuser": "Válassz felhasználót",
+    "sectionchoosegift": "Válassz ajándékot",
+    "paymentinfo": {
+      "title": "Fontos információ",
+      "content": "Minden Racelab-ajándék egyszeri fizetést von maga után, nem kerül sor ismétlődő kifizetésekre."
+    },
+    "period": {
+      "xyear": "[num] év",
+      "xmonths": "[num] hónap",
+      "xlifetime": "élettartam"
+    },
+    "pageTitle": "racelab tagság ajándékozás",
+    "infotext": "A Racelab-tagságot bármely Racelab-felhasználónak ajándékozhatod: egyszeri befizetéssel 3 hónapot, 6 hónapot vagy akár egy teljes éves tagságot is ajándékozhatsz. Az ajándékodról a Racelab főképernyőjén értesítjük a barátodat."
+  },
+  "result": {
+    "success": {
+      "message": "[packageName] racelab tagságot ajándékoztál [giftedUser]-nak/nek",
+      "submessage": "Máris értesítjük és hozzáadjuk a meglévő tagságukhoz az ajándékodat. Köszönjük, hogy Racelab Pro tagságot ajándékoztál!"
+    },
+    "cancelled": {
+      "submessage": "Ha bármilyen kérdésed van küldj nekünk egy e-mailt a support@racelab.app címre, vagy keress meg minket a Discordon, hogy segíthessünk neked!",
+      "message": "Uh-oh, úgy tűnik, az ajándékozási szándékod a fékre lépett!"
+    }
+  },
+  "giftnotification": {
+    "messsage": "[gifterUserName] [giftedPackage] PRO Racelab tagságot ajándékozott neked",
+    "submesssage": "<span>[gifterUserName]</span> barátod [giftedPackage] Racelab-tagságot ajándékozott neked. <br /> Emiatt mostantól aktiváltuk a PRO tagságot a fiókodban. <br /> A tagságod részleteit megtekintheted a tagság oldalon.",
+    "closeButtonLabel": "Elfogadás és bezárás"
+  }
+}

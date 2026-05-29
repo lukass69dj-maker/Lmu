@@ -1,0 +1,55 @@
+{
+  "appmenu": {
+    "main": {
+      "drivertags": "Rijder tags"
+    },
+    "overlays": {
+      "advancedpanel": "$t(overlaySettings:overlayNames.advancedpanel)",
+      "boostbox": "$t(overlaySettings:overlayNames.boostbox)",
+      "datablock": "$t(overlaySettings:overlayNames.datablock)",
+      "flags": "$t(overlaySettings:overlayNames.flags)",
+      "flatmap": "$t(overlaySettings:overlayNames.flatmap)",
+      "fuelcalculator": "$t(overlaySettings:overlayNames.fuelcalculator)",
+      "head2head": "$t(overlaySettings:overlayNames.head2head)",
+      "horizontalstandings": "$t(overlaySettings:overlayNames.horizontalstandings)",
+      "inputtelemetry": "$t(overlaySettings:overlayNames.inputtelemetry)",
+      "laptimegraph": "$t(overlaySettings:overlayNames.laptimegraph)",
+      "laptimelog": "$t(overlaySettings:overlayNames.laptimelog)",
+      "pitboxhelper": "$t(overlaySettings:overlayNames.pitboxhelper)",
+      "radar": "$t(overlaySettings:overlayNames.radar)",
+      "relative": "$t(overlaySettings:overlayNames.relative)",
+      "standings": "$t(overlaySettings:overlayNames.standings)",
+      "trackmap": "$t(overlaySettings:overlayNames.trackmap)",
+      "radarbars": "$t(overlaySettings:overlayNames.radarbars)",
+      "blindspot": "$t(overlaySettings:overlayNames.blindspot)",
+      "laptimespread": "$t(overlaySettings:overlayNames.laptimespread)",
+      "laptiming": "$t(overlaySettings:overlayNames.laptiming)",
+      "minimap": "$t(overlaySettings:overlayNames.minimap)",
+      "sessiontimer": "$t(overlaySettings:overlayNames.sessiontimer)",
+      "heartrate": "$t(overlaySettings:overlayNames.heartrate)",
+      "worldmap": "$t(overlaySettings:overlayNames.worldmap)",
+      "digiflag": "$t(overlaySettings:overlayNames.digiflag)",
+      "leaderboard": "$t(overlaySettings:overlayNames.leaderboard)",
+      "overtakealert": "$t(overlaySettings:overlayNames.overtakealert)",
+      "raceschedule": "$t(overlaySettings:overlayNames.raceschedule)",
+      "weathermonitor": "$t(overlaySettings:overlayNames.weathermonitor)",
+      "gforcemeter": "$t(overlaySettings:overlayNames.gforcemeter)",
+      "battleprediction": "$t(overlaySettings:overlayNames.battleprediction)",
+      "racecontrolinfo": "$t(overlaySettings:overlayNames.racecontrolinfo)",
+      "deltatrace": "$t(overlaySettings:overlayNames.deltatrace)",
+      "deltabar": "$t(overlaySettings:overlayNames.deltabar)"
+    },
+    "streaming": {
+      "chat": "$t(overlaySettings:overlayNames.chat)",
+      "chathighlight": "$t(overlaySettings:overlayNames.chathighlight)",
+      "chatracegame": "$t(overlaySettings:overlayNames.chatracegame)",
+      "chatracegamestandings": "$t(overlaySettings:overlayNames.chatracegamestandings)",
+      "customtext": "$t(overlaySettings:overlayNames.customtext)",
+      "customurl": "$t(overlaySettings:overlayNames.customurl)",
+      "garagecover": "$t(overlaySettings:overlayNames.garagecover)",
+      "micvisualizer": "$t(overlaySettings:overlayNames.micvisualizer)",
+      "statbot": "Statiestiken bot",
+      "promocodealert": "$t(overlaySettings:overlayNames.promocodealert)"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "manageMembership": {
+    "currentPlan": "{{name}} tilaus voimassa",
+    "currentPlanExpires": "Nykyinen tilauksesi vanhenee: {{date}}",
+    "currentPlanRenews": "Nykyinen tilauksesi uusiutuu: {{date}}",
+    "manageMembershipBtnLabel": "Hallitse jäsenyyttäsi"
+  }
+}

@@ -1,0 +1,22 @@
+{
+    "addSocialLoginLabel": "別のサインイン方法を追加",
+    "connectedSocialLoginsTitle": "連携済みのソーシャルログイン",
+    "linkProviderBtnLabel": "{{provider}}を連携",
+    "logoutBtnLabel": "ログアウト",
+    "messages": {
+        "socialLoginLinked": "ソーシャルアカウントが正常に連携されました。",
+        "socialLoginLinkedTitle": "連携完了",
+        "socialLoginUnlinkFailed": "{{provider}}の連携解除に失敗しました。もう一度お試しください。",
+        "socialLoginUnlinkFailedTitle": "連携解除に失敗",
+        "socialLoginUnlinked": "{{provider}}のアカウント連携が解除されました。",
+        "socialLoginUnlinkedTitle": "連携解除完了"
+    },
+    "unlinkBtnLabel": "連携解除",
+    "unlinkBtnTitle": "このソーシャルログインの連携を解除",
+    "unlinkCancelBtnLabel": "キャンセル",
+    "unlinkConfirmBtnLabel": "削除",
+    "unlinkConfirmLabel": "連携解除しますか？",
+    "currentLoginBadgeLabel": "現在使用中",
+    "steamNotVerifiedBadgeLabel": "未確認",
+    "steamNotVerifiedTooltip": "Steamで連携して確認"
+}

@@ -1,0 +1,147 @@
+{
+  "eventsTable": {
+    "observingYourself": {
+      "detail": "Vois tes événements dans l'onglet <link>Personnel</link>.",
+      "line1": "Tu t'observes toi-même."
+    },
+    "slowDown": "Slow Down",
+    "startRacing": "Démarrer la course",
+    "minor": "mineur",
+    "majorCrash": "majeur (crash ?)",
+    "orAdjustFilterIn": "ou ajuste le filtre dans",
+    "overtakes": "dépassements",
+    "unknownDriver": "Pilote inconnu",
+    "settings": "Paramètres",
+    "selectDriverMessage": "<span>Sélectionne un pilote</span> pour voir ses événements.",
+    "events": "Événements",
+    "noEventsFound": "Aucun événement trouvé.",
+    "offTrack": "Hors piste",
+    "reviewMark": "Review Mark",
+    "incidentPoints": "Points d'incident",
+    "incident": "Incident",
+    "radio": "radio",
+    "finishedBestLap": "Meilleur tour terminé",
+    "pit": "Pit",
+    "position": "Position :",
+    "flag": "Drapeau :",
+    "entered": "entré",
+    "exited": "sorti",
+    "lap": "Tour"
+  },
+  "standingsTab": {
+    "title": "Standings",
+    "subtitle": "Bascule rapidement vers le POV d'autres pilotes"
+  },
+  "standingsTable": {
+    "pov": "POV",
+    "fastestLap": "Meilleur tour",
+    "p": "P",
+    "driver": "Pilote"
+  },
+  "lapSpyTable": {
+    "driver": "Pilote",
+    "best5Laps": "5 meilleurs tours",
+    "laps": "Tours",
+    "lap": "Tour",
+    "lapTime": "Temps au tour",
+    "deltaToBest": "Delta au meilleur",
+    "fastestLap": "Meilleur tour",
+    "lastLap": "Dernier tour",
+    "last5Avg": "Moy. 5 derniers"
+  },
+  "lapSpyTab": {
+    "title": "Lap Spy",
+    "subtitle": "Revoir les tours des autres"
+  },
+  "raceEventsOverlay": {
+    "personal": "Personnel",
+    "lapSpy": "Lap Spy",
+    "opponents": "Adversaires",
+    "referenceCar": "Voiture de référence",
+    "standings": "Standings"
+  },
+  "welcomeDialog": {
+    "ok": "OK",
+    "disableFeature": "Désactiver la fonctionnalité",
+    "title": "Bienvenue dans Race Events !",
+    "moveResizeMessage": "<b1>Déplace/Redimensionne</b1> cette fenêtre comme tu le souhaites, elle <b2>mémorisera</b2> sa taille et sa position.",
+    "intro": "Cette fenêtre t'aidera à retrouver les moments clés de ta session. Elle peut s'afficher/se masquer automatiquement quand tu entres/quittes le cockpit.",
+    "disableAutoOpen": "<b>Désactiver l'ouverture auto :</b> Tu préfères l'ouvrir/fermer manuellement ? Configure un raccourci dans <button>Key Bindings</button> pour ouvrir cette fenêtre.",
+    "autoOpenClose": "Ouverture/Fermeture auto <span>de cette fenêtre lors de l'entrée/sortie du cockpit</span>",
+    "settings": "Paramètres",
+    "reviewMarks": "<b>Review Marks :</b> Tu veux te souvenir d'un moment précis de ta course pour le revoir plus tard ? Va dans <button>Key Bindings</button> et crée un raccourci pour <b2>Create Review Mark</b2>."
+  },
+  "driverSelect": {
+    "selectAll": "Tout sélectionner",
+    "placeholder": "Sélectionner un pilote"
+  },
+  "statusBar": {
+    "sessionTime": "Temps de session",
+    "autoScroll": "Défilement auto",
+    "autoScrollTooltip": "Défile automatiquement vers le bas quand de nouveaux événements sont ajoutés",
+    "selectDriver": "Sélectionner un pilote",
+    "seekLeadTimeTooltip": "Combien de secondes avant que la lecture de l'événement commence",
+    "selectSubjectDriverTooltip": "Lors du saut vers un événement, sélectionne automatiquement le pilote sujet de l'événement",
+    "replayerTime": "Temps du replay"
+  },
+  "carClassSelect": {
+    "placeholder": "Sélectionner une classe de voiture"
+  },
+  "settingsDrawer": {
+    "autoOpenCloseDescription": "Ouvre/ferme automatiquement la fenêtre Race Events quand tu entres/quittes le cockpit et que le replay est affiché. Par défaut : <b>true</b>.",
+    "invertTableDescription": "Affiche les événements les plus récents en haut.",
+    "autoOpenCloseHint": "<b>Astuce :</b> Utilise les Key Bindings pour ouvrir/fermer manuellement.",
+    "selectEventTypesDescription": "Sélectionne les types d'événements que tu souhaites voir",
+    "autoOpen": "Ouverture auto",
+    "invertTable": "Inverser la table",
+    "filter": "Filtre",
+    "autoOpenClose": "Ouverture/fermeture auto",
+    "general": "Général"
+  },
+  "eventDescriptions": {
+    "incident": {
+      "title": "Incident",
+      "description": "Affiche quand des incidents se produisent, qu'il s'agisse d'un crash ou d'une erreur mineure."
+    },
+    "position": {
+      "title": "Position",
+      "description": "Affiche quand ta position en course change"
+    },
+    "incidentPoints": {
+      "description": "Affiche quand ton compteur d'incidents augmente",
+      "title": "Points d'incident"
+    },
+    "overtake": {
+      "description": "Affiche quand tu dépasses ou es dépassé par un autre pilote",
+      "title": "Dépassement"
+    },
+    "offTrack": {
+      "title": "Hors piste",
+      "description": "Affiche quand tu sors de la piste (pas nécessairement un incident)"
+    },
+    "radio": {
+      "title": "Radio",
+      "description": "Affiche quand des pilotes communiquent par radio"
+    },
+    "flag": {
+      "title": "Drapeau",
+      "description": "Affiche les changements de drapeau pendant la session"
+    },
+    "personalFastestLap": {
+      "description": "Affiche quand tu établis un nouveau meilleur tour personnel dans la session",
+      "title": "Meilleur tour personnel"
+    },
+    "reviewMark": {
+      "title": "Review Mark",
+      "description": "Marqueur manuel que tu peux créer pendant la course avec un raccourci"
+    },
+    "pitEntry": {
+      "title": "Entrée/Sortie pit",
+      "description": "Affiche quand une voiture entre ou sort des stands"
+    },
+    "slowdown": {
+      "title": "Slowdown",
+      "description": "Affiche les pénalités de ralentissement infligées par les commissaires"
+    }
+  }
+}

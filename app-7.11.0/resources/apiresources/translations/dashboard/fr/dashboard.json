@@ -1,0 +1,15 @@
+{
+  "gopromodule": {
+    "content": "Obtiens des fonctionnalités et personnalisations supplémentaires avec un abonnement pro. Tu soutiens aussi l'équipe pour ajouter de nouvelles fonctionnalités à l'application.",
+    "title": "soutiens l'application, passe pro !"
+  },
+  "rlroadmap": {
+    "title": "feuille de route racelab",
+    "description": "Soumets tes retours et tes idées de fonctionnalités ! Implique-toi sur notre feuille de route de développement."
+  },
+  "giftmembership": {
+    "title": "Offre l'abonnement racelab en cadeau",
+    "description": "Offre 3 mois, 6 mois ou 1 an à n'importe lequel de tes amis avec notre nouvelle fonctionnalité de cadeau",
+    "giftButtonLabel": "offrir un abonnement"
+  }
+}

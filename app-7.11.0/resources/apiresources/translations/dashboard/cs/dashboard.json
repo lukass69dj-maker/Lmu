@@ -1,0 +1,15 @@
+{
+  "gopromodule": {
+    "content": "Získej další funkce a možnosti přizpůsobení s Pro členstvím. Také tím podpoříš tým, aby do aplikace přinesl další skvělé funkce.",
+    "title": "podpoř aplikaci, přejdi na Pro!"
+  },
+  "rlroadmap": {
+    "title": "racelab roadmap",
+    "description": "Pošli nám zpětnou vazbu a nápady na funkce! Zapoj se na našem vývojovém Roadmapu."
+  },
+  "giftmembership": {
+    "title": "Daruj racelab členství",
+    "description": "Daruj 3 měsíce, 6 měsíců nebo 1 rok komukoli ze svých přátel pomocí naší nové funkce darování",
+    "giftButtonLabel": "darovat členství"
+  }
+}

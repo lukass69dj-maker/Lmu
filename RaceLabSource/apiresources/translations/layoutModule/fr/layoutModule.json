@@ -1,0 +1,73 @@
+{
+  "layoutEditor": {
+    "backToLayoutsBtnLabel": "Layouts",
+    "screenOptions": "écran {{num}}"
+  },
+  "layoutListItem": {
+    "badges": {
+      "allCars": "toutes les voitures",
+      "allCategories": "toutes les catégories",
+      "allGameModes": "tous les modes de jeu",
+      "allSeries": "toutes les séries",
+      "allSessions": "toutes les sessions"
+    }
+  },
+  "newLayoutLabel": "nouveau layout",
+  "openDemoLayoutsBtnLabel": "démo",
+  "openDemoLayoutsSubTitle": "ouvrir en mode overlay démo",
+  "openLayoutsBtnLabel": "ouvrir les layouts",
+  "openLayoutsSubTitle": "ouvrir en mode overlay",
+  "publishLayout": {
+    "title": "Publier le layout dans la communauté",
+    "selectLayoutToUpload": "Sélectionne le layout que tu souhaites uploader",
+    "viewInCommunityLayouts": "Voir dans les layouts communautaires"
+  },
+  "publishLayoutForm": {
+    "hasBeenPublishedBefore": "<b>À noter : </b>Ce layout a déjà été publié. L'upload écrasera toutes les données précédemment uploadées.",
+    "publishNote": "<b>À noter : </b>En publiant ce layout, il sera listé avec ton nom d'utilisateur et un lien vers ton profil Racelab.",
+    "uploadLayout": "Uploader le layout",
+    "noOverlaysError": "Ce layout n'a aucun overlay. Ajoute au moins un overlay avant de publier."
+  },
+  "layoutsPage": {
+    "autoLayoutSelection": "Sélection automatique du layout",
+    "becomePro": "Devenir membre Pro",
+    "typeToFilter": "tape pour filtrer",
+    "off": "Off",
+    "autoOpen": "Ouverture auto",
+    "generatingPreviews": "Patiente, génération des aperçus pour les layouts en cours",
+    "layoutActivationModeTooltip": "Définis la sélection sur Auto pour choisir le layout le plus adapté selon tes règles d'activation. Définis sur Manuel si tu veux décider quel layout activer.",
+    "autoOpenTooltip": "Ouvre automatiquement l'overlay Layouts au démarrage de Racelab",
+    "manual": "Manuel",
+    "disabledProOnlyTooltip": "Bouton désactivé, c'est une fonctionnalité pro.",
+    "openLayouts": "Démarrer les layouts",
+    "closeLayouts": "Arrêter les layouts"
+  },
+  "previewGenerator": {
+    "publishing": "Publication"
+  },
+  "editDescription": {
+    "text": "Décris ton layout et ce qui l'a inspiré. Qu'est-ce qui rend ce design unique ou particulièrement adapté à tes besoins ? Concentre-toi uniquement sur les détails spécifiques au layout - évite les liens, les promotions externes ou tout contenu sans rapport. Tout abus peut entraîner la suppression.",
+    "title": "Description"
+  },
+  "communityLayoutListItem": {
+    "unknown": "inconnu",
+    "madeBy": "Créé par"
+  },
+  "layoutPublishedPage": {
+    "message": "Merci d'avoir partagé ton layout avec la communauté 🤝.",
+    "communityLayoutLink": "Voir dans les layouts communautaires",
+    "title": "Succès !",
+    "yourLayoutsLink": "Aller à tes layouts"
+  },
+  "editTags": {
+    "addNew": "Ajouter un nouveau tag :",
+    "title": "Tags"
+  },
+  "layoutMetaVertical": {
+    "all": "Tout"
+  },
+  "layoutSessionTypes": {
+    "screenTitle": "Ton écran",
+    "streamingTitle": "Stream"
+  }
+}

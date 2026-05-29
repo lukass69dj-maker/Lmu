@@ -1,0 +1,20 @@
+{
+  "plugins": ["@trivago/prettier-plugin-sort-imports", "prettier-plugin-tailwindcss"],
+  "printWidth": 120,
+  "importOrder": [
+    "bootstrap.css",
+    ".css",
+    ".scss",
+    ".svg",
+    "react",
+    "~/shared",
+    "~/server",
+    "~/cockpit-new",
+    "~/cockpit",
+    "~/overlays",
+    "^[./]"
+  ],
+  "importOrderSeparation": true,
+  "importOrderSortSpecifiers": true,
+  "tailwindFunctions": ["clsx", "cn"]
+}

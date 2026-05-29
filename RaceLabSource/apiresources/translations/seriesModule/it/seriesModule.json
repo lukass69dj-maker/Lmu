@@ -1,0 +1,66 @@
+{
+  "friendsLapTimes": {
+    "showBestLaptimesFilter": {
+      "best0": "B0",
+      "best0Tooltip": "Non includere nessun miglior giro nella lista",
+      "best1": "B1",
+      "best1Tooltip": "includi 1 miglior giro alla lista",
+      "best3": "B3",
+      "best3Tooltip": "includi 3 migliori giri alla lista",
+      "best5": "B5",
+      "best5Tooltip": "includi 5 migliori giri alla lista"
+    },
+    "tableColumns": {
+      "delta": "Delta",
+      "friendsDelta": "Delta degli amici",
+      "iRating": "iRating",
+      "laptime": "Tempo sul giro",
+      "name": "Nome"
+    },
+    "title": "amici"
+  },
+  "lapTimeTypes": {
+    "qualiLaptimeAverage": "media tempi sul giro qualifica",
+    "qualiLaptimeBest": "miglior tempo sul giro qualifica",
+    "raceLaptimeAverage": "media tempo sul giro gara",
+    "raceLaptimeBest": "miglior tempo sul giro gara"
+  },
+  "paceGraph": {
+    "averagePace": "Passo medio",
+    "badPace": "Passo scarso",
+    "fastPace": "Passo veloce",
+    "noPace": "Nessun passo",
+    "offPace": "Fuori passo"
+  },
+  "raceStatsTab": {
+    "mostRacesTable": {
+      "columns": {
+        "races": "Gare"
+      }
+    },
+    "mostWinsTable": {
+      "columns": {
+        "irating": "iRating",
+        "name": "Nome",
+        "wins": "Vittorie"
+      }
+    },
+    "overallIncidentsTable": {
+      "columns": {
+        "incidents": "Inc."
+      }
+    },
+    "positionsGainedTable": {
+      "columns": {
+        "gained": "Guadagnato"
+      }
+    },
+    "top5HypeTable": {
+      "columns": {
+        "top5": "Top5"
+      }
+    }
+  },
+  "thisWeekIsOnlyForPro": "I dati di questa settimana richiedono un abbonamento Pro.",
+  "requireProMembership": "richiede abbonamento pro"
+}

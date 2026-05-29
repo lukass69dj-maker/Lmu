@@ -1,0 +1,32 @@
+{
+  "main": {
+    "pageTitle": "hediye racelab üyeliği",
+    "sectionchoosegift": "bir hediye seçin",
+    "period": {
+      "xyear": "[num] yıl",
+      "xmonths": "[num] aylar",
+      "xlifetime": "ömür boyu"
+    },
+    "paymentinfo": {
+      "title": "Önemli bilgi",
+      "content": "Tüm Racelab hediyeleri tek seferlik ödemelerdir - yalnızca bir kez ücretlendirilirsiniz ve yinelenen ödemeler alınmaz."
+    },
+    "sectionchooseuser": "bir kullanıcı seçin",
+    "infotext": "Racelab kullanıcılarınızdan herhangi birine Racelab üyeliği hediye edebilirsiniz: tek seferlik bir ödeme yaparak 3 ay, 6 ay veya bir yıl hediye edebilirsiniz. Arkadaşınızı hediyeniz hakkında gösterge paneli ekranında büyük bir duyuru şeklinde bilgilendireceğiz."
+  },
+  "giftnotification": {
+    "messsage": "Size [gifterUserName] tarafından PRO Racelab üyeliği [giftedPackage] hediye edildi",
+    "submesssage": "Arkadaşınız <span>[gifterUserName]</span> size [giftedPackage] Racelab üyeliğini hediye etti. <br /> Bu nedenle, şu andan itibaren hesabınızda PRO üyeliğini etkinleştirdik! <br /> Üyelik detaylarınızı üyelik sayfasından görüntüleyebilirsiniz.",
+    "closeButtonLabel": "Kabul et ve kapat"
+  },
+  "result": {
+    "success": {
+      "message": "racelab üyeliği [packageName] hediye ettin [giftedUser]",
+      "submessage": "Onlara haber vereceğiz ve bunu hemen hesaplarına ekleyeceğiz. Racelab Pro hediyesini verdiğiniz için teşekkür ederiz!"
+    },
+    "cancelled": {
+      "message": "Görünüşe göre hediye planınız frene bastı!",
+      "submessage": "Herhangi bir sorunuz olması durumunda lütfen bize support@racelab.app adresine bir e-posta gönderin veya iyi bir yardım için bizi Discord'da bulun!"
+    }
+  }
+}

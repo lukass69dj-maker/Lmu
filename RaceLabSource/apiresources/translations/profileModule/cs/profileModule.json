@@ -1,0 +1,22 @@
+{
+  "addSocialLoginLabel": "přidat další způsob přihlášení",
+  "connectedSocialLoginsTitle": "připojené přihlašovací účty",
+  "linkProviderBtnLabel": "Propojit {{provider}}",
+  "logoutBtnLabel": "odhlásit se",
+  "messages": {
+    "socialLoginLinked": "Tvůj účet byl úspěšně propojen.",
+    "socialLoginLinkedTitle": "Propojeno",
+    "socialLoginUnlinkFailed": "Nepodařilo se odpojit {{provider}}. Zkus to prosím znovu.",
+    "socialLoginUnlinkFailedTitle": "Odpojení selhalo",
+    "socialLoginUnlinked": "{{provider}} byl odpojen od tvého účtu.",
+    "socialLoginUnlinkedTitle": "Odpojeno"
+  },
+  "unlinkBtnLabel": "Odpojit",
+  "unlinkBtnTitle": "Odpojit toto přihlášení",
+  "unlinkCancelBtnLabel": "Zrušit",
+  "unlinkConfirmBtnLabel": "Odebrat",
+  "unlinkConfirmLabel": "Odpojit?",
+  "currentLoginBadgeLabel": "Aktuální",
+  "steamNotVerifiedBadgeLabel": "Neověřeno",
+  "steamNotVerifiedTooltip": "Pro ověření propoj se Steamem"
+}

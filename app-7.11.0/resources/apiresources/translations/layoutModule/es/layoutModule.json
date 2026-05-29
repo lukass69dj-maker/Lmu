@@ -1,0 +1,73 @@
+{
+  "layoutEditor": {
+    "backToLayoutsBtnLabel": "Layouts",
+    "screenOptions": "pantalla {{num}}"
+  },
+  "layoutListItem": {
+    "badges": {
+      "allCars": "todos los coches",
+      "allCategories": "todas las categorías",
+      "allGameModes": "todos los modos de juego",
+      "allSeries": "todas las series",
+      "allSessions": "todas las sesiones"
+    }
+  },
+  "newLayoutLabel": "nuevo layout",
+  "openDemoLayoutsBtnLabel": "demo",
+  "openDemoLayoutsSubTitle": "abrir en modo overlay demo",
+  "openLayoutsBtnLabel": "abrir layouts",
+  "openLayoutsSubTitle": "abrir en modo overlay",
+  "editTags": {
+    "addNew": "Añadir nueva etiqueta:",
+    "title": "Etiquetas"
+  },
+  "publishLayout": {
+    "viewInCommunityLayouts": "Ver en layouts de la comunidad",
+    "selectLayoutToUpload": "Selecciona el layout que quieres subir",
+    "title": "Publicar layout en la comunidad"
+  },
+  "publishLayoutForm": {
+    "publishNote": "<b>Atención: </b>Al publicar este layout, aparecerá con tu nombre de usuario y un enlace a tu perfil de Racelab.",
+    "uploadLayout": "Subir layout",
+    "hasBeenPublishedBefore": "<b>Atención: </b>Este layout ya se ha publicado antes. Subirlo sobrescribirá todo el contenido anterior.",
+    "noOverlaysError": "Este layout no tiene overlays. Añade al menos un overlay antes de publicar."
+  },
+  "layoutsPage": {
+    "off": "Off",
+    "autoOpen": "Apertura automática",
+    "becomePro": "Hazte miembro Pro",
+    "autoLayoutSelection": "Selección automática de layout",
+    "generatingPreviews": "Espera, generando vistas previas para los layouts",
+    "layoutActivationModeTooltip": "Ajusta la selección del layout a auto para seleccionar el layout que mejor se ajuste según tus reglas de activación. Ponlo en manual si prefieres decidir qué layout activar.",
+    "typeToFilter": "escribe para filtrar",
+    "manual": "Manual",
+    "disabledProOnlyTooltip": "Botón deshabilitado, esta es una función pro.",
+    "autoOpenTooltip": "Abre el overlay de Layouts automáticamente cuando se inicia Racelab",
+    "closeLayouts": "Detener Layouts",
+    "openLayouts": "Iniciar Layouts"
+  },
+  "previewGenerator": {
+    "publishing": "Publicando"
+  },
+  "layoutMetaVertical": {
+    "all": "Todos"
+  },
+  "layoutPublishedPage": {
+    "title": "¡Listo!",
+    "communityLayoutLink": "Ver en Layouts de la comunidad",
+    "yourLayoutsLink": "Ir a tus layouts",
+    "message": "Gracias por compartir tu layout con la comunidad 🤝."
+  },
+  "editDescription": {
+    "text": "Describe tu layout y la inspiración detrás de él. ¿Qué hace que este diseño sea único o especialmente adecuado para tus necesidades? Céntrate solo en detalles del layout: evita enlaces, promociones externas o contenido no relacionado. El mal uso puede dar lugar a la eliminación.",
+    "title": "Descripción"
+  },
+  "communityLayoutListItem": {
+    "unknown": "desconocido",
+    "madeBy": "Creado por"
+  },
+  "layoutSessionTypes": {
+    "screenTitle": "Tu pantalla",
+    "streamingTitle": "Stream"
+  }
+}

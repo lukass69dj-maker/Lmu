@@ -1,0 +1,87 @@
+{
+  "drivertags": {
+    "section1Title": "tartsd szemmel az ellenfeleidet",
+    "section1Content": "Az új Versenyző címkék funkcióval gyorsan és könnyen felismerheted az ellenfeleidet. Talán találkoztál már egy agresszív versenyzővel, akinek gyenge a netkapcsolata, és emlékeztetni akarod magad rá, ha legközelebb is összefutsz vele - vagy egy nagyszerű csatát vívtál valakivel, és tisztességes versenyzőnek vagy akár barátnak akarod megjelölni. Most megteheted - és a címkék megjelennek az overlayeiden, ahogy folyamatosan kiterjesztjük a funkciót, kezdve a rangsorral.",
+    "section2Title": "hogyan adj hozzá versenyzőket",
+    "section2Content": "Minden alkalommal, amikor belépsz egy session-be, az ellenfeleid megjelennek a \"nemrég látott\" listán. A \"Versenyző hozzáadása\" gombra kattintva elmented őt a \"Mentett versenyzőim\" közé, ahol címkékkel láthatod el és jegyzeteket adhatsz hozzá.",
+    "section2HighlightedMsg": "A hozzárendelt címkéket helyileg tároljuk és senkivel nem osztjuk meg - hacsak nem streamelsz!",
+    "section3Title": "hogyan kezeld a címkézett versenyzőidet",
+    "section3Content": "Miután a versenyzők bekerültek a \"mentett versenyzők\" listára, annyi címkét tehetsz rájuk, amennyit csak szeretnél. Ezek a címkék megjelennek az overlayeiden, így könnyen azonosíthatod őket. Bármely versenyzőhöz hozzáadhatsz szöveges jegyzeteket is, hogy konkrét információkat vagy eseményeket rögzíthess."
+  },
+  "statbot": {
+    "section1Title": "építs kapcsolatot",
+    "section1Content": "Az új StatBot funkciót kifejezetten streamereknek készítettük, hogy a közönséged még közelebb érezhesse magát hozzád. Előre megadott kérdéseket írhatnak a chatedbe, és a StatBot valós idejű statisztikákkal válaszol nekik - a dobogós százalékodtól kezdve a jelenlegi üzemanyagszintedig és a pályahőmérsékletig.",
+    "section1HighlightedMsg": "ahhoz hogy ez a funkció működjön, össze kell kapcsolnod a Twitch fiókodat",
+    "section2Title": "szabd testre a statbotot",
+    "section2Content": "A StatBot építésekor az volt a célunk, hogy a lehető legtöbb irányítást adjuk neked; ezért minden, amit csinál, testreszabható. Engedélyezhetsz vagy letilthatsz egyes parancsokat, és akár korlátozhatod is, hogy bizonyos parancsok csak a Twitch előfizetőid számára legyenek elérhetők."
+  },
+  "vrintegration": {
+    "featureName": "Első lépések a VR-rel",
+    "videoTitle": "Videós áttekintő",
+    "welcome": {
+      "content": "A Racelab VR a legjobb teljesítménnyel, a legsimább interakcióval és teljes headset-kompatibilitással hozza el a szimulátor overlay-eket a virtuális valóságba. Ez az integráció biztosítja, hogy az átfedések természetesek és reszponzívak legyenek, miközben a rendszerre gyakorolt hatás a lehető legalacsonyabb szinten maradjon.",
+      "title": "Üdvözlünk a Racelab VR-ben!"
+    },
+    "overlaysets": {
+      "item1": "Hozz létre több overlay készletet",
+      "title": "Overlay beállítások",
+      "content1": "Az Overlay beállítások lehetővé teszik, hogy különböző overlay konfigurációkat hozz létre különböző forgatókönyvekhez.",
+      "item2": "Helyezd el az overlay-eket a VR-ben pontosan oda, ahová szeretnéd.",
+      "item3": "Gyorsan válts a készletek között egy billentyűparancs segítségével.",
+      "content2": "Ez lehetővé teszi, hogy azonnal alkalmazkodj az overlay-ekkel bármilyen versenyhelyzethez."
+    },
+    "compability": {
+      "title": "Kompatibilitás",
+      "content": "Támogatott platformok: Az OpenXR, OpenVR és OpenComposite támogatott.",
+      "btnlabel": "Tudj meg többet"
+    },
+    "moreinfo": {
+      "content": "Látogass el a dokumentációnkhoz további részletekért, beleértve a telepítést, használatot, fejlett beállításokat és még sok mást.",
+      "title": "További információk",
+      "btnlabel": "Látogass el a dokumentációhoz"
+    }
+  },
+  "raceevents": {
+    "featureName": "Verseny Események",
+    "section1": {
+      "title": "Kulcsfontosságú pillanatok áttekintése",
+      "p1": "Használd a Verseny Események ablakot, hogy közvetlenül a fontos pillanatokhoz ugorj az esemény során, így már nem kell végigtekerni a visszajátszásokon.",
+      "p2": "Mozgasd/méretezd át az ablakot a saját preferenciáid szerint, meg fogja jegyezni a helyét és méretét."
+    },
+    "section2": {
+      "title": "Fül: Ellenfelek",
+      "content": "Válassz ki egy vagy több versenyzőt, hogy megjeleníthesd az eseményeiket a sajátod mellett, így könnyen láthatod, hogyan teljesítenek."
+    },
+    "section4": {
+      "content": "Láttál valakit, aki folyamatosan gyorsabb? Válaszd ki őt a Körfigyelőben, hogy azonnal át tudjad nézni a leggyorsabb körét, és megtudd, hol nyert időt.",
+      "title": "Tab: Körfigyelő"
+    },
+    "section3": {
+      "title": "Tab: Rangsor",
+      "content": "Navigálj bármelyik versenyző nézőpontjára közvetlenül a helyezések listájából, hogy megértsd a csatákat, a tempóváltozásokat és a verseny fejlődését."
+    },
+    "section5": {
+      "title": "Felülvizsgálati jelölő",
+      "content": "Nyomd meg a 'Felülvizsgálati jelölő' billentyűt vezetés közben, hogy elhelyezz egy egyedi eseményjelölőt, és gyorsan visszatérhess arra a pillanatra a verseny után."
+    }
+  },
+  "gamesetup": {
+    "featureName": "Játékbeállítások",
+    "section1": {
+      "title": "Áttekintés",
+      "content": "A legtöbb támogatott játék esetében a Racelab automatikusan be tudja állítani a kapcsolatot a játék és a Racelab között."
+    },
+    "section2": {
+      "title": "LMU és rFactor2",
+      "content": "Az rFactor2 és az LMU esetében a Racelabnak ismernie kell a telepítési mappát a beállítás befejezéséhez. Mivel mindkét cím Steam exkluzív, az automatikus felismerés általában jól működik. Kézi felülbírálat nem elérhető. Vedd figyelembe, hogy ha nemrég változtattál a Steam könyvtáradon (telepítetted a játékot), előfordulhat, hogy a Steam újraindítása szükséges a manifestek frissítéséhez, hogy a Racelab helyesen észlelje a telepítési mappát."
+    },
+    "section3": {
+      "content": "Ha a Steam játékod telepítve van, és a Steam is telepítettként mutatja, de itt nem észlelhető, próbáld meg újraindítani a Steamet. Néha a Steam manifestjei vagy gyorsítótárai nem frissülnek megfelelően, és a Steam újraindítása megoldja a problémát.",
+      "title": "A játék telepítve van, de nem észlelhető"
+    },
+    "section4": {
+      "title": "Kézi Beállítás",
+      "content": "Ha azt szeretnéd, hogy a Racelab ne konfigurálja automatikusan a játékodat, mindig beállíthatod manuálisan is. Kövesd a <link /> útmutatókat a játékok konfigurálásához. Ide is vissza tudsz jönni, és ellenőrizheted, hogy a beállításaid helyesek-e."
+    }
+  }
+}

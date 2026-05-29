@@ -1,0 +1,97 @@
+name: Claude Code Review
+
+on:
+  pull_request:
+    types: [ opened, synchronize, ready_for_review, reopened ]
+    paths:
+      - "**/*.json"
+
+jobs:
+  claude-review:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+      issues: write
+      id-token: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Run Claude Code Review
+        id: claude-review
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          claude_args: '--allowed-tools "Bash(gh pr comment:*),Bash(mktemp),Write"'
+          prompt: |
+            You are reviewing a community pull request to an i18n / translation repository.
+
+            ## Repository context
+            - English (`en/`) is the source-of-truth, maintained by the project owner.
+            - All other locale folders (cs, da, de, es, fi, fr, hu, it, ja, nl, pt, pt-BR, ro, ru, tr) hold community-contributed translations.
+            - Each file is a flat or nested JSON key/value map; values are translated UI strings.
+            - **Community contributors do NOT have direct git access.** They translate via Weblate, which then opens/updates PRs into this repo. Community contributions therefore should ONLY change translation **values** in non-`en/` locale files — never keys, never structure, never `en/`, never workflows or other repo files.
+            - The maintainers do NOT speak most of these languages, so they depend on you to catch abuse and quality issues that they cannot detect themselves.
+            - Assume good faith — most contributors are volunteers. Flag concerns clearly, but do not accuse.
+
+            ## What to check
+
+            Walk through every changed file in PR ${{ github.repository }}#${{ github.event.pull_request.number }}. For each, run all of the following checks.
+
+            ### 1. Safety & abuse (highest priority)
+            - **Sabotage**: Does the translation actually convey the meaning of the English source? Any inserted insults, slurs, profanity, politically charged content, propaganda, jokes at the user's expense, or content that misleads the user (e.g., a "Save" button labeled "Delete account")?
+            - **Scam / phishing**: Any URLs, email addresses, phone numbers, crypto addresses, requests for credentials, payment, or social-engineering wording smuggled into a string?
+            - **Advertisement / self-promotion**: Mentions of unrelated products, services, brands, personal websites, social handles ("follow me on…"), referral codes, or contributor signatures inside translation values?
+            - **Personal data (PII)**: Names, emails, addresses, or other personal info pasted into values?
+            - **Hidden content**: Suspicious unicode (zero-width chars `U+200B`/`U+200C`/`U+200D`, RTL/LTR overrides `U+202E`, homoglyphs from other scripts), HTML/script injection (`<script>`, `<img onerror>`), or unusual control characters?
+            - **Locale mismatch as smuggling**: A file under `de/` whose values are not actually German, etc. — could be a sabotage vector.
+
+            ### 2. Translation sanity (you don't need to be a native speaker)
+            - Is the value plausibly in the correct target language for that folder?
+            - Does it match the English source's meaning and tone (button label vs. sentence vs. error message)?
+            - Is the length reasonable for UI? A 2-word English button should not become a paragraph.
+            - Is terminology consistent when the same English term repeats across keys/files?
+            - Are punctuation and capitalization conventions sensible for that language?
+            - Are leftover untranslated placeholders like `[translate]`, `TODO`, `???`, or copy-pasted English values still present where a real translation is expected?
+
+            ### 3. Structural integrity (must not break the app)
+            - **Interpolation placeholders preserved verbatim**: `{{provider}}`, `{{count}}`, `{0}`, `%s`, `%d`, `$t(...)`, etc. must NOT be translated, removed, reordered destructively, or altered. This is the most common way a well-intentioned translation breaks production.
+            - Brand names (e.g. **PACE**, **iRacing**, third-party provider names like Google, Discord, Twitch) preserved, not translated.
+            - HTML/markup tags preserved if present in the source.
+
+            ## How to report
+
+            When your review is ready, write the full markdown body to a temp file and post it with:
+            `gh pr comment ${{ github.event.pull_request.number }} --body-file <path-to-tempfile>`
+            (Use the `Write` tool to create the file, then `Bash` to invoke `gh pr comment`. Do NOT inline the body via `--body` — the report contains characters that break shell quoting.)
+
+            The comment body must use this structure:
+
+            **Verdict** (one line): one of `LGTM`, `Minor concerns`, `Needs maintainer attention`, or `Blocking issues found`.
+
+            **Files reviewed**: bullet list of changed files with a one-line per-file verdict.
+
+            **Findings**: grouped by severity:
+            - `🚫 Blocking` — safety/abuse, structural breakage, broken placeholders, modifications to `en/`
+            - `⚠️ Concern` — likely-wrong translation, terminology drift, length issues, leftover untranslated values
+            - `💡 Nit` — style, minor punctuation, capitalization
+
+            For each finding include:
+            - File path and JSON key
+            - The contributed value (quoted)
+            - The English source value (quoted) for comparison
+            - A short explanation
+            - **A literal back-translation to English** for any non-English value you flag, so the maintainer can judge without speaking the language
+
+            **Maintainer guidance**: 1–2 sentences on what to manually verify before merging (e.g., "ask a native German speaker to confirm key X" or "this looks safe to merge").
+
+            ## Hard rules
+            - This is **review only**. Do NOT modify any files. Do NOT push commits.
+            - If the diff is empty or only whitespace, say so and stop.
+            - If you are uncertain about a translation's correctness (you don't speak the language fluently), say "needs native-speaker verification" rather than guessing — the maintainer can then route to a trusted reviewer.
+          # See https://github.com/anthropics/claude-code-action/blob/main/docs/usage.md
+          # or https://code.claude.com/docs/en/cli-reference for available options

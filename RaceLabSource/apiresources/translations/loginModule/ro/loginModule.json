@@ -1,0 +1,24 @@
+{
+  "cantSignIn": "nu te poți loga?",
+  "clickHere": "Click aici",
+  "errors": {
+    "severNotRunning": {
+      "hint1": "Din când în când, antivirusul poate bloca aplicația. Vă rugăm să adăugați RaceLab la whitelist-ul antivirusului dvs. Acesta poate avea o secțiune \"live protection\" unde aplicația mai poate fi blocată. Asigurați-vă că adăugați RaceLab în \"whitelist\" și acolo.",
+      "hint2": "RaceLab folosește portul {{number}}, care este esențial ca aplicația să ruleze cum trebuie. Uneori alte aplicații pot folosi același port, ceea ce va crea un conflict cu RaceLab când îl vei porni.",
+      "hint3": "Cum verific dacă portul {{number}} este folosit? Deschideți \"Resource Manager\" în Windows, mergeți la tabul \"Network\" și verificați secțiunea \"listening ports\". Mergeți prin listă pentru a verifica dacă portul {{number}} este acolo și veți putea vedea care aplicație îl folosește.",
+      "info": "RaceLab nu a putut porni corespunzător",
+      "restartAfterDone": "Vă rugăm să redeschideți RaceLab după aceste modificări pentru a vedea dacă problema este rezolvată",
+      "subInfo": "Vă rugăm să vă asigurați că ați verificat următoarele"
+    }
+  },
+  "linkLabel": "link",
+  "signInBtnLabel": "Logare",
+  "troubleShootSteps": {
+    "info": "Încearcă următoarele pentru a rezolva problema:",
+    "step1": "Asigură-te că nu folosești nici o aplicație pe portul <strong>{{port}}</strong>. Dacă nu știi cum să verifici, uită-te aici:",
+    "step2": "asigură-te că ai instalat Google Chrome",
+    "step3": "Încearcă sa downloadezi ultima versiune de pe site-ul racelab.app:",
+    "step4": "Dacă incă ai probleme, contactează-ne direct pe canalul de Discord:",
+    "stepsCompletedBtnLabel": "Pași completați"
+  }
+}

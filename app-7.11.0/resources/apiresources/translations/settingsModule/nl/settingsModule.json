@@ -1,0 +1,397 @@
+{
+  "appSettingsPage": {
+    "enableHardwareAcceleration": "hardwareversnelling inschakelen",
+    "enableHardwareAccelerationTooltip": "Als je geen transparantie ervaart in de overlays (volledig zwarte achtergrond voor alle overlays), dan wordt je geadviseerd om je hardwareversnelling uit te schakelen",
+    "notifications": {
+      "resetCache": {
+        "content": "Applicatiecache is gewist. Start RaceLab nu opnieuw op.",
+        "title": "Instellingen"
+      }
+    },
+    "startMinimized": "Geminimaliseerd opstarten",
+    "startWithWindows": "Opstarten met Windows"
+  },
+  "connectionSettingsPage": {
+    "info1": "Dit is de connectie poort naar de race simulator.",
+    "info2": "Bijna elke racesimulator specifieert een poort waar RaceLab verbinding mee kan maken. Dit is een nummer dat je moet opgeven voor de applicatie om verbinding te kunnen maken met de racesimulator.",
+    "info3": "Je kan deze waarde meestal vinden in het menu in de sim, of op een specifieke locatie in je bestandssysteem.",
+    "info4": "Als je niet zeker weet waar je deze waarde kan vinden, kijk dan op de ondersteuningspagina - eerste stappen om te weten waar je deze waarde voor je geselecteerde sim vindt.",
+    "linkLabel": "link",
+    "notifications": {
+      "simCommandPassChanged": {
+        "content": "'commandPasswordKey'-instellingen zijn gewijzigd. U moet RaceLab opnieuw starten om deze nieuwe wijziging toe te passen.",
+        "title": "Instellingen"
+      },
+      "simConnPassChanged": {
+        "content": "'connectionPassword' instellingen zijn gewijzigd. Je moet RaceLab opnieuw starten om deze nieuwe wijziging toe te passen.",
+        "title": "Instellingen"
+      },
+      "simPortChanged": {
+        "content": "De instellingen van de verbindingspoort zijn gewijzigd. Je moet RaceLab opnieuw starten om deze nieuwe wijziging toe te passen.",
+        "title": "Instellingen"
+      }
+    }
+  },
+  "keyAndButtonBindingsPage": {
+    "buttonBindings": {
+      "lockUnlockOverlays": "Overlays vergrendelen/ontgrendelen",
+      "openCloseNamedOverlay": "Open/Sluit {{name}} Overlay",
+      "showHideOverlaysAndLayouts": "Overlays en lay-outs weergeven/verbergen",
+      "toggleVr": "VR in- of uitschakelen",
+      "cycledeltabarcomparisonmode": "schakel delta balk vergelijk modus",
+      "recenterVr": "VR hercentreren",
+      "toggleVrDescription": "VR-modus aan- en uitzetten",
+      "recenterVrDescription": "HMD-positie hercentreren",
+      "overlaySetCycleNext": "Volgende overlay set",
+      "overlaySetCycleNextDescription": "Doorloop overlay sets",
+      "overlaySetX": "Overlay Set {{name}}",
+      "overlaySetXDescription": "Activeer overlay set {{name}}",
+      "overlaySetCyclePreviousDescription": "Doorloop overlay sets in omgekeerde volgorde",
+      "overlaySetCyclePrevious": "Vorige overlay set",
+      "pressAnyButton": "Druk op een knop/toets…",
+      "chooseButton": "Klik op de gedetecteerde knop/toets om te bevestigen:",
+      "bindingExistsToast": {
+        "title": "Toetsbinding",
+        "content": "Knop is al gebonden aan dit commando"
+      },
+      "assign": "Toewijzen",
+      "resetGForceMeter": "G-kracht meter resetten",
+      "resetGForceMeterDescription": "Wist de waarden van de G-kracht meter"
+    },
+    "resetButtonBindingsBtnLabel": "reset knop bindingen",
+    "restartNeededAlert": "Start Racelab opnieuw op om alle nieuwe sneltoetsen te activeren!"
+  },
+  "overlaySettingsPage": {
+    "livePositionsInputTitle": "live posities",
+    "livePositionsOffInformation": "Posities veranderen alleen als je de start/finishlijn overschrijdt. Deze optie vereist niet dat het aantal wagens op 63 staat, hoewel het sterk wordt aanbevolen.",
+    "livePositionsOffTitle": "Live-posities uit:",
+    "livePositionsOnInformation": "Live-posities laten je de positieveranderingen onmiddellijk tijdens de race zien. Het betekent dat je niet hoeft te wachten om jouw positie te zien als je iemand inhaalt. Om dit goed te laten werken, moet je het aantal wagens in iRacing op 63 zetten.",
+    "livePositionsOnTitle": "Live-posities op:",
+    "nativeSimRelativesOffInformation": "Gebruik dit wanneer je Racelab's relatieve tijdsberekening wil gebruiken. Sommige simulatoren hebben relatieve timings in hun telemetrie, om te kunnen zeggen hoe ver twee auto's van elkaar op de baan zitten, andere niet. Racelab heeft zijn eigen implementatie voorzien om die relatieve timing te berekenen mocht een simulator deze niet hebben. Er is geen goeie of slechte keuze hierin, maar het is goed om te weten dat de relatieve tijdsberekening van Racelab nooit 100% zal matchen met die van de simulator zelf. Dat is niet omdat de berekening van Racelab niet accuraat is, maar omwille van hoe zo'n zaken worden berekend. Het is geen exact getal zoals meters of kg. Het is een berekening gebaseerd op vele verschillende variabelen wat dan resulteert in een 'relatieve afstand in seconden' optie.",
+    "nativeSimRelativesOffTitle": "Oorspronkelijke relatieve timings uit:",
+    "nativeSimRelativesOnInformation": "Gebruik dit wanneer je de relatieve berekening van de simulator wil gebruiken (als het beschikbaar is).",
+    "nativeSimRelativesOnTitle": "Oorspronkelijke relatieve timings aan:",
+    "nativeSimRelativesTitle": "Oorspronkelijke relatieve timings",
+    "notifications": {
+      "resetOverlayPositions": {
+        "content": "Overlayposities zijn teruggezet naar de standaardconfiguratie.",
+        "title": "Instellingen"
+      },
+      "resetOverlaySettings": {
+        "content": "Overlay-instellingen zijn teruggezet naar de standaardconfiguratie.",
+        "title": "Instellingen"
+      },
+      "resetVrSettings": {
+        "content": "VR configuratie werd teruggeplaatst naar fabrieksinstellingen.",
+        "title": "Instellingen"
+      }
+    },
+    "resetOverlayPositionsBtnLabel": "Overlay posities resetten",
+    "resetOverlaySettingsBtnLabel": "Overlay instellingen resetten",
+    "resetVrSettingsBtnLabel": "VR instellingen resetten",
+    "telemetryRecordingInputTitle": "telemetrie opname",
+    "telemetryRecordingOffInformation": "Er wordt geen telemetrie naar onze servers verzonden, je zal jouw telemetrie van je snelste rondetijd overalle sessies niet zien, jouw vrienden zullen ook niets van je telemetrie kunnen zien.",
+    "telemetryRecordingOffTitle": "Telemetrie-opname uit:",
+    "telemetryRecordingOnInformation": "De telemetrie van jouw snelste ronde wordt naar onze servers verzonden, zodat je deze elke keer kan laden en delen met je vrienden (met behulp van de vergelijkingsfunctie voor invoertelemetrie).",
+    "telemetryRecordingOnTitle": "Telemetrie-opname aan:",
+    "addOverlay": "Overlay toevoegen"
+  },
+  "streamingPage": {
+    "instruction": {
+      "enableChatRoles": "schakel <strong>chat:read</strong>, <strong>chat:edit</strong> in",
+      "generateToken": "Token genereren",
+      "generateTokenBtn": "Token genereren",
+      "restartRacelab": "RaceLab opnieuw opstarten",
+      "setAccessTokenHere": "voeg je access token hier toe",
+      "setChannelNameHere": "Voeg jouw kanaal naam toe (enkel kleine letters)",
+      "title": "Instructies om access token te verkrijgen"
+    },
+    "twitchAccessTokenInput": "Twitch Access Token",
+    "twitchChannelNameInput": "Twitch kanaalnaam"
+  },
+  "tabs": {
+    "appSettings": "Applicatie instellingen",
+    "friends": "Vrienden",
+    "keyAndButtonBindings": "toets- en knopbindingen",
+    "streaming": "Streaming"
+  },
+  "driverTagsPage": {
+    "savedDriversTitle": "mijn opgeslagen rijders",
+    "recentlySeenDriversTitle": "recent gezien",
+    "cannotAddMoreDrivers": "Je kan niet meer rijders toevoegen met het gratis membership pakket",
+    "cancelButtonLabel": "annuleren",
+    "editButtonLabel": "aanpassen",
+    "saveButtonLabel": "opslaan",
+    "gettingStartedButtonLabel": "van start gaan met opgeslagen rijders",
+    "youHaventSavedAnyDriversText": "Het ziet ernaar uit dat je geen rijders hebt opgeslagen.",
+    "clickToLearnHowToGetStarted": "Klik op de knop hieronder om te leren hoe je van start kan gaan met deze feature...",
+    "haventRacedWithAnyoneRecently": "Het ziet ernaar uit dat je recentelijk niet hebt gereden tegen iemand.",
+    "whenYouJoinAllDriversWillAppear": "Wanneer je een sessie joined, gaan alle rijders in deze lijst verschijnen.",
+    "startTypingToFilter": "begin te typen om te filteren…",
+    "refreshListButtonLabel": "Ververs lijst",
+    "addDriverButtonLabel": "rijder toevoegen",
+    "deleteButtonLabel": "verwijder",
+    "deleteNoteWarningMessage": "Ben je zeker dat je deze notitie wil verwijderen? Eenmaal verwijderd kan je deze niet meer herstellen",
+    "deleteDriverWarningMessage": "Ben je zeker dat je deze rijder wil verwijderen? Eenmaal verwijderd kan je deze niet meer herstellen",
+    "notesSectionLabel": "Notities",
+    "lockedFeatureNotificationText": "Gratis gebruikers kunnen tot 5 rijders opslaan. Om meer rijders op te kunnen slaan, moet je een pro member worden."
+  },
+  "vrSettingsPage": {
+    "settings": "Instellingen",
+    "reset": "VR-configuratie resetten",
+    "resetAll": "Alles resetten",
+    "title": "VR-instellingen",
+    "download": "Downloaden",
+    "subText": "Configureer je overlays die in je VR-headset worden weergegeven.",
+    "notInstalled": "<strong>RacelabVR</strong> is niet geïnstalleerd. Het is een aparte applicatie die nodig is om VR-functies in te schakelen.",
+    "overlaysX": "Overlays {{name}}",
+    "overlays": "Overlays",
+    "setX": "Set {{name}}",
+    "tab": {
+      "advancedSettings": "Geavanceerde instellingen",
+      "keyBindings": "Toetsbindingen"
+    },
+    "createNewSet": "Nieuwe set aanmaken",
+    "selectOverlay": "Overlay selecteren",
+    "duplicateSet": "Set dupliceren",
+    "advancedSettings": {
+      "welcomeOverlayTitle": "Welkomst-overlay tonen",
+      "welcomeOverlayDescription": "Toont een welkomst-overlay wanneer VR start. Vervaagt automatisch na enkele seconden. Helpt nieuwe gebruikers te bevestigen dat RaceLabVR actief is, vooral als overlays aanvankelijk buiten beeld zijn.",
+      "performanceAndScaling": "Prestaties & schaling",
+      "fpsLimit": "FPS-limiet",
+      "worldLockedPositionsTitle": "Wereldvergrendelde posities gebruiken (OpenXR)",
+      "worldLockedPositionsDescription": "Deze eigenschap is standaard ingesteld op true. Op false zetten is een oplossing voor Varjo Base v4.4 en hoger, die een bug hebben waardoor wereldvergrendelde overlays op de verkeerde positie verschijnen of helemaal niet.\n\nWanneer ingesteld op false, converteert de OpenXR API-laag wereldrelatieve posities elk frame naar hoofdrelatieve posities en dient overlays in als hoofdvergrendelde overlays.",
+      "fpsLimitDescription": "Beperkt de FPS van de overlay-rendering. Heeft geen invloed op de FPS van het spel.",
+      "mouse": "Muis",
+      "resolutionScale": "Resolutieschaal",
+      "resolutionScaleDescription": "Bepaalt de schaalfactor voor de overlayresolutie. Een waarde van 1 betekent geen schaling. Het verhogen van deze waarde schaalt zowel breedte als hoogte, waardoor het totale aantal pixels kwadratisch toeneemt — wat resulteert in aanzienlijk hoger VRAM-gebruik. Deze waarde boven 1 verhogen is vooral nuttig voor Varjo-headset gebruikers.",
+      "invertYAxis": "Y-as omkeren",
+      "positionSensitivity": "Positiegevoeligheid",
+      "enableOpenXRDescription": "OpenXR-ondersteuning inschakelen",
+      "invertYAxisDescription": "De Y-as omkeren voor muisbediening (overlays positioneren)",
+      "positionSensitivityDescription": "Muisgevoeligheid voor het positioneren van overlays",
+      "rotationSensitivity": "Rotatiegevoeligheid",
+      "rotationSensitivityDescription": "Muisgevoeligheid voor het roteren van overlays",
+      "mouseWheelDelta": "Muiswielverschuiving",
+      "mouseWheelDeltaDescription": "Gevoeligheid voor muiswielinvoer (transparantie aanpassen)",
+      "enableOpenXR": "OpenXR inschakelen"
+    },
+    "typeToFilter": "typ om te filteren…",
+    "disable": "Uitschakelen",
+    "delete": "Verwijderen",
+    "enable": "Inschakelen",
+    "gazeBasedTransparency": "Blikgebaseerde transparantie",
+    "edit": "Aanpassen",
+    "gazeBasedTransparencySettings": {
+      "start": "Begin",
+      "end": "Einde",
+      "title": "Begin-/eindafstand [m]",
+      "minimumOpacity": "Minimale doorzichtigheid",
+      "description": "Overlays worden transparanter naarmate je verder weg kijkt. Stel de afstand in waarop dit begint en eindigt. Transparantie wordt geïnterpoleerd tussen begin- en eindpunten en bereikt minimale alfa op de eindafstand.",
+      "minimumOpacityDescription": "Stelt in hoe transparant overlays worden wanneer ze volledig vervaagd zijn door afstand. 0 = volledig transparant (onzichtbaar)."
+    },
+    "emptyDescription": "Er zijn nog geen overlays toegevoegd.",
+    "addSample": "Voorbeeld toevoegen",
+    "empty": "Leeg",
+    "overlaySetActive": "Deze set is <strong>actief</strong>",
+    "overlaySetsDescription": "Maak meerdere overlay sets aan en schakel er gemakkelijk tussen, zelfs tijdens een race. Activeer ze hier of via <strong className=\"text-white/80\">toetsbindingen</strong>.",
+    "activate": "Activeren",
+    "disabled": "uitgeschakeld",
+    "overlaySets": "Overlay sets",
+    "autoStartVr": {
+      "title": "VR automatisch starten",
+      "description": "Start de VR-applicatie automatisch wanneer Racelab start. Dit betekent dat je automatisch alle overlays in je VR-headset hebt die je eerder hebt ingesteld, zonder handmatig op de VR-knop in Racelab te drukken."
+    },
+    "addOverlay": "Overlay toevoegen",
+    "gettingStartedBtnLabel": "Aan de slag met VR"
+  },
+  "keyBindingsSettingsPage": {
+    "initializingDevices": "apparaten initialiseren…",
+    "tabs": {
+      "overlayToggles": "Overlay schakelaars",
+      "misc": "Overig",
+      "vr": "VR"
+    },
+    "title": "Toetsbindingen",
+    "bindings": "Bindingen",
+    "subtitle": "Koppel belangrijke functies aan je stuur, knoppendoos, toetsenbord of een ander invoerapparaat.",
+    "stoppedDescription": "De externe toetsbindingscomponent is gestopt. Bindingen werken niet totdat opnieuw gestart.",
+    "resetAll": "Alles resetten",
+    "stoppedTitle": "Waarschuwing:",
+    "devices": "Apparaten",
+    "noInputDevicesFound": "Geen invoerapparaten gevonden. Alleen toetsenbordinvoer is beschikbaar.",
+    "noDevices": "Geen apparaten",
+    "searchPlaceholder": "zoeken…",
+    "restart": "Herstarten"
+  },
+  "raceevents": {
+    "title": "Race Events",
+    "enable": {
+      "title": "Race Events inschakelen",
+      "text": "Schakel de Race Events-functie in of uit. Wanneer uitgeschakeld wordt het venster verborgen en stopt alle achtergrondverwerking."
+    },
+    "subText": "Basisinstellingen configureren",
+    "position": "Positie",
+    "gettingStartedBtnLabel": "Aan de slag",
+    "autoOpen": {
+      "text": "Opent het Race Events-venster wanneer je aan het toeschouweren bent en sluit het wanneer je rijdt.",
+      "title": "Automatisch openen & sluiten"
+    },
+    "welcomeDialog": {
+      "title": "Welkomstvenster tonen",
+      "text": "Toon het welkomstvenster opnieuw de volgende keer dat je het Race Events-venster opent."
+    },
+    "size": "Grootte",
+    "windowPosition": {
+      "title": "Vensterpositie"
+    },
+    "resetPosition": "Resetten"
+  },
+  "gamebox": {
+    "folderDoesNotExist": "Map bestaat niet",
+    "couldNotFindGameFolder": "Spelmap niet gevonden",
+    "error": "Fout",
+    "gameNotDetected": "Spel niet gedetecteerd",
+    "setupComplete": "installatie voltooid",
+    "instructions": "Instructies",
+    "setupIncomplete": "installatie onvolledig",
+    "gameRequiresManualSetup": "Spel vereist handmatige installatie"
+  },
+  "gameSetupSettingsPage": {
+    "help": "Help",
+    "title": "Spelinstelling",
+    "subText": "Configureer spellen zodat racelab gegevens kan ontvangen en overlays kan weergeven"
+  },
+  "configureButton": {
+    "documentation": "Documentatie",
+    "openFolder": "Map openen",
+    "recheck": "Configuratie opnieuw controleren",
+    "configure": "Configureren"
+  },
+  "checkTag": {
+    "tooltip": "Handmatige stap. Racelab kan de status van deze stap niet automatisch detecteren. Klik op deze tag voor meer informatie. Eenmaal voltooid kan het worden genegeerd."
+  },
+  "toolsManagerSettingsPage": {
+    "title": "Tools Manager",
+    "subText": "Laat RaceLab voor je gemak het starten en stoppen van je externe tools regelen.",
+    "readGuide": "Lees de handleiding",
+    "quickAdd": {
+      "label": "gedetecteerde tools - snel toevoegen"
+    },
+    "apps": {
+      "label": "apps ({{count}})",
+      "description": "Apps in deze lijst worden door RaceLab gestart en gestopt volgens het schema dat je instelt.",
+      "addBtn": "Toevoegen",
+      "emptyTitle": "Nog geen apps geconfigureerd",
+      "emptyDescription": "Klik op \"Toevoegen\" om er handmatig een toe te voegen, of gebruik snel toevoegen hierboven als er tools zijn gedetecteerd.",
+      "freeLimitNotice": "{{count}} / {{limit}} op Free.",
+      "freeLimitTooltip": "Free-gebruikers kunnen tot {{limit}} apps configureren. Upgrade naar Pro voor onbeperkt.",
+      "upgradeForUnlimited": "Upgrade voor onbeperkt"
+    },
+    "closeWhileDriving": {
+      "label": "gesloten tijdens het rijden ({{count}})",
+      "description": "Apps in deze lijst worden automatisch gesloten zodra een sim wordt gestart.",
+      "addBtn": "Toevoegen",
+      "emptyTitle": "Nog geen apps geconfigureerd om te sluiten tijdens het rijden",
+      "emptyDescription": "Handig voor apps die niet mogen draaien terwijl een sim actief is."
+    },
+    "card": {
+      "statusRunning": "Actief",
+      "statusStopped": "Gestopt",
+      "statusNotRunning": "Niet actief",
+      "triggerLabel": "Trigger",
+      "triggerCloseOnSim": "Gesloten wanneer een sim start",
+      "startLabel": "Start",
+      "stopLabel": "Stop",
+      "simsLabel": "Sims",
+      "instancesCount": "{{count}} instanties",
+      "actionStart": "Start",
+      "actionStop": "Stop",
+      "actionCloseNow": "Nu sluiten",
+      "actionNotRunning": "Niet actief",
+      "actionEdit": "Aanpassen",
+      "actionDelete": "Verwijderen",
+      "actionDrag": "Sleep om te herordenen",
+      "delayBefore": "voor start",
+      "delayAfter": "na start",
+      "delayTooltip": "Vertragingen voor automatisch starten van deze app"
+    },
+    "editDialog": {
+      "addTitle": "app toevoegen",
+      "editTitle": "app bewerken",
+      "tabGeneral": "Algemeen",
+      "tabAdvanced": "Geavanceerd",
+      "name": "Naam",
+      "namePlaceholder": "Tool-naam",
+      "enabled": "Ingeschakeld",
+      "executablePath": "Pad naar executable",
+      "executablePathPlaceholder": "Pad naar executable",
+      "btnBrowse": "Bladeren",
+      "btnFromRunning": "Uit lopende processen...",
+      "autoStart": "Automatisch starten",
+      "autoStop": "Automatisch stoppen",
+      "simFilter": "Sim-filter (leeg = alle sims)",
+      "cancel": "Annuleren",
+      "save": "Opslaan",
+      "arguments": "Argumenten",
+      "argumentsPlaceholder": "Command-line argumenten (optioneel)",
+      "workingDirectory": "Werkmap",
+      "workingDirectoryPlaceholder": "Laat leeg om de map van de executable te gebruiken",
+      "terminationMode": "Beeindigingsmodus",
+      "terminationModeHelp": "Graceful wordt aanbevolen omdat de tool dan netjes kan afsluiten. Als een tool niet reageert, krijgen Force en Force by name de klus alsnog geklaard.",
+      "sendCloseTwice": "Sluitsignaal twee keer sturen",
+      "sendCloseTwiceHelp": "Sommige tools minimaliseren naar het systeemvak bij het eerste sluitsignaal. Schakel dit in om na een vertraging een tweede sluiting te sturen.",
+      "secondCloseDelay": "Vertraging voor tweede sluiting (seconden)",
+      "autoMinimize": "Venster automatisch minimaliseren",
+      "autoMinimizeHelp": "Minimaliseer het venster van de tool nadat het geopend is.",
+      "autoMinimizeDelay": "Minimaliseer-vertraging (seconden)",
+      "stopFlash": "Knipperen taakbalk stoppen",
+      "stopFlashHelp": "Wis het knipperen van de taakbalk na het minimaliseren.",
+      "stopFlashDelay": "Vertraging voor stoppen knipperen (seconden)",
+      "preStartDelay": "Vertraging voor start (ms)",
+      "preStartDelayHelp": "Wacht zo lang voordat de app wordt gestart. Handig als hij afhankelijk is van iets dat eerst opkomt.",
+      "postStartDelay": "Vertraging na start (ms)",
+      "postStartDelayHelp": "Wacht zo lang na het starten voordat de volgende app wordt gestart. Handig voor tools die even nodig hebben om te initialiseren.",
+      "protectedError": "RaceLab kan zichzelf niet beheren - kies een andere applicatie."
+    },
+    "closeDialog": {
+      "addTitle": "app toevoegen om te sluiten tijdens het rijden",
+      "editTitle": "app bewerken die wordt gesloten tijdens het rijden",
+      "description": "Deze applicatie wordt automatisch gesloten zodra een sim wordt gestart.",
+      "namePlaceholder": "App-naam",
+      "appToClose": "Applicatie om te sluiten",
+      "appToClosePlaceholder": "Pad naar executable, of gewoon MyApp.exe",
+      "appToCloseHelp": "Wordt op image-naam herkend. Het volledige pad is niet vereist.",
+      "terminationModeHelp": "Graceful wordt aanbevolen. Gebruik Force of Force by name als de applicatie niet reageert.",
+      "protectedError": "RaceLab kan zichzelf niet sluiten - kies een andere applicatie."
+    },
+    "startupMode": {
+      "manual": "Handmatig",
+      "withRacelab": "Met RaceLab",
+      "withSim": "Met sim"
+    },
+    "shutdownMode": {
+      "manual": "Handmatig (laat draaien)",
+      "withRacelab": "Met RaceLab",
+      "withSim": "Met sim"
+    },
+    "terminationMode": {
+      "graceful": "Graceful (signaal naar het proces)",
+      "forceTree": "Force",
+      "forceByName": "Force by name"
+    },
+    "picker": {
+      "title": "kies een lopend proces",
+      "searchPlaceholder": "Zoek op naam of pad...",
+      "loading": "Processen laden...",
+      "loadError": "Kon processen niet opvragen: {{error}}",
+      "noMatches": "Geen overeenkomende processen.",
+      "instancesCount": "{{count}} instanties",
+      "pidLabel": "pid {{pid}}",
+      "pathNotAccessible": "Pad niet toegankelijk (systeemproces)",
+      "showSystemProcesses": "Toon systeemprocessen (geen pad)",
+      "filteredCount": "{{filtered}} van {{total}}",
+      "cancel": "Annuleren"
+    }
+  }
+}

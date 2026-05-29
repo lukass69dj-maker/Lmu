@@ -1,0 +1,32 @@
+{
+  "result": {
+    "cancelled": {
+      "message": "Oups, on dirait que ton plan cadeau a freiné des quatre fers !",
+      "submessage": "Si tu as des questions, envoie-nous un mail à support@racelab.app ou rejoins-nous sur Discord pour de l'aide !"
+    },
+    "success": {
+      "submessage": "Nous le préviendrons et ajouterons immédiatement le cadeau à son compte. Merci d'avoir offert un abonnement Racelab Pro !",
+      "message": "tu as offert [packageName] d'abonnement Racelab à [giftedUser]"
+    }
+  },
+  "main": {
+    "pageTitle": "offre l'abonnement racelab",
+    "sectionchoosegift": "choisis un cadeau",
+    "paymentinfo": {
+      "content": "Tous les cadeaux Racelab sont des paiements uniques - tu ne seras débité qu'une seule fois et aucun paiement récurrent ne sera prélevé.",
+      "title": "Info importante"
+    },
+    "period": {
+      "xmonths": "[num] mois",
+      "xyear": "[num] an",
+      "xlifetime": "à vie"
+    },
+    "sectionchooseuser": "choisis un utilisateur",
+    "infotext": "Tu peux offrir un abonnement Racelab à n'importe quel utilisateur Racelab : avec un paiement unique, tu peux offrir 3 mois, 6 mois ou une année complète. Nous informerons ton ami de ton cadeau via une grande annonce sur son tableau de bord."
+  },
+  "giftnotification": {
+    "messsage": "Tu as reçu en cadeau [giftedPackage] d'abonnement Racelab PRO de la part de [gifterUserName]",
+    "closeButtonLabel": "Accepter et fermer",
+    "submesssage": "Ton ami <span>[gifterUserName]</span> t'a offert [giftedPackage] d'abonnement Racelab. <br /> Pour cette raison, nous venons d'activer l'abonnement PRO sur ton compte dès maintenant ! <br /> Tu peux voir les détails de ton abonnement sur la page abonnement."
+  }
+}

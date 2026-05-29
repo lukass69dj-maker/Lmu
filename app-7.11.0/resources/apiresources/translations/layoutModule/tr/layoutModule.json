@@ -1,0 +1,73 @@
+{
+  "layoutEditor": {
+    "backToLayoutsBtnLabel": "Düzenler",
+    "screenOptions": "ekran {{num}}"
+  },
+  "layoutListItem": {
+    "badges": {
+      "allCars": "Bütün Araçlar",
+      "allCategories": "Bütün Kategoriler",
+      "allGameModes": "Bütün Oyun Modları",
+      "allSeries": "Bütün Seriler",
+      "allSessions": "Bütün Sezonlar"
+    }
+  },
+  "newLayoutLabel": "Yeni düzen",
+  "openDemoLayoutsBtnLabel": "demo",
+  "openDemoLayoutsSubTitle": "demoyu katman modunda aç",
+  "openLayoutsBtnLabel": "açık düzenler",
+  "openLayoutsSubTitle": "katman modunda aç",
+  "publishLayout": {
+    "title": "Topluluk için düzen yayınlayın",
+    "selectLayoutToUpload": "Yüklemek istediğiniz düzeni seçin",
+    "viewInCommunityLayouts": "Topluluk düzenlerinde görüntüle"
+  },
+  "publishLayoutForm": {
+    "hasBeenPublishedBefore": "<b>Lütfen dikkat: </b>Bu düzen daha önce yayınlanmıştır. Yükleme, daha önce yüklenen tüm verilerin üzerine yazacaktır.",
+    "publishNote": "<b>Lütfen dikkat: </b>Bu düzeni yayınladığınızda, kullanıcı adınız ve Racelab profilinize bir bağlantı ile listelenecektir.",
+    "uploadLayout": "Düzen yükle",
+    "noOverlaysError": "Bu düzende kaplama yok. Yayınlamadan önce en az bir kaplama ekle."
+  },
+  "previewGenerator": {
+    "publishing": "Yayınlama"
+  },
+  "layoutMetaVertical": {
+    "all": "Hepsi"
+  },
+  "editDescription": {
+    "title": "Açıklama",
+    "text": "Düzeninizi ve arkasındaki ilham kaynağını açıklayın. Bu tasarımı benzersiz veya ihtiyaçlarınıza özellikle uygun kılan nedir? Yalnızca düzene özgü ayrıntılara odaklanın; bağlantılardan, harici promosyonlardan veya ilgisiz içerikten kaçının. Yanlış kullanım silinmeye neden olabilir."
+  },
+  "layoutPublishedPage": {
+    "communityLayoutLink": "Topluluk Düzenlerinde Görüntüle",
+    "title": "Başarılı!",
+    "message": "Düzeninizi topluluğa sunduğunuz için teşekkür ederiz 🤝.",
+    "yourLayoutsLink": "Düzenlemelerinize gidin"
+  },
+  "layoutsPage": {
+    "autoOpen": "Otomatik açık",
+    "becomePro": "Pro üye olun",
+    "autoLayoutSelection": "Otomatik düzen seçimi",
+    "typeToFilter": "filtrelenecek tür",
+    "autoOpenTooltip": "Racelab başladığında Düzenleri otomatik olarak açar",
+    "off": "Kapalı",
+    "manual": "Manuel",
+    "disabledProOnlyTooltip": "Düğme devre dışı bırakılmıştır, bu profesyonel bir özelliktir.",
+    "closeLayouts": "Düzenleri Durdur",
+    "openLayouts": "Düzenleri Başlat",
+    "generatingPreviews": "Lütfen bekleyin, düzenler için önizlemeler oluşturuluyor",
+    "layoutActivationModeTooltip": "Etkinleştirme kurallarınıza göre en iyi eşleşen düzeni seçmek için düzen seçimini otomatik olarak ayarlayın. Hangi düzeni etkinleştirmek istediğinize kendiniz karar vermek istiyorsanız manuel olarak ayarlayın."
+  },
+  "communityLayoutListItem": {
+    "unknown": "Bilinmiyor",
+    "madeBy": "Tarafından yapılmıştır"
+  },
+  "editTags": {
+    "addNew": "Yeni bir etiket ekleyin:",
+    "title": "Etiketler"
+  },
+  "layoutSessionTypes": {
+    "screenTitle": "Sizin Ekranınız",
+    "streamingTitle": "Yayın"
+  }
+}

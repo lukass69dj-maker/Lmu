@@ -1,0 +1,147 @@
+{
+  "eventsTable": {
+    "observingYourself": {
+      "detail": "Nézd meg az eseményeidet a <link>Személyes</link> fülön.",
+      "line1": "Önmagadat figyeled."
+    },
+    "startRacing": "Versenyezz",
+    "minor": "kisebb",
+    "orAdjustFilterIn": "vagy állítsd be a szűrőt",
+    "overtakes": "előzések",
+    "unknownDriver": "Ismeretlen versenyző",
+    "settings": "Beállítások",
+    "selectDriverMessage": "<span>Válassz egy versenyzőt</span>, hogy megtekintsd az eseményeit.",
+    "events": "Események",
+    "noEventsFound": "Nincs esemény.",
+    "offTrack": "Pályaelhagyás",
+    "reviewMark": "Felülvizsgálati jelölő",
+    "incident": "Baleset",
+    "incidentPoints": "Baleseti pontok",
+    "radio": "rádió",
+    "finishedBestLap": "Befejezett Legjobb Kör",
+    "pit": "Boxutca",
+    "majorCrash": "nagy (baleset?)",
+    "position": "Helyezés:",
+    "entered": "belépett",
+    "exited": "kilépett",
+    "flag": "Zászló:",
+    "slowDown": "Lassítás",
+    "lap": "Kör"
+  },
+  "standingsTab": {
+    "title": "Rangsor",
+    "subtitle": "Gyorsan ugorj át más versenyzők nézőpontjára"
+  },
+  "standingsTable": {
+    "pov": "Nézőpont",
+    "fastestLap": "Leggyorsabb kör",
+    "p": "P",
+    "driver": "Versenyző"
+  },
+  "lapSpyTable": {
+    "best5Laps": "Lehjobb 5 kör",
+    "driver": "Versenyző",
+    "laps": "Körök",
+    "lastLap": "Utolsó kör",
+    "lap": "Kör",
+    "lapTime": "Köridő",
+    "deltaToBest": "Delta a legjobbhoz",
+    "last5Avg": "Utolsó 5 kör átlaga",
+    "fastestLap": "Leggyorsabb kör"
+  },
+  "lapSpyTab": {
+    "title": "Körfigyelő",
+    "subtitle": "Mások köridőinek áttekintése"
+  },
+  "raceEventsOverlay": {
+    "personal": "Személyes",
+    "lapSpy": "Körfigyelő",
+    "opponents": "Ellenfelek",
+    "referenceCar": "Referencia autó",
+    "standings": "Rangsor"
+  },
+  "welcomeDialog": {
+    "ok": "OK",
+    "disableFeature": "Funkció letiltása",
+    "title": "Üdvözlünk a Verseny Eseményekben!",
+    "intro": "Ez az ablak segít megtalálni a session kulcsfontosságú pillanatait. Automatikusan megjelenik vagy eltűnik, amikor belépsz vagy kilépsz a cockpitből.",
+    "moveResizeMessage": "<b1>Mozgasd/Méretezd át</b1> ezt az ablakot az igényeid szerint, <b2>emlékezni fog</b2> a méretére és pozíciójára.",
+    "autoOpenClose": "Ablak automatikus megnyitása/zárása <span>a cockpitba való belépéskor/kilépéskor</span>",
+    "settings": "Beállítások",
+    "reviewMarks": "<b>Felülvizsgálati jelölők:</b> Szeretnél megjegyezni egy adott pillanatot a verseny során, hogy később visszanézhesd? Lépj a <button>Billentyűparancsok</button> menübe, és hozz létre egy parancsot a <b2>Felülvizsgálati jelölő létrehozása</b2> funkcióhoz.",
+    "disableAutoOpen": "<b>Automatikus megnyitás letiltása:</b> Inkább manuálisan nyitnád/zárnád? Állíts be egy billentyűparancsot a <button>Billentyűparancsok</button> menüben ennek az ablaknak a megnyitásához."
+  },
+  "driverSelect": {
+    "selectAll": "Válaszd az összeset",
+    "placeholder": "Válassz pilótát"
+  },
+  "statusBar": {
+    "sessionTime": "Session Óra",
+    "autoScroll": "Automatikus görgetés",
+    "autoScrollTooltip": "Automatikusan görgessen le az aljára, amikor új események kerülnek hozzáadásra",
+    "selectDriver": "Válassz Pilótát",
+    "seekLeadTimeTooltip": "Hány másodperccel az esemény visszajátszása előtt induljon a visszajátszás",
+    "selectSubjectDriverTooltip": "Esemény keresésekor automatikusan válaszd ki a versenyzőt",
+    "replayerTime": "Visszajátszó Idő"
+  },
+  "carClassSelect": {
+    "placeholder": "Válassz autóosztályt"
+  },
+  "settingsDrawer": {
+    "autoOpenCloseDescription": "Automatikusan megnyitja/zárja a Verseny Események ablakot, amikor belépsz/kilépsz a kokpitből, és a visszajátszó látható. Alapértelmezett értéke <b>igaz</b>.",
+    "invertTableDescription": "A legújabb események legyenek a tetején.",
+    "autoOpenCloseHint": "<b>Tipp:</b> Használj billentyűparancsokat a kézi megnyitáshoz/záráshoz.",
+    "selectEventTypesDescription": "Válaszd ki az eseménytípusokat, amelyeket látni szeretnél",
+    "autoOpen": "Auto. megnyitás",
+    "invertTable": "Fordított táblázat",
+    "filter": "Szűrő",
+    "autoOpenClose": "Auto. megnyitás/bezárás",
+    "general": "Általános"
+  },
+  "eventDescriptions": {
+    "incident": {
+      "title": "Baleset",
+      "description": "Megmutatja, mikor történnek balesetek, legyen az egy ütközés vagy egy kisebb hiba."
+    },
+    "position": {
+      "title": "Helyezés",
+      "description": "Megmutatja, amikor a versenypozíciód változik"
+    },
+    "incidentPoints": {
+      "description": "Megmutatja, mikor nőtt az incidens számlálód",
+      "title": "Baleseti pontok"
+    },
+    "overtake": {
+      "description": "Megmutatja, amikor előztél vagy megelőzött egy másik versenyző",
+      "title": "Előzés"
+    },
+    "offTrack": {
+      "title": "Pályaelhagyás",
+      "description": "Megmutatja, mikor hagytad el a pályát (nem feltétlenül baleset miatt)"
+    },
+    "radio": {
+      "title": "Rádió",
+      "description": "Megmutatja, mikor kommunikálnak a versenyzők a rádión"
+    },
+    "flag": {
+      "title": "Zászló",
+      "description": "Megjeleníti a zászlóváltozásokat az esemény során"
+    },
+    "personalFastestLap": {
+      "description": "Megjeleníti, amikor új leggyorsabb kört futsz az eseményen",
+      "title": "Személyes leggyorsabb kör"
+    },
+    "reviewMark": {
+      "title": "Felülvizsgálati jelölő",
+      "description": "Kézi jelölő, amelyet verseny közben hozhatsz létre egy billentyűparancs segítségével"
+    },
+    "pitEntry": {
+      "title": "Boxbejárat/Kijárat",
+      "description": "Megmutatja, mikor lép be vagy hagyja el az autó a boxutcát"
+    },
+    "slowdown": {
+      "title": "Lassítás",
+      "description": "Megjeleníti a versenybírók által kiadott lassítási büntetéseket"
+    }
+  }
+}

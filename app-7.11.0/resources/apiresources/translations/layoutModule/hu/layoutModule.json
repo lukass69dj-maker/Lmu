@@ -1,0 +1,73 @@
+{
+  "layoutEditor": {
+    "backToLayoutsBtnLabel": "Elrendezések",
+    "screenOptions": "képernyő {{num}}"
+  },
+  "layoutListItem": {
+    "badges": {
+      "allCars": "összes autó",
+      "allCategories": "összes kategória",
+      "allGameModes": "összes játékmód",
+      "allSeries": "összes bajnokság",
+      "allSessions": "összes session"
+    }
+  },
+  "newLayoutLabel": "új elrendezés",
+  "openDemoLayoutsBtnLabel": "demo",
+  "openDemoLayoutsSubTitle": "Demo felületmód megnyitása",
+  "openLayoutsBtnLabel": "felület",
+  "openLayoutsSubTitle": "elrendezések megnyitása",
+  "editTags": {
+    "addNew": "Adj hozzá egy új címkét:",
+    "title": "Címkék"
+  },
+  "publishLayout": {
+    "title": "Tedd közzé a tervet a közösség számára",
+    "viewInCommunityLayouts": "Nézet a közösségi elrendezésekben",
+    "selectLayoutToUpload": "Válaszd ki a feltölteni kívánt elrendezést"
+  },
+  "publishLayoutForm": {
+    "publishNote": "<b>Vedd figyelembe: </b>Az elrendezés közzétételével a felhasználóneveddel és a Racelab profilodra mutató linkkel együtt fog megjelenni.",
+    "uploadLayout": "Töltsd fel az elrendezést",
+    "hasBeenPublishedBefore": "<b>Vedd figyelembe: </b>Ezt az elrendezést már korábban közzétetted. A feltöltés felülírja az összes korábban feltöltött adatot.",
+    "noOverlaysError": "Ez az elrendezés nem tartalmaz felületeket. Adj hozzá legalább egy felületet a közzététel előtt."
+  },
+  "layoutPublishedPage": {
+    "title": "Siker!",
+    "communityLayoutLink": "Közösségi elrendezések megtekintése",
+    "yourLayoutsLink": "Menj az elrendezésekhez!",
+    "message": "Köszönjük, hogy megosztottad az elrendezésed a közösséggel 🤝."
+  },
+  "editDescription": {
+    "text": "Írd le az elrendezésedet és az inspirációt, ami mögötte áll. Mi teszi egyedivé vagy különösen jól illeszkedővé a szükségleteidhez? Koncentrálj az elrendezésre vonatkozó részletekre — kerüld a linkeket, külső promóciókat vagy a nem kapcsolódó tartalmat. A helytelen használat törlést eredményezhet.",
+    "title": "Leírás"
+  },
+  "layoutsPage": {
+    "autoOpen": "Auto. megnyitás",
+    "autoLayoutSelection": "Elrendezés automatikus kiválasztása",
+    "typeToFilter": "írj a szűréshez",
+    "autoOpenTooltip": "Automatikusan megnyitja az elrendezéseket, amikor a Racelab elindul",
+    "layoutActivationModeTooltip": "Állítsd az elrendezés kiválasztását automatikusra, hogy a legjobban illeszkedő elrendezést válassza az aktiválási szabályaid alapján. Állítsd kézi módra, ha te szeretnéd eldönteni, melyik elrendezés legyen aktív.",
+    "off": "Ki",
+    "becomePro": "Legyél Pro tag",
+    "manual": "Manuális",
+    "generatingPreviews": "Várj, az elrendezések előnézete generálódik",
+    "openLayouts": "Elrendezések indítása",
+    "disabledProOnlyTooltip": "A gomb letiltva, ez egy Pro funkció.",
+    "closeLayouts": "Elrendezések leállítása"
+  },
+  "communityLayoutListItem": {
+    "unknown": "ismeretlen",
+    "madeBy": "Készítette:"
+  },
+  "layoutMetaVertical": {
+    "all": "Mind"
+  },
+  "previewGenerator": {
+    "publishing": "Feltöltés"
+  },
+  "layoutSessionTypes": {
+    "screenTitle": "A képernyőd",
+    "streamingTitle": "Közvetítés"
+  }
+}

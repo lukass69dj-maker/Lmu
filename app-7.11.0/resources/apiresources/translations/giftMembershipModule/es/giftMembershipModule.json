@@ -1,0 +1,32 @@
+{
+  "main": {
+    "sectionchooseuser": "elige un usuario",
+    "paymentinfo": {
+      "content": "Todos los regalos de Racelab son pagos únicos: solo se te cobrará una vez y no habrá pagos recurrentes.",
+      "title": "Información importante"
+    },
+    "sectionchoosegift": "elige un regalo",
+    "period": {
+      "xyear": "[num] año",
+      "xmonths": "[num] meses",
+      "xlifetime": "de por vida"
+    },
+    "pageTitle": "regalar membresía de racelab",
+    "infotext": "Puedes regalar una membresía de Racelab a cualquier usuario de Racelab: con un único pago, puedes regalar 3 meses, 6 meses o un año entero. Le avisaremos a tu amigo del regalo con un gran anuncio en la pantalla de su tablero."
+  },
+  "giftnotification": {
+    "messsage": "[gifterUserName] te ha regalado [giftedPackage] de membresía PRO de Racelab",
+    "closeButtonLabel": "Aceptar y cerrar",
+    "submesssage": "Tu amigo <span>[gifterUserName]</span> te ha regalado [giftedPackage] de membresía de Racelab. <br /> Por ello, hemos activado la membresía PRO en tu cuenta a partir de ahora. <br /> Puedes ver los detalles de tu membresía en la página de membresía."
+  },
+  "result": {
+    "success": {
+      "submessage": "Se lo comunicaremos y lo añadiremos a su cuenta inmediatamente. ¡Gracias por regalar Racelab Pro!",
+      "message": "le has regalado [packageName] de membresía de racelab a [giftedUser]"
+    },
+    "cancelled": {
+      "submessage": "Si tienes alguna duda, escríbenos un correo a support@racelab.app o encuéntranos en Discord para una asistencia… ¡que irá sobre ruedas!",
+      "message": "Vaya, ¡parece que tu plan de regalar ha pisado el freno!"
+    }
+  }
+}

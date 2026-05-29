@@ -1,0 +1,22 @@
+{
+  "addSocialLoginLabel": "Добавить еще один метод логина",
+  "connectedSocialLoginsTitle": "Связанные логины соцсетей",
+  "linkProviderBtnLabel": "Привязать {{provider}}",
+  "logoutBtnLabel": "Выйти",
+  "messages": {
+    "socialLoginLinked": "Аккаунт вашей соцсети успешно привязан.",
+    "socialLoginLinkedTitle": "Связано",
+    "socialLoginUnlinkFailed": "Не смогли отвязать {{provider}}. Пожалуйста попробуйте снова.",
+    "socialLoginUnlinkFailedTitle": "Отвязка не выполнена",
+    "socialLoginUnlinked": "{{provider}} был отвязан от вашего аккаунта.",
+    "socialLoginUnlinkedTitle": "Отвязано"
+  },
+  "unlinkBtnLabel": "Отвязать",
+  "unlinkBtnTitle": "Отвязать данную соцсеть",
+  "unlinkCancelBtnLabel": "Отменить",
+  "unlinkConfirmBtnLabel": "Убрать",
+  "unlinkConfirmLabel": "Отвязать?",
+  "currentLoginBadgeLabel": "Текущий",
+  "steamNotVerifiedBadgeLabel": "Не верифицирован",
+  "steamNotVerifiedTooltip": "Привяжи Steam для верификации"
+}

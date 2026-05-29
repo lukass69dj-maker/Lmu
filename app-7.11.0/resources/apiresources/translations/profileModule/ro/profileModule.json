@@ -1,0 +1,22 @@
+{
+  "addSocialLoginLabel": "adaugă o altă metodă de autentificare",
+  "connectedSocialLoginsTitle": "autentificări sociale conectate",
+  "linkProviderBtnLabel": "Conectează {{provider}}",
+  "logoutBtnLabel": "delogare",
+  "messages": {
+    "socialLoginLinked": "Contul tău social a fost conectat cu succes.",
+    "socialLoginLinkedTitle": "Conectat",
+    "socialLoginUnlinkFailed": "Nu s-a putut deconecta {{provider}}. Încearcă din nou.",
+    "socialLoginUnlinkFailedTitle": "Deconectare eșuată",
+    "socialLoginUnlinked": "{{provider}} a fost deconectat de la contul tău.",
+    "socialLoginUnlinkedTitle": "Deconectat"
+  },
+  "unlinkBtnLabel": "Deconectează",
+  "unlinkBtnTitle": "Deconectează această autentificare socială",
+  "unlinkCancelBtnLabel": "Anulează",
+  "unlinkConfirmBtnLabel": "Elimină",
+  "unlinkConfirmLabel": "Deconectezi?",
+  "currentLoginBadgeLabel": "Curent",
+  "steamNotVerifiedBadgeLabel": "Neverificat",
+  "steamNotVerifiedTooltip": "Conectează-te cu Steam pentru verificare"
+}

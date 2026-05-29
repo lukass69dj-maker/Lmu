@@ -1,0 +1,87 @@
+{
+  "drivertags": {
+    "section1Title": "pidä silmällä kilpakumppaneitasi",
+    "section1Content": "Uusi kuljettajamerkinnät-ominaisuus mahdollistaa kilpakumppaneidesi merkitsemisen, jotta tunnistat heidät nopeasti ja helposti. Ehkä olet törmännyt aggressiiviseen kuljettajaan, jolla on huono nettiyhteys, ja haluat muistaa sen jos kohtaat hänet uudelleen — tai ehkä sinulla oli upea taisto jonkun kanssa ja haluat merkitä hänet siistinä kuljettajana tai jopa ystävänä. Nyt voit — ja näet nuo merkinnät overlayssasi sitä mukaa kun julkaisemme päivityksiä, alkaen sijoitustaulukoista.",
+    "section2Title": "kuljettajien lisääminen",
+    "section2Content": "Joka kerta kun liityt sessioon, kilpakumppanisi näkyvät ”äskettäin ajetut” -listalla. Klikkaamalla ”Lisää kuljettaja” tallennat kyseisen kuljettajan kohtaan ”Tallennetut kuljettajani”, missä voit merkitä hänet ja lisätä muistiinpanoja.",
+    "section2HighlightedMsg": "Kaikki lisäämäsi merkinnät tallennetaan paikallisesti eikä niitä jaeta kenenkään kanssa — paitsi jos striimaat!",
+    "section3Title": "merkittyjen kuljettajien hallinta",
+    "section3Content": "Kun kuljettajat ovat ”tallennetut kuljettajat” -listallasi, voit lisätä niin monta merkintää kuin haluat. Nämä merkinnät näkyvät overlayssasi, jotta tunnistat kuljettajat helposti. Voit myös lisätä tekstimuistiinpanoja kelle tahansa kuljettajalle muistiin tiettyä tietoa tai tilanteita varten."
+  },
+  "statbot": {
+    "section1Title": "luo yhteys",
+    "section1Content": "Erityisesti striimaajille rakennettu uusi StatBot-ominaisuus saa yleisösi tuntemaan olonsa entistä lähemmäksi sinua. He voivat kirjoittaa ennalta määriteltyjä kysymyksiä chattiisi, ja StatBot vastaa niihin reaaliaikaisilla tilastoilla — vastaukset voivat vaihdella palkintopallilla olon prosenttiosuudesta nykyiseen polttoainemäärään ja radan lämpötilaan.",
+    "section1HighlightedMsg": "varmista että Twitch-tilisi on linkitetty, jotta tämä ominaisuus toimii",
+    "section2Title": "muokkaa statbottiasi",
+    "section2Content": "StatBotia rakentaessamme tavoitteenamme oli antaa sinulle mahdollisimman paljon kontrollia; voit muokata kaikkea mitä se tekee. Voit ottaa yksittäisiä kehotteita käyttöön ja pois käytöstä, ja voit jopa rajoittaa tietyt kehotteet vain Twitch-tilaajiesi käyttöön."
+  },
+  "vrintegration": {
+    "featureName": "Aloittaminen VR:llä",
+    "videoTitle": "Videoesittely",
+    "welcome": {
+      "content": "Racelab VR tuo sim-ajamisen overlayt virtuaalitodellisuuteen parhaalla suorituskyvyllä, sulavimmalla käytöllä ja täydellä headset-yhteensopivuudella. Tämä integraatio varmistaa, että overlayt tuntuvat luonnollisilta ja reagoivat nopeasti pitäen järjestelmän kuormituksen mahdollisimman pienenä.",
+      "title": "Tervetuloa Racelab VR:ään!"
+    },
+    "overlaysets": {
+      "item1": "Luo useita overlay-sarjoja",
+      "title": "Overlay-sarjat",
+      "content1": "Overlay-sarjojen avulla voit luoda erilaisia overlay-kokoonpanoja eri tilanteita varten.",
+      "item2": "Sijoita overlayt VR:ssä juuri sinne mihin haluat.",
+      "item3": "Vaihda sarjojen välillä nopeasti pikanäppäimellä.",
+      "content2": "Tämä antaa sinulle joustavuutta mukauttaa overlaysi mihin tahansa tilanteeseen heti."
+    },
+    "compability": {
+      "title": "Yhteensopivuus",
+      "content": "Tuetut alustat: OpenXR, OpenVR ja OpenComposite ovat tuettuja.",
+      "btnlabel": "Lue lisää"
+    },
+    "moreinfo": {
+      "content": "Käy dokumentaatiossamme saadaksesi lisätietoja muun muassa asennuksesta, käytöstä ja lisäasetuksista.",
+      "title": "Lisätietoja",
+      "btnlabel": "Avaa dokumentaatio"
+    }
+  },
+  "raceevents": {
+    "featureName": "Kilpailutapahtumat",
+    "section1": {
+      "title": "Käy läpi tärkeät hetket",
+      "p1": "Käytä Race Events -ikkunaa hypätäksesi suoraan tärkeisiin hetkiin sessiossasi — ei enää uusintojen kelausta.",
+      "p2": "Siirrä ja muuta ikkunan kokoa mieleiseksesi, se muistaa sijaintinsa ja kokonsa."
+    },
+    "section2": {
+      "title": "Välilehti: Vastustajat",
+      "content": "Valitse yksi tai useampi kuljettaja näyttääksesi heidän tapahtumansa omiesi rinnalla, jolloin näet helposti kuinka he suoriutuvat."
+    },
+    "section4": {
+      "content": "Näetkö jonkun olevan jatkuvasti nopeampi? Valitse hänet Lap Spy -näkymästä tarkastellaksesi heti hänen nopeinta kierrostaan ja oppiaksesi missä hän voitti aikaa.",
+      "title": "Välilehti: Lap Spy"
+    },
+    "section3": {
+      "title": "Välilehti: Sijoitukset",
+      "content": "Siirry minkä tahansa kuljettajan näkökulmaan suoraan sijoituslistalta ymmärtääksesi taistoja, vauhdin muutoksia ja kisan kulkua."
+    },
+    "section5": {
+      "title": "Review Mark",
+      "content": "Paina 'Review Mark' -pikanäppäintäsi ajaessasi pudottaaksesi mukautetun tapahtumamerkinnän ja palataksesi siihen hetkeen nopeasti kisan jälkeen."
+    }
+  },
+  "gamesetup": {
+    "featureName": "Pelin määritys",
+    "section1": {
+      "title": "Yleiskatsaus",
+      "content": "Useimmille tuetuille peleille Racelab voi määrittää yhteyden pelin ja Racelabin välille automaattisesti."
+    },
+    "section2": {
+      "title": "LMU ja rFactor2",
+      "content": "rFactor2:n ja LMU:n osalta Racelabin tulee tietää asennuskansio määrityksen viimeistelyyn. Koska molemmat pelit ovat Steam-yksinoikeuksia, automaattinen tunnistus toimii yleensä hyvin. Manuaalista ohitusta ei ole saatavilla. Huomaa, että jos olet hiljattain tehnyt muutoksia Steam-kirjastoosi (asentanut pelin), Steam saattaa vaatia uudelleenkäynnistyksen jotta manifestit päivittyvät ja Racelab tunnistaa asennuskansion oikein."
+    },
+    "section3": {
+      "content": "Jos Steam-pelisi on asennettu ja näkyy asennettuna Steamissa mutta sitä ei tunnisteta täällä, kokeile käynnistää Steam uudelleen. Joskus Steamin manifestit tai välimuistit eivät päivity oikein, ja Steamin uudelleenkäynnistys ratkaisee ongelman.",
+      "title": "Peli asennettu mutta ei tunnistettu"
+    },
+    "section4": {
+      "title": "Manuaalinen määritys",
+      "content": "Jos et halua Racelabin määrittävän peliäsi automaattisesti, voit aina tehdä määrityksen manuaalisesti. Seuraa ohjeita osoitteessa <link /> määrittääksesi pelisi. Voit silti palata tänne tarkistamaan, onko määrityksesi oikein."
+    }
+  }
+}

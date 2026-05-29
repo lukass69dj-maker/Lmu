@@ -1,0 +1,87 @@
+{
+  "drivertags": {
+    "section1Title": "měj přehled o svých soupeřích",
+    "section1Content": "Nová funkce Driver Tags ti umožňuje označit soupeře pro rychlé a snadné rozpoznání. Třeba jsi narazil na agresivního jezdce se špatným připojením a chceš si to připomenout, kdybys ho příště potkal — nebo jsi měl s někým parádní souboj a chceš si ho označit jako čistého jezdce nebo přítele. Teď to jde — a tagy se ti budou postupně zobrazovat napříč overlays, počínaje standings.",
+    "section2Title": "jak přidávat jezdce",
+    "section2Content": "Pokaždé, když se připojíš do session, se soupeři, proti kterým jedeš, objeví v seznamu „nedávno odjetí“. Kliknutím na „Přidat jezdce“ uložíš jezdce do „Moji uložení jezdci“, kde mu můžeš přidat tagy a poznámky.",
+    "section2HighlightedMsg": "Jakékoli tagy, které přiřadíš, jsou uloženy lokálně a nesdílí se s nikým — kromě případu, kdy streamuješ!",
+    "section3Title": "jak spravovat své označené jezdce",
+    "section3Content": "Jakmile máš jezdce v seznamu „uložení jezdci“, můžeš jim přidat libovolný počet tagů. Tyto tagy se ti budou zobrazovat na overlays, takže snadno tyto jezdce identifikuješ. K libovolnému jezdci si můžeš přidat i textové poznámky pro zaznamenání konkrétních informací nebo incidentů."
+  },
+  "statbot": {
+    "section1Title": "buduj propojení",
+    "section1Content": "Nová funkce StatBot, postavená speciálně pro streamery, umožňuje tvému publiku cítit se s tebou ještě více propojené. Diváci mohou napsat předem definované otázky do tvého chatu a StatBot na ně odpoví statistikami v reálném čase — od procenta tvých umístění na pódiu po aktuální stav paliva nebo teplotu tratě.",
+    "section1HighlightedMsg": "aby tato funkce fungovala, je třeba mít propojený Twitch účet",
+    "section2Title": "přizpůsob si svého StatBota",
+    "section2Content": "Když jsme StatBota stavěli, naším cílem bylo dát ti maximální kontrolu; takže si můžeš přizpůsobit vše, co dělá. Můžeš povolit nebo zakázat jednotlivé příkazy, a dokonce omezit některé příkazy jen na své Twitch odběratele."
+  },
+  "vrintegration": {
+    "featureName": "Začínáme s VR",
+    "videoTitle": "Video přehled",
+    "welcome": {
+      "content": "Racelab VR přináší tvoje sim racing overlays do virtuální reality s nejlepším výkonem, plynulou interakcí a plnou kompatibilitou s headsety. Tato integrace zajišťuje, že overlays působí přirozeně a reagují svižně, přičemž zatížení systému je co nejnižší.",
+      "title": "Vítej v Racelab VR!"
+    },
+    "overlaysets": {
+      "item1": "Vytváření více sad overlays",
+      "title": "Sady overlays",
+      "content1": "Sady overlays ti umožňují vytvořit různé konfigurace overlays pro různé situace.",
+      "item2": "Umísti overlays ve VR přesně tam, kam chceš.",
+      "item3": "Rychle přepínej mezi sadami pomocí klávesové zkratky.",
+      "content2": "Díky tomu si můžeš overlays okamžitě přizpůsobit jakékoli závodní situaci."
+    },
+    "compability": {
+      "title": "Kompatibilita",
+      "content": "Podporované platformy: OpenXR, OpenVR a OpenComposite.",
+      "btnlabel": "Zjistit víc"
+    },
+    "moreinfo": {
+      "content": "Pro více detailů včetně instalace, použití, pokročilých nastavení a dalšího navštiv naši dokumentaci.",
+      "title": "Více informací",
+      "btnlabel": "Otevřít dokumentaci"
+    }
+  },
+  "raceevents": {
+    "featureName": "Race Events",
+    "section1": {
+      "title": "Procházej klíčové momenty",
+      "p1": "Pomocí Race Events okna se můžeš přímo přesunout na důležité momenty tvé session, žádné zdlouhavé prohlížení replay.",
+      "p2": "Okno si můžeš libovolně přemístit/změnit velikost, zapamatuje si svou polohu a velikost."
+    },
+    "section2": {
+      "title": "Záložka: Soupeři",
+      "content": "Vyber jednoho nebo více jezdců, jejichž události se zobrazí spolu s tvými, abys snadno viděl, jak si vedou."
+    },
+    "section4": {
+      "content": "Vidíš někoho, kdo je trvale rychlejší? Vyber ho v Lap Spy a okamžitě si projdi jeho nejrychlejší kolo a zjisti, kde získal čas.",
+      "title": "Záložka: Lap Spy"
+    },
+    "section3": {
+      "title": "Záložka: Standings",
+      "content": "Přejdi na pohled libovolného jezdce přímo ze seznamu standings a pochop souboje, změny tempa a vývoj závodu."
+    },
+    "section5": {
+      "title": "Review Mark",
+      "content": "Stiskni klávesu „Review Mark“ během jízdy a vlož vlastní marker události, ke které se po závodě rychle vrátíš."
+    }
+  },
+  "gamesetup": {
+    "featureName": "Nastavení hry",
+    "section1": {
+      "title": "Přehled",
+      "content": "U většiny podporovaných her dokáže Racelab automaticky nakonfigurovat propojení mezi hrou a Racelabem."
+    },
+    "section2": {
+      "title": "LMU a rFactor2",
+      "content": "U rFactor2 a LMU potřebuje Racelab znát instalační složku, aby dokončil nastavení. Vzhledem k tomu, že oba tituly jsou exkluzivně na Steamu, automatická detekce obvykle funguje dobře. Manuální přepsání není dostupné. Pokud jsi nedávno provedl změny ve své Steam knihovně (nainstaloval hru), může být potřeba restartovat Steam, aby se aktualizovaly manifesty a Racelab správně detekoval instalační složku."
+    },
+    "section3": {
+      "content": "Pokud je tvoje hra nainstalovaná a Steam ji jako nainstalovanou zobrazuje, ale zde detekována není, zkus restartovat Steam. Někdy se Steam manifesty nebo cache neaktualizují správně a restart Steamu problém vyřeší.",
+      "title": "Hra nainstalovaná, ale není detekována"
+    },
+    "section4": {
+      "title": "Manuální nastavení",
+      "content": "Pokud nechceš, aby Racelab nastavoval tvoji hru automaticky, můžeš nastavení vždy dokončit manuálně. K nastavení her postupuj podle průvodců na <link />. Sem se můžeš vždy vrátit a ověřit, zda je tvoje nastavení správné."
+    }
+  }
+}

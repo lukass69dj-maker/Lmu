@@ -1,0 +1,35 @@
+{
+  "calendar": {
+    "toolip": "{{date}} - {{raceCount}} závodů"
+  },
+  "gainedAndLostIratingGraph": {
+    "gainedLabel": "zisk",
+    "lostLabel": "ztráta"
+  },
+  "goodAndBadStats": {
+    "bestCar": "nejl. auto",
+    "bestQualy": "nejl. kvalif.",
+    "bestResult": "nejl. výsledek",
+    "bestTrack": "nejl. trať",
+    "leastIncidents": "nejm. inc.",
+    "mostIncidents": "nejv. inc.",
+    "mostPositionsGained": "nejvíc získ. pozic",
+    "mostPositionsLost": "nejvíc ztrac. pozic",
+    "worstCar": "nejh. auto",
+    "worstQualy": "nejh. kvalif.",
+    "worstResult": "nejh. výsledek",
+    "worstTrack": "nejh. trať"
+  },
+  "iratingChartGraphTitle": "iRating",
+  "raceStats": {
+    "averageFinish": "prům. cíl",
+    "averageStart": "prům. start",
+    "poles": "poles",
+    "races": "závody",
+    "top5": "top 5",
+    "win": "výhra",
+    "winPercent": "% výher",
+    "wins": "výhry"
+  },
+  "weeklyIratingChangesGraphTitle": "týdenní změny iRating"
+}

@@ -1,0 +1,8 @@
+{
+  "manageMembership": {
+    "currentPlan": "{{name}} programma geactiveerd",
+    "currentPlanExpires": "Jouw gekozen programma zal aflopen op: {{date}}",
+    "currentPlanRenews": "Uw huidige abonnement wordt verlengd: {{date}}",
+    "manageMembershipBtnLabel": "Lidmaatschap beheren"
+  }
+}

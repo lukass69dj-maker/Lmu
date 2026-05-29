@@ -1,0 +1,7 @@
+{
+  "name": "racelab-translations",
+  "private": true,
+  "scripts": {
+    "i18n:mark-for-review": "node scripts/i18n-mark-for-review.js"
+  }
+}

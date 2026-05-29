@@ -1,0 +1,24 @@
+{
+  "cantSignIn": "Kan du ikke logge ind?",
+  "clickHere": "Klik her",
+  "errors": {
+    "severNotRunning": {
+      "hint1": "Fra tid til anden kan antivirusprogrammer begynde at blokere programmet. Prøv venligst at tilføje RaceLab til din udeladelse/whitelist for dit antivirusprogram. Anti-virus applikationer har nogle gange også en 'live beskyttelse' sektion, hvor applikationen også kan blokeres. Sørg for at udelade/whiteliste RaceLab der også.",
+      "hint2": "RaceLab bruger port {{number}}, hvilket er afgørende for, at applikationen kan køre korrekt. Nogle gange kan andre applikationer bruge den samme port, hvilket vil være i konflikt med RaceLab, når du prøver at starte det.",
+      "hint3": "Hvordan kontrollerer man, om port {{number}} bruges? Åbn 'Resource Monitor' i Windows, gå til fanen 'Netværk' og tjek sektionen 'lyttende porte'. Gå gennem listen for at kontrollere, om port {{number}} er der, og du vil se, hvilken applikation der bruger den.",
+      "info": "RaceLab kunne ikke starte ordentligt",
+      "restartAfterDone": "Genstart venligst RaceLab efter disse ændringer for at se, om du har løst problemet",
+      "subInfo": "Sørg for at kontrollere følgende"
+    }
+  },
+  "linkLabel": "link",
+  "signInBtnLabel": "log ind",
+  "troubleShootSteps": {
+    "info": "Prøv følgende for at løse problemet:",
+    "step1": "sørg for, at du ikke kører nogen applikation på port <strong>{{port}}</strong>. Hvis du ikke ved, hvordan du kan kontrollere det, så tag et kig på følgende:",
+    "step2": "sørg for at have chrome installeret",
+    "step3": "prøv at downloade den seneste version fra racelab.app hjemmeside:",
+    "step4": "hvis du stadig har problemer, bedes du kontakte os direkte på vores discord-kanal:",
+    "stepsCompletedBtnLabel": "trin gennemført"
+  }
+}

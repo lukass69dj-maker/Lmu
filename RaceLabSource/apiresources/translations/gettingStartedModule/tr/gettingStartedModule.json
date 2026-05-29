@@ -1,0 +1,87 @@
+{
+  "drivertags": {
+    "section1Title": "rakiplerinizi takip edin",
+    "section1Content": "Yeni Sürücü Etiketleri özelliği, hızlı ve kolay tanıma için rakiplerinizi işaretlemenizi sağlar. Belki internet bağlantısı zayıf olan agresif bir sürücüyle karşılaştınız ve bu sürücüyle tekrar karşılaşırsanız diye kendinize bunu hatırlatmak istiyorsunuz - ya da belki biriyle baş döndürücü bir savaşa girdiniz ve onu temiz bir sürücü olarak işaretlemek istiyorsunuz veya hatta bir arkadaş. Artık yapabilirsiniz - ve biz sıralamalardan başlayarak güncellemeleri kullanıma sunarken bu etiketleri yer paylaşımlarınızda göreceksiniz.",
+    "section2Title": "sürücüler nasıl eklenir",
+    "section2Content": "Bir oturuma her yüklediğinizde, yarıştığınız sürücüler \"yakın zamanda yarışılanlar\" listesinde görünür. \"Sürücü ekle\"yi tıkladığınızda o sürücü \"Kayıtlı sürücülerim\" klasörüne kaydedilir, burada onları etiketleyebilir ve notlar ekleyebilirsiniz.",
+    "section2HighlightedMsg": "Atadığınız tüm etiketler yerel olarak depolanır ve akış yapmadığınız sürece kimseyle paylaşılmaz!",
+    "section3Title": "etiketli sürücülerinizi nasıl yönetirsiniz",
+    "section3Content": "Sürücüler \"kaydedilmiş sürücüler\" listenize eklendiğinde, istediğiniz kadar etiket ekleyebilirsiniz. Bu etiketler, bu sürücüleri kolayca tanımlayabilmeniz için yer paylaşımlarınızda görünecektir. Belirli bilgileri veya olayları kaydetmek için herhangi bir sürücüye metin notları da ekleyebilirsiniz."
+  },
+  "statbot": {
+    "section1Title": "bağlantı kurmak",
+    "section1Content": "Yayıncılar için özel olarak tasarlanan yeni StatBot özelliği, izleyicilerinizin size daha da bağlı hissetmesini sağlar. Sohbetinize önceden tanımlanmış bir dizi soru yazabilirler ve StatBot bunları gerçek zamanlı istatistiklerle yanıtlar - ve yanıtları podyum yüzdenizden mevcut yakıt seviyenize ve yol sıcaklığınıza kadar değişebilir.",
+    "section1HighlightedMsg": "bu özelliğin çalışması için Twitch hesabının bağlı olduğundan emin olman gerekiyor",
+    "section2Title": "statbot'unu özelleştir",
+    "section2Content": "StatBot'u tasarlarken amacımız sana mümkün olduğunca fazla kontrol sunmaktı; bu yüzden yaptığı her şeyi özelleştirebilirsin. Belirli istemleri etkinleştirip devre dışı bırakabilir, hatta bazı istemleri yalnızca Twitch abonelerine özel yapabilirsin."
+  },
+  "vrintegration": {
+    "featureName": "VR'ye Başlangıç",
+    "videoTitle": "Video Genel Bakış",
+    "welcome": {
+      "title": "Racelab VR'ye hoş geldiniz!",
+      "content": "Racelab VR, sim yarış overlay’lerinizi sanal gerçekliğe en yüksek performans, en akıcı etkileşim ve tam başlık uyumluluğu ile getirir. Bu entegrasyon, overlay’lerin doğal ve tepkisel hissettirmesini sağlarken sistem üzerindeki etkiyi mümkün olduğunca düşük tutar."
+    },
+    "compability": {
+      "title": "Uyumluluk",
+      "content": "Desteklenen Platformlar: OpenXR, OpenVR ve OpenComposite desteklenmektedir.",
+      "btnlabel": "Daha fazla bilgi edinin"
+    },
+    "overlaysets": {
+      "title": "Kaplama Setleri",
+      "content1": "Overlay Set’leri, farklı senaryolar için farklı overlay yapılandırmaları oluşturmanıza olanak tanır.",
+      "item1": "Birden fazla kaplama seti oluşturun",
+      "item2": "VR'da konum katmanlarını tam olarak istediğiniz yere yerleştirin.",
+      "item3": "Tuş ataması kullanarak setler arasında hızlıca geçiş yapın.",
+      "content2": "Bu, üst katmanlarınızı herhangi bir yarış durumuna anında uyarlama esnekliği sağlar."
+    },
+    "moreinfo": {
+      "title": "Daha fazla bilgi",
+      "content": "Kurulum, kullanım, gelişmiş ayarlar ve daha fazlası dahil olmak üzere daha fazla ayrıntı için belgelerimizi ziyaret edin.",
+      "btnlabel": "Belgeleri ziyaret edin"
+    }
+  },
+  "gamesetup": {
+    "featureName": "Oyun Kurulumu",
+    "section1": {
+      "title": "Genel bakış",
+      "content": "Desteklenen oyunların büyük çoğunluğu için Racelab, oyun ile Racelab arasındaki bağlantıyı otomatik olarak yapılandırabilir."
+    },
+    "section2": {
+      "title": "LMU ve rFactor2",
+      "content": "rFactor2 ve LMU için Racelab'ın kurulumu tamamlayabilmesi amacıyla kurulum klasörünü bilmesi gerekir. Her iki oyun da yalnızca Steam'de mevcut olduğundan otomatik algılama genellikle iyi çalışır. Manuel geçersiz kılma seçeneği mevcut değildir. Steam kitaplığında son zamanlarda değişiklik yaptıysanız (oyunu yüklediyseniz) Steam'i yeniden başlatmanız gerekebilir; böylece Steam manifestleri güncellenir ve Racelab kurulum klasörünü doğru şekilde algılayabilir."
+    },
+    "section3": {
+      "content": "Steam oyunun yüklü olduğunu Steam'de görüyorsun ama burada algılanmıyorsa Steam'i yeniden başlatmayı dene. Bazen Steam manifestleri veya önbellekleri doğru güncellenmez, Steam'i yeniden başlatmak sorunu çözer.",
+      "title": "Oyun yüklü ama algılanmıyor"
+    },
+    "section4": {
+      "title": "Manuel Kurulum",
+      "content": "Racelab'ın oyununu otomatik yapılandırmasını istemiyorsan kurulumu her zaman manuel olarak tamamlayabilirsin. Oyunlarını yapılandırmak için <link /> adresindeki kılavuzları takip et. Kurulumunun doğru olup olmadığını buradan kontrol edebilirsin."
+    }
+  },
+  "raceevents": {
+    "section3": {
+      "content": "Sıralama listesinden herhangi bir sürücünün bakış açısına geçerek mücadeleleri, hız değişimlerini ve yarışın evrimini anlayın.",
+      "title": "Sekme: Sıralamalar"
+    },
+    "section5": {
+      "content": "Yarış sırasında özel bir etkinlik işareti bırakmak ve yarıştan sonra o anı hızlıca gözden geçirmek için 'Gözden Geçirme İşareti' tuşuna basın.",
+      "title": "Mark'ı İncele"
+    },
+    "section1": {
+      "p1": "Yarış Etkinlikleri yardımcı penceresini kullanarak oturumunuzdaki önemli anlara doğrudan atlayın, artık tekrarları ileri geri sarmaya gerek yok.",
+      "title": "Anahtar Anları Gözden Geçir.",
+      "p2": "Pencereyi istediğiniz gibi taşıyın/ölçeklendirin, konumunu ve boyutunu hatırlayacaktır."
+    },
+    "section4": {
+      "content": "Birinin sürekli daha hızlı olduğunu mu görüyorsunuz? Onu Lap Spy'da seçin, en hızlı turunu anında gözden geçirin ve zaman kazandığı yerleri öğrenin.",
+      "title": "Sekme: Tur Gözcüsü"
+    },
+    "featureName": "Yarış Etkinlikleri",
+    "section2": {
+      "title": "Sekme: Rakipler",
+      "content": "Bir veya daha fazla sürücü seçerek, kendi etkinliklerinizle birlikte onların etkinliklerini görüntüleyin, böylece nasıl performans gösterdiklerini kolayca görebilirsiniz."
+    }
+  }
+}

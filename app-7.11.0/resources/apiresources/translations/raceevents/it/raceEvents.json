@@ -1,0 +1,147 @@
+{
+  "standingsTab": {
+    "title": "Classifica",
+    "subtitle": "Salta velocemente nel POV di altri piloti"
+  },
+  "standingsTable": {
+    "pov": "POV",
+    "p": "P",
+    "fastestLap": "Giro veloce",
+    "driver": "Pilota"
+  },
+  "lapSpyTable": {
+    "driver": "Pilota",
+    "best5Laps": "5 giri migliori",
+    "laps": "Giri",
+    "fastestLap": "Giro più veloce",
+    "lastLap": "Ultimo giro",
+    "last5Avg": "Media ultimi 5",
+    "lap": "Giro",
+    "lapTime": "Tempo sul giro",
+    "deltaToBest": "Delta sul migliore"
+  },
+  "lapSpyTab": {
+    "title": "Lap Spy",
+    "subtitle": "Rivedi i giri di altri piloti"
+  },
+  "eventsTable": {
+    "observingYourself": {
+      "line1": "Stai osservando te stesso.",
+      "detail": "Vedi i tuoi eventi nella scheda <link>Personale</link>."
+    },
+    "events": "Eventi",
+    "startRacing": "Inizia a gareggiare",
+    "minor": "minore",
+    "majorCrash": "maggiore (incidente?)",
+    "orAdjustFilterIn": "o modifica il filtro in",
+    "overtakes": "sorpassi",
+    "flag": "Bandiera:",
+    "unknownDriver": "Pilota sconosciuto",
+    "settings": "Impostazioni",
+    "selectDriverMessage": "<span>Seleziona un pilota</span> per vedere i suoi eventi.",
+    "noEventsFound": "Nessun evento trovato.",
+    "offTrack": "Fuoripista",
+    "reviewMark": "Review Mark",
+    "incidentPoints": "Punti incidente",
+    "incident": "Incidente",
+    "position": "Posizione:",
+    "radio": "radio",
+    "finishedBestLap": "Giro veloce completato",
+    "pit": "Pit",
+    "entered": "entrato",
+    "exited": "uscito",
+    "slowDown": "Slow down",
+    "lap": "Giro"
+  },
+  "raceEventsOverlay": {
+    "personal": "Personale",
+    "lapSpy": "Lap Spy",
+    "opponents": "Avversari",
+    "referenceCar": "Auto di riferimento",
+    "standings": "Classifica"
+  },
+  "welcomeDialog": {
+    "ok": "OK",
+    "disableFeature": "Disabilita funzione",
+    "title": "Benvenuto in Race Events!",
+    "moveResizeMessage": "<b1>Sposta/ridimensiona</b1> questa finestra come preferisci, <b2>ricorderà</b2> le sue dimensioni e posizione.",
+    "reviewMarks": "<b>Review Mark:</b> Hai mai voluto ricordare un momento specifico durante la tua gara per rivederlo dopo? Vai a <button>Tasti</button> e crea una scorciatoia per <b2>Crea Review Mark</b2>.",
+    "intro": "Questa finestra ti aiuterà a trovare i momenti chiave della tua sessione. Può aprirsi/chiudersi automaticamente quando entri/esci dall'abitacolo.",
+    "disableAutoOpen": "<b>Disabilita apertura automatica:</b> Preferisci aprirla/chiuderla manualmente? Imposta una scorciatoia in <button>Tasti</button> per aprire questa finestra.",
+    "autoOpenClose": "Apri/chiudi automaticamente <span>questa finestra quando entri/esci dall'abitacolo</span>",
+    "settings": "Impostazioni"
+  },
+  "driverSelect": {
+    "selectAll": "Seleziona tutti",
+    "placeholder": "Seleziona pilota"
+  },
+  "statusBar": {
+    "sessionTime": "Tempo sessione",
+    "autoScroll": "Scorrimento automatico",
+    "autoScrollTooltip": "Scorre automaticamente in basso quando vengono aggiunti nuovi eventi",
+    "selectDriver": "Seleziona pilota",
+    "seekLeadTimeTooltip": "Quanti secondi prima dell'evento deve iniziare la riproduzione",
+    "selectSubjectDriverTooltip": "Quando salti a un evento, seleziona automaticamente il pilota soggetto dell'evento",
+    "replayerTime": "Tempo replay"
+  },
+  "settingsDrawer": {
+    "autoOpenClose": "Apri/chiudi automaticamente",
+    "autoOpenCloseDescription": "Apre/chiude automaticamente la finestra Race Events quando entri/esci dall'abitacolo e il replayer è visibile. Default <b>true</b>.",
+    "invertTableDescription": "Mostra gli eventi più recenti in cima.",
+    "autoOpenCloseHint": "<b>Suggerimento:</b> Usa i tasti per aprire/chiudere manualmente.",
+    "selectEventTypesDescription": "Seleziona i tipi di eventi che vuoi vedere",
+    "autoOpen": "Apertura automatica",
+    "invertTable": "Inverti tabella",
+    "filter": "Filtro",
+    "general": "Generale"
+  },
+  "carClassSelect": {
+    "placeholder": "Seleziona classe auto"
+  },
+  "eventDescriptions": {
+    "incident": {
+      "title": "Incidente",
+      "description": "Mostra quando avvengono incidenti, che siano collisioni o piccoli errori."
+    },
+    "position": {
+      "title": "Posizione",
+      "description": "Mostra quando la tua posizione in gara cambia"
+    },
+    "radio": {
+      "description": "Mostra quando i piloti trasmettono via radio",
+      "title": "Radio"
+    },
+    "incidentPoints": {
+      "description": "Mostra quando il tuo contatore di incidenti aumenta",
+      "title": "Punti incidente"
+    },
+    "overtake": {
+      "description": "Mostra quando sorpassi o vieni sorpassato da un altro pilota",
+      "title": "Sorpasso"
+    },
+    "offTrack": {
+      "title": "Fuoripista",
+      "description": "Mostra quando vai fuoripista (non necessariamente un incidente)"
+    },
+    "personalFastestLap": {
+      "title": "Giro veloce personale",
+      "description": "Mostra quando stabilisci un nuovo giro veloce personale nella sessione"
+    },
+    "flag": {
+      "title": "Bandiera",
+      "description": "Mostra i cambi di bandiera durante la sessione"
+    },
+    "reviewMark": {
+      "title": "Review Mark",
+      "description": "Marker manuale che puoi creare durante la gara con una scorciatoia da tastiera"
+    },
+    "pitEntry": {
+      "title": "Entrata/uscita pit",
+      "description": "Mostra quando un'auto entra o esce dai box"
+    },
+    "slowdown": {
+      "title": "Slowdown",
+      "description": "Mostra le penalità slow down inflitte dai commissari"
+    }
+  }
+}

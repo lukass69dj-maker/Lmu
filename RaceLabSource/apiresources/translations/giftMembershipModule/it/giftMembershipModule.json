@@ -1,0 +1,32 @@
+{
+  "main": {
+    "pageTitle": "regala un abbonamento racelab",
+    "paymentinfo": {
+      "title": "Informazioni importanti",
+      "content": "Tutti i regali Racelab sono pagamenti una tantum - ti verrà addebitato solo una volta e non saranno effettuati pagamenti ricorrenti."
+    },
+    "sectionchoosegift": "scegli un regalo",
+    "sectionchooseuser": "scegli un utente",
+    "infotext": "Puoi regalare un abbonamento Racelab a qualsiasi utente Racelab: con un pagamento una tantum, puoi regalare 3 mesi, 6 mesi o un anno intero. Informeremo il tuo amico del regalo con un grande annuncio sulla sua dashboard.",
+    "period": {
+      "xyear": "[num] anno",
+      "xmonths": "[num] mesi",
+      "xlifetime": "a vita"
+    }
+  },
+  "result": {
+    "success": {
+      "message": "hai regalato [packageName] di abbonamento racelab a [giftedUser]",
+      "submessage": "Glielo faremo sapere e lo aggiungeremo al loro account immediatamente. Grazie per aver regalato Racelab Pro!"
+    },
+    "cancelled": {
+      "message": "Uh-oh, sembra che il tuo piano regalo abbia frenato!",
+      "submessage": "In caso di domande inviaci una email a support@racelab.app o trovaci su Discord per un'assistenza al volo!"
+    }
+  },
+  "giftnotification": {
+    "messsage": "Hai ricevuto [giftedPackage] di abbonamento PRO Racelab da [gifterUserName]",
+    "submesssage": "Il tuo amico <span>[gifterUserName]</span> ti ha regalato [giftedPackage] di abbonamento Racelab. <br /> Per questo motivo abbiamo attivato l'abbonamento PRO sul tuo account a partire da ora! <br /> Puoi vedere i dettagli del tuo abbonamento sulla pagina abbonamento.",
+    "closeButtonLabel": "Accetta e chiudi"
+  }
+}

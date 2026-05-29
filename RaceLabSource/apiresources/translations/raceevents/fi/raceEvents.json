@@ -1,0 +1,147 @@
+{
+  "standingsTab": {
+    "title": "Sijoitukset",
+    "subtitle": "Hyppää nopeasti muiden kuljettajien näkymään"
+  },
+  "standingsTable": {
+    "pov": "POV",
+    "p": "P",
+    "fastestLap": "Nopein kierros",
+    "driver": "Kuljettaja"
+  },
+  "lapSpyTable": {
+    "driver": "Kuljettaja",
+    "best5Laps": "5 parasta kierrosta",
+    "laps": "Kierrokset",
+    "fastestLap": "Nopein kierros",
+    "lastLap": "Edellinen kierros",
+    "last5Avg": "5 viim. ka.",
+    "lap": "Kierros",
+    "lapTime": "Kierrosaika",
+    "deltaToBest": "Delta parhaaseen"
+  },
+  "lapSpyTab": {
+    "title": "Lap Spy",
+    "subtitle": "Tarkastele muiden kierroksia"
+  },
+  "eventsTable": {
+    "observingYourself": {
+      "line1": "Tarkkailet itseäsi.",
+      "detail": "Näe tapahtumasi <link>Henkilökohtainen</link>-välilehdeltä."
+    },
+    "events": "Tapahtumat",
+    "startRacing": "Aloita ajo",
+    "minor": "pieni",
+    "majorCrash": "iso (kolari?)",
+    "orAdjustFilterIn": "tai säädä suodatinta täällä:",
+    "overtakes": "ohitukset",
+    "flag": "Lippu:",
+    "unknownDriver": "Tuntematon kuljettaja",
+    "settings": "Asetukset",
+    "selectDriverMessage": "<span>Valitse kuljettaja</span> nähdäksesi hänen tapahtumansa.",
+    "noEventsFound": "Tapahtumia ei löytynyt.",
+    "offTrack": "Ulosajo",
+    "reviewMark": "Review Mark",
+    "incidentPoints": "Tapahtumapisteet",
+    "incident": "Tapahtuma",
+    "position": "Sijoitus:",
+    "radio": "radio",
+    "finishedBestLap": "Päätti parhaan kierroksen",
+    "pit": "Pit",
+    "entered": "saapui",
+    "exited": "poistui",
+    "slowDown": "Slow Down",
+    "lap": "Kierros"
+  },
+  "raceEventsOverlay": {
+    "personal": "Henkilökohtainen",
+    "lapSpy": "Lap Spy",
+    "opponents": "Vastustajat",
+    "referenceCar": "Referenssiauto",
+    "standings": "Sijoitukset"
+  },
+  "welcomeDialog": {
+    "ok": "OK",
+    "disableFeature": "Poista ominaisuus käytöstä",
+    "title": "Tervetuloa Race Eventsiin!",
+    "moveResizeMessage": "<b1>Siirrä/muuta kokoa</b1> tämän ikkunan haluamallasi tavalla, se <b2>muistaa</b2> kokonsa ja sijaintinsa.",
+    "reviewMarks": "<b>Review Marks:</b> Haluatko muistaa tietyn hetken kisastasi tarkistettavaksi myöhemmin? Mene <button>Pikanäppäimet</button> ja luo sidonta toiminnolle <b2>Create Review Mark</b2>.",
+    "intro": "Tämä ikkuna auttaa sinua löytämään session tärkeät hetket. Se voi automaattisesti näkyä/piiloutua kun siirryt ohjaamoon tai poistut sieltä.",
+    "disableAutoOpen": "<b>Poista automaattinen avaus käytöstä:</b> Avaisitko sen mieluummin manuaalisesti? Aseta pikanäppäin kohdassa <button>Pikanäppäimet</button> avataksesi tämän ikkunan.",
+    "autoOpenClose": "Avaa/sulje automaattisesti <span>kun siirryt ohjaamoon tai poistut sieltä</span>",
+    "settings": "Asetukset"
+  },
+  "driverSelect": {
+    "selectAll": "Valitse kaikki",
+    "placeholder": "Valitse kuljettaja"
+  },
+  "statusBar": {
+    "sessionTime": "Session aika",
+    "autoScroll": "Automaattinen vieritys",
+    "autoScrollTooltip": "Vieritä automaattisesti alaspäin kun uusia tapahtumia lisätään",
+    "selectDriver": "Valitse kuljettaja",
+    "seekLeadTimeTooltip": "Kuinka monta sekuntia ennen tapahtumaa toisto alkaa",
+    "selectSubjectDriverTooltip": "Kun siirryt tapahtumaan, valitse automaattisesti tapahtuman kohdekuljettaja",
+    "replayerTime": "Toiston aika"
+  },
+  "settingsDrawer": {
+    "autoOpenClose": "Avaa/sulje automaattisesti",
+    "autoOpenCloseDescription": "Avaa/sulkee Race Events -ikkunan automaattisesti kun siirryt ohjaamoon tai poistut sieltä ja toisto on näkyvissä. Oletus <b>päällä</b>.",
+    "invertTableDescription": "Näytä uusimmat tapahtumat ylimpänä.",
+    "autoOpenCloseHint": "<b>Vinkki:</b> Käytä pikanäppäimiä avataksesi/sulkeaksesi manuaalisesti.",
+    "selectEventTypesDescription": "Valitse tapahtumatyypit jotka haluat nähdä",
+    "autoOpen": "Avaa automaattisesti",
+    "invertTable": "Käännä taulukko",
+    "filter": "Suodatin",
+    "general": "Yleinen"
+  },
+  "carClassSelect": {
+    "placeholder": "Valitse autoluokka"
+  },
+  "eventDescriptions": {
+    "incident": {
+      "title": "Tapahtuma",
+      "description": "Näkyy kun tapahtuu poikkeustilanteita, joko kolareita tai pienempiä virheitä."
+    },
+    "position": {
+      "title": "Sijoitus",
+      "description": "Näkyy kun kisasijoituksesi muuttuu"
+    },
+    "radio": {
+      "description": "Näkyy kun kuljettajat puhuvat radiossa",
+      "title": "Radio"
+    },
+    "incidentPoints": {
+      "description": "Näkyy kun tapahtumalaskurisi kasvaa",
+      "title": "Tapahtumapisteet"
+    },
+    "overtake": {
+      "description": "Näkyy kun ohitat toisen kuljettajan tai sinut ohitetaan",
+      "title": "Ohitus"
+    },
+    "offTrack": {
+      "title": "Ulosajo",
+      "description": "Näkyy kun ajat ulos radalta (ei välttämättä tapahtuma)"
+    },
+    "personalFastestLap": {
+      "title": "Henkilökohtainen nopein kierros",
+      "description": "Näkyy kun ajat sessiossa uuden henkilökohtaisen nopeimman kierroksen"
+    },
+    "flag": {
+      "title": "Lippu",
+      "description": "Näkyy kun liput vaihtuvat session aikana"
+    },
+    "reviewMark": {
+      "title": "Review Mark",
+      "description": "Manuaalinen merkintä jonka voit luoda ajaessasi pikanäppäimellä"
+    },
+    "pitEntry": {
+      "title": "Pit-saapuminen/poistuminen",
+      "description": "Näkyy kun auto saapuu varikolle tai poistuu sieltä"
+    },
+    "slowdown": {
+      "title": "Slowdown",
+      "description": "Näyttää tuomareiden antamat slowdown-rangaistukset"
+    }
+  }
+}

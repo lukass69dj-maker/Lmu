@@ -1,0 +1,35 @@
+{
+  "calendar": {
+    "toolip": "{{date}} - {{raceCount}} verseny"
+  },
+  "gainedAndLostIratingGraph": {
+    "gainedLabel": "szerzett",
+    "lostLabel": "vesztett"
+  },
+  "goodAndBadStats": {
+    "bestCar": "legj. autó",
+    "bestQualy": "legj. időmérő",
+    "bestResult": "legj. eredmény",
+    "bestTrack": "legj. pálya",
+    "leastIncidents": "legk. bal.",
+    "mostIncidents": "legt. bal.",
+    "mostPositionsGained": "legt. szerzett poz.",
+    "mostPositionsLost": "legt. vesztett poz.",
+    "worstCar": "legr. autó",
+    "worstQualy": "legr. időmérő",
+    "worstResult": "legr. eredmény",
+    "worstTrack": "legr. pálya"
+  },
+  "iratingChartGraphTitle": "iRating",
+  "raceStats": {
+    "averageFinish": "átl. helyezés",
+    "averageStart": "átl. rajt",
+    "poles": "pole-ok",
+    "races": "futamok",
+    "top5": "top 5",
+    "win": "győzelem",
+    "winPercent": "győzelmi %",
+    "wins": "győzelmek"
+  },
+  "weeklyIratingChangesGraphTitle": "heti iRating változások"
+}

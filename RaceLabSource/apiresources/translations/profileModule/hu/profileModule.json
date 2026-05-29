@@ -1,0 +1,22 @@
+{
+  "addSocialLoginLabel": "másik bejelentkezési mód hozzáadása",
+  "connectedSocialLoginsTitle": "összekapcsolt fiókok",
+  "linkProviderBtnLabel": "{{provider}} összekapcsolása",
+  "logoutBtnLabel": "Kijelentkezés",
+  "messages": {
+    "socialLoginLinked": "A fiókod sikeresen össze lett kapcsolva.",
+    "socialLoginLinkedTitle": "Összekapcsolva",
+    "socialLoginUnlinkFailed": "A {{provider}} szétkapcsolása nem sikerült. Próbáld újra.",
+    "socialLoginUnlinkFailedTitle": "Szétkapcsolás sikertelen",
+    "socialLoginUnlinked": "A {{provider}} le lett választva a fiókodról.",
+    "socialLoginUnlinkedTitle": "Szétkapcsolva"
+  },
+  "unlinkBtnLabel": "Szétkapcsolás",
+  "unlinkBtnTitle": "Fiók szétkapcsolása",
+  "unlinkCancelBtnLabel": "Mégse",
+  "unlinkConfirmBtnLabel": "Eltávolítás",
+  "unlinkConfirmLabel": "Szétkapcsolod?",
+  "currentLoginBadgeLabel": "Jelenlegi",
+  "steamNotVerifiedBadgeLabel": "Nem ellenőrzött",
+  "steamNotVerifiedTooltip": "Kapcsold össze Steammel a megerősítéshez"
+}

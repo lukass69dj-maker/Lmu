@@ -1,0 +1,147 @@
+{
+  "eventsTable": {
+    "slowDown": "Slow Down",
+    "observingYourself": {
+      "line1": "Te estás observando a ti mismo.",
+      "detail": "Mira tus eventos en la pestaña <link>Personal</link>."
+    },
+    "startRacing": "Empieza a correr",
+    "minor": "menor",
+    "majorCrash": "mayor (¿choque?)",
+    "orAdjustFilterIn": "o ajusta el filtro en",
+    "overtakes": "adelantamientos",
+    "flag": "Bandera:",
+    "unknownDriver": "Piloto desconocido",
+    "settings": "Ajustes",
+    "selectDriverMessage": "<span>Selecciona un piloto</span> para ver sus eventos.",
+    "events": "Eventos",
+    "noEventsFound": "No se encontraron eventos.",
+    "offTrack": "Salida de pista",
+    "reviewMark": "Marca de revisión",
+    "incidentPoints": "Puntos de incidentes",
+    "incident": "Incidente",
+    "position": "Posición:",
+    "radio": "radio",
+    "finishedBestLap": "Vuelta rápida finalizada",
+    "pit": "Pit",
+    "entered": "entró",
+    "exited": "salió",
+    "lap": "Vuelta"
+  },
+  "raceEventsOverlay": {
+    "opponents": "Oponentes",
+    "personal": "Personal",
+    "lapSpy": "Lap Spy",
+    "referenceCar": "Coche de referencia",
+    "standings": "Clasificación"
+  },
+  "welcomeDialog": {
+    "moveResizeMessage": "<b1>Mueve o redimensiona</b1> esta ventana a tu gusto: <b2>recordará</b2> su tamaño y posición.",
+    "ok": "OK",
+    "disableFeature": "Desactivar función",
+    "title": "¡Te damos la bienvenida a Race Events!",
+    "intro": "Esta ventana te ayudará a encontrar momentos clave de tu sesión. Puede mostrarse u ocultarse automáticamente cuando entres o salgas del cockpit.",
+    "disableAutoOpen": "<b>Desactivar la apertura automática:</b> ¿Prefieres abrirla/cerrarla manualmente? Asigna una tecla en <button>Asignación de teclas</button> para abrir esta ventana.",
+    "autoOpenClose": "Abrir/cerrar automáticamente <span>esta ventana al entrar o salir del cockpit</span>",
+    "reviewMarks": "<b>Marcas de revisión:</b> ¿Quieres recordar un momento concreto de tu carrera para revisarlo después? Ve a <button>Asignación de teclas</button> y crea una asignación para <b2>Crear marca de revisión</b2>.",
+    "settings": "Ajustes"
+  },
+  "lapSpyTable": {
+    "fastestLap": "Vuelta rápida",
+    "lastLap": "Última vuelta",
+    "last5Avg": "Prom. últimas 5",
+    "lap": "Vuelta",
+    "deltaToBest": "Delta con el mejor",
+    "driver": "Piloto",
+    "best5Laps": "Mejores 5 vueltas",
+    "laps": "Vueltas",
+    "lapTime": "Tiempo de vuelta"
+  },
+  "standingsTab": {
+    "title": "Clasificación",
+    "subtitle": "Salta rápidamente al POV de otros pilotos"
+  },
+  "standingsTable": {
+    "pov": "POV",
+    "fastestLap": "Vuelta rápida",
+    "p": "P",
+    "driver": "Piloto"
+  },
+  "lapSpyTab": {
+    "subtitle": "Revisa las vueltas de otros",
+    "title": "Lap Spy"
+  },
+  "driverSelect": {
+    "selectAll": "Seleccionar todo",
+    "placeholder": "Seleccionar piloto"
+  },
+  "statusBar": {
+    "sessionTime": "Tiempo de sesión",
+    "autoScroll": "Desplazamiento automático",
+    "autoScrollTooltip": "Desplazarse automáticamente al final cuando se añadan nuevos eventos",
+    "selectDriver": "Seleccionar piloto",
+    "seekLeadTimeTooltip": "Cuántos segundos antes del evento debe comenzar la repetición",
+    "selectSubjectDriverTooltip": "Al saltar a un evento, seleccionar automáticamente al piloto involucrado en el evento",
+    "replayerTime": "Tiempo de repetición"
+  },
+  "carClassSelect": {
+    "placeholder": "Seleccionar clase de coche"
+  },
+  "settingsDrawer": {
+    "autoOpenCloseDescription": "Abre o cierra automáticamente la ventana de Race Events cuando entras o sales del cockpit y se muestra la repetición. Por defecto: <b>activado</b>.",
+    "invertTableDescription": "Mostrar los eventos más recientes al principio.",
+    "autoOpenCloseHint": "<b>Pista:</b> usa la Asignación de teclas para abrir/cerrar manualmente.",
+    "selectEventTypesDescription": "Selecciona los tipos de evento que quieres ver",
+    "autoOpen": "Apertura automática",
+    "invertTable": "Invertir tabla",
+    "filter": "Filtro",
+    "autoOpenClose": "Abrir/cerrar automáticamente",
+    "general": "General"
+  },
+  "eventDescriptions": {
+    "incident": {
+      "title": "Incidente",
+      "description": "Muestra cuando ocurre un incidente, ya sea un choque o un error pequeño."
+    },
+    "position": {
+      "title": "Posición",
+      "description": "Muestra cuando cambia tu posición en carrera"
+    },
+    "radio": {
+      "description": "Muestra cuando los pilotos transmiten en la radio",
+      "title": "Radio"
+    },
+    "incidentPoints": {
+      "description": "Muestra cuando se incrementa tu contador de incidentes",
+      "title": "Puntos de incidente"
+    },
+    "overtake": {
+      "description": "Muestra cuando adelantas a un piloto u otro piloto te adelanta",
+      "title": "Adelantamiento"
+    },
+    "offTrack": {
+      "title": "Salida de pista",
+      "description": "Muestra cuando sales de pista (no necesariamente un incidente)"
+    },
+    "personalFastestLap": {
+      "title": "Vuelta rápida personal",
+      "description": "Muestra cuando estableces una nueva vuelta rápida personal en la sesión"
+    },
+    "flag": {
+      "title": "Bandera",
+      "description": "Muestra cuando las banderas cambian en la sesión"
+    },
+    "reviewMark": {
+      "title": "Marca de revisión",
+      "description": "Marcador manual que puedes crear mientras conduces usando una tecla asignada"
+    },
+    "pitEntry": {
+      "title": "Entrada/salida de pit",
+      "description": "Muestra cuando un coche entra o sale de boxes"
+    },
+    "slowdown": {
+      "title": "Slowdown",
+      "description": "Muestra las penalizaciones slowdown impuestas por los comisarios"
+    }
+  }
+}

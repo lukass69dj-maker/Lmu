@@ -1,0 +1,73 @@
+{
+  "layoutEditor": {
+    "backToLayoutsBtnLabel": "Layouts",
+    "screenOptions": "screen {{num}}"
+  },
+  "layoutListItem": {
+    "badges": {
+      "allCars": "all Cars",
+      "allCategories": "all Categories",
+      "allGameModes": "all game modes",
+      "allSeries": "all Series",
+      "allSessions": "all Sessions"
+    }
+  },
+  "newLayoutLabel": "new layout",
+  "openDemoLayoutsBtnLabel": "demo",
+  "openDemoLayoutsSubTitle": "open in demo overlay mode",
+  "openLayoutsBtnLabel": "open layouts",
+  "openLayoutsSubTitle": "open in overlay mode",
+  "editTags": {
+    "addNew": "Add a new tag:",
+    "title": "Tags"
+  },
+  "publishLayoutForm": {
+    "hasBeenPublishedBefore": "<b>Please note: </b>This layout has been published before. Uploading will overwrite all previously uploaded data.",
+    "publishNote": "<b>Please note: </b>By publishing this layout, it will be listed with your username and a link to your Racelab profile.",
+    "uploadLayout": "Upload layout",
+    "noOverlaysError": "This layout has no overlays. Add at least one overlay before publishing."
+  },
+  "publishLayout": {
+    "title": "Publish layout to the community",
+    "viewInCommunityLayouts": "View in community layouts",
+    "selectLayoutToUpload": "Select the layout you'd like to upload"
+  },
+  "layoutsPage": {
+    "off": "Off",
+    "typeToFilter": "type to filter",
+    "autoOpen": "Auto open",
+    "becomePro": "Become a Pro member",
+    "autoLayoutSelection": "Auto layout selection",
+    "generatingPreviews": "Please wait, generating previews for layouts",
+    "layoutActivationModeTooltip": "Set layout selection to auto to select the best matching layout based on your activation rules. Set it to manual if you want to decide which layout you want to activate.",
+    "autoOpenTooltip": "Opens the Layouts overlay automatically when Racelab starts",
+    "closeLayouts": "Stop Layouts",
+    "manual": "Manual",
+    "openLayouts": "Start Layouts",
+    "disabledProOnlyTooltip": "Button is disabled, this is a pro feature."
+  },
+  "editDescription": {
+    "title": "Description",
+    "text": "Describe your layout and the inspiration behind it. What makes this design unique or particularly well-suited to your needs? Focus on layout-specific details only—avoid links, external promotions, or unrelated content. Misuse may result in deletion."
+  },
+  "previewGenerator": {
+    "publishing": "Publishing"
+  },
+  "layoutMetaVertical": {
+    "all": "All"
+  },
+  "layoutPublishedPage": {
+    "title": "Success!",
+    "communityLayoutLink": "View in community Layouts",
+    "yourLayoutsLink": "Go to your layouts",
+    "message": "Thank you for providing your layout to the community 🤝."
+  },
+  "communityLayoutListItem": {
+    "unknown": "unknown",
+    "madeBy": "Made by"
+  },
+  "layoutSessionTypes": {
+    "screenTitle": "Your Screen",
+    "streamingTitle": "Stream"
+  }
+}

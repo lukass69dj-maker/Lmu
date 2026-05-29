@@ -1,0 +1,24 @@
+{
+  "cantSignIn": "¿no puedes iniciar sesión?",
+  "clickHere": "Haz clic aquí",
+  "errors": {
+    "severNotRunning": {
+      "hint1": "De vez en cuando, los antivirus pueden empezar a bloquear la aplicación. Intenta añadir RaceLab a la lista blanca de tu antivirus. A veces los antivirus también tienen una sección de \"protección en tiempo real\" donde la aplicación también puede quedar bloqueada. Asegúrate de añadirla también a esa lista blanca.",
+      "hint2": "RaceLab utiliza el puerto {{number}}, esencial para que la aplicación funcione correctamente. A veces otras aplicaciones pueden usar el mismo puerto, lo que generará un conflicto con RaceLab al intentar arrancarlo.",
+      "hint3": "¿Cómo revisar si el puerto {{number}} está siendo usado? Abre el \"Monitor de Recursos\" en Windows, ve a la pestaña de \"Red\" y revisa la sección de \"Puertos de escucha\". Recorre la lista para comprobar si el puerto {{number}} está ahí y verás qué aplicación lo está usando.",
+      "info": "RaceLab no pudo iniciarse correctamente",
+      "restartAfterDone": "Reinicia RaceLab después de estos cambios para ver si has resuelto el problema",
+      "subInfo": "Asegúrate de revisar lo siguiente"
+    }
+  },
+  "linkLabel": "enlace",
+  "signInBtnLabel": "iniciar sesión",
+  "troubleShootSteps": {
+    "info": "Prueba lo siguiente para resolver el problema:",
+    "step1": "asegúrate de no tener ninguna aplicación ejecutándose en el puerto <strong>{{port}}</strong>. Si no sabes cómo comprobarlo, mira lo siguiente:",
+    "step2": "asegúrate de tener Chrome instalado",
+    "step3": "intenta descargar la última versión desde la web de racelab.app:",
+    "step4": "si sigues teniendo problemas, contáctanos directamente en nuestro canal de Discord:",
+    "stepsCompletedBtnLabel": "pasos completados"
+  }
+}

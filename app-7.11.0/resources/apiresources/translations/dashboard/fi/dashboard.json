@@ -1,0 +1,15 @@
+{
+  "gopromodule": {
+    "content": "Saat lisäominaisuuksia ja muunnosmahdollisuuksia pro-jäsenyydellä. Tuet myös tekijöitä ja ohjelmiston jatkokehitystä.",
+    "title": "Tue ohjelmaa, ole pro!"
+  },
+  "rlroadmap": {
+    "title": "racelabin suunnitelmat",
+    "description": "Lähetä palautetta ja ideoita uusista ominaisuuksista! Pääset vaikuttamaan kehityssuunnitelmaamme."
+  },
+  "giftmembership": {
+    "title": "Anna Racelab-jäsenyys lahjaksi",
+    "description": "Lahjoita 3 kuukautta, 6 kuukautta tai vuosi ystävällesi uudella lahjaominaisuudella",
+    "giftButtonLabel": "Lahjoita jäsenyys"
+  }
+}

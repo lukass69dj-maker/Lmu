@@ -1,0 +1,8 @@
+{
+  "manageMembership": {
+    "currentPlan": "{{name}} plano ativo",
+    "currentPlanExpires": "O seu plano atual expira: {{date}}",
+    "currentPlanRenews": "Seu plano atual renova: {{date}}",
+    "manageMembershipBtnLabel": "Gerenciar inscrição"
+  }
+}

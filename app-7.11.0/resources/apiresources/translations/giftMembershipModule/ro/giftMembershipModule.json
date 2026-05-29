@@ -1,0 +1,32 @@
+{
+  "main": {
+    "pageTitle": "oferă abonament cadou",
+    "sectionchoosegift": "alege un cadou",
+    "period": {
+      "xyear": "[num] an",
+      "xmonths": "[num] luni",
+      "xlifetime": "pe viață"
+    },
+    "paymentinfo": {
+      "title": "Info important",
+      "content": "Toate cadourile Racelab sunt luate ca o singură plată - vei fi taxat o singură dată, fără plăți recurente."
+    },
+    "sectionchooseuser": "alege un user",
+    "infotext": "Poți oferi cadou un abonament Racelab oricărui prieten: printr-o singură plată, poți oferi 3luni, 6 luni sau 1 an. Îți vom anunța prietenul despre cadou printr-un panou mare pe dashbouard-ul lui."
+  },
+  "giftnotification": {
+    "messsage": "Ai primit cadou [giftedPackage] de abonament Racelab PRO de la [gifterUserName]",
+    "submesssage": "Prietenul tău <span>[gifterUserName]</span> ți-a oferit [giftedPackage] de abonament Racelab. <br /> Datorită acesteia, ți-am activat abonamentul PRO pe cont începând din acest moment! <br /> Poți vedea detaliile abonamentului pe pagina acestuia.",
+    "closeButtonLabel": "Acceptă și închide"
+  },
+  "result": {
+    "success": {
+      "message": "ai oferit [packageName] de abonament racelab lui [giftedUser]",
+      "submessage": "Îl vom anunța noi, si adăuga asta la contul lui imediat. Mulțumim că ai oferit cadou Racelab Pro!"
+    },
+    "cancelled": {
+      "message": "Uh-oh, se pare că, cadoul a frânat!",
+      "submessage": "În cazul în care aveți întrebări, vă rugăm să ne trimiteți un email la support@racelab.app sau pe Discord pentru asistență foarte bună!"
+    }
+  }
+}

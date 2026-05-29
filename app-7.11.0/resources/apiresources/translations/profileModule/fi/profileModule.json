@@ -1,0 +1,22 @@
+{
+  "addSocialLoginLabel": "lisää toinen kirjautumistapa",
+  "connectedSocialLoginsTitle": "yhdistetyt kirjautumistavat",
+  "linkProviderBtnLabel": "Yhdistä {{provider}}",
+  "logoutBtnLabel": "kirjaudu ulos",
+  "messages": {
+    "socialLoginLinked": "Tilisi yhdistettiin onnistuneesti.",
+    "socialLoginLinkedTitle": "Yhdistetty",
+    "socialLoginUnlinkFailed": "{{provider}}-tilin irrottaminen epäonnistui. Yritä uudelleen.",
+    "socialLoginUnlinkFailedTitle": "Irrottaminen epäonnistui",
+    "socialLoginUnlinked": "{{provider}} irrotettiin tunnuksestasi.",
+    "socialLoginUnlinkedTitle": "Irrotettu"
+  },
+  "unlinkBtnLabel": "Irrota",
+  "unlinkBtnTitle": "Irrota tämä kirjautumistapa",
+  "unlinkCancelBtnLabel": "Peruuta",
+  "unlinkConfirmBtnLabel": "Poista",
+  "unlinkConfirmLabel": "Irrotetaanko?",
+  "currentLoginBadgeLabel": "Nykyinen",
+  "steamNotVerifiedBadgeLabel": "Ei vahvistettu",
+  "steamNotVerifiedTooltip": "Yhdistä Steamiin vahvistaaksesi"
+}

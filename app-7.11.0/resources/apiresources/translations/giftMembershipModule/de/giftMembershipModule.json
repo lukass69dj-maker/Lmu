@@ -1,0 +1,32 @@
+{
+  "result": {
+    "cancelled": {
+      "message": "Oh oh, es scheint, als ob dein Geschenkvorhaben auf die Bremse getreten ist!",
+      "submessage": "Für den Fall, dass du Fragen hast, sende eine Email an support@racelab.app oder schau in unserem Discord für richtig gute Unterstützung vorbei!"
+    },
+    "success": {
+      "submessage": "Wir werden den Empfänger benachrichtigen und das Geschenk mit sofortiger Wirkung dem Nutzerkonto hinzufügen. Vielen Dank für das Verschenken von Racelab Pro!",
+      "message": "Du hast eine [packageName] Geschenkmitgliedschaft an [giftedUser] verschenkt"
+    }
+  },
+  "main": {
+    "sectionchooseuser": "Wähle einen Benutzer aus",
+    "paymentinfo": {
+      "content": "Alle Racelab Geschenkmitgliedschaften sind Einmal-Zahlungen - du bezahlst einmalig, es wird keine wiederkehrenden Zahlungsaufforderungen geben.",
+      "title": "Wichtige Information"
+    },
+    "sectionchoosegift": "Wähle das Geschenk aus",
+    "period": {
+      "xyear": "[num] Jahr",
+      "xmonths": "[num] Monate",
+      "xlifetime": "lebenslang"
+    },
+    "pageTitle": "Verschenke eine Racelab Mitgliedschaft",
+    "infotext": "Du kannst eine Racelab Mitgliedschaft an jeden Racelab-Nutzer verschenken: Mit einer Einmal-Zahlung für 3 Monate, 6 Monate oder ein ganzes Jahr. Wir werden deinen Freund mit einer großen Benachrichtigung auf der Racelab Übersichtsseite über das Geschenk informieren."
+  },
+  "giftnotification": {
+    "messsage": "Du hast eine [giftedPackage] Geschenkmitgliedschaft über Racelab PRO von [gifterUserName] erhalten",
+    "closeButtonLabel": "Bestätigen und Schließen",
+    "submesssage": "Dein Freund <span>[gifterUserName]</span> hat dir eine [giftedPackage] Mitgliedschaft von Racelab geschenkt. Daher aktivieren wir die PRO Mitgliedschaft mit sofortiger Wirkung für dein Konto! Details zu deiner Mitgliedschaft kannst du auf der Kontoinformations-Seite einsehen."
+  }
+}

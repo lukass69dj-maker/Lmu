@@ -1,0 +1,397 @@
+{
+  "appSettingsPage": {
+    "enableHardwareAcceleration": "Ota käyttöön rautakiihdytys",
+    "enableHardwareAccelerationTooltip": "Jos läpinäkyvyys infolaatikoissa ei toimi (koko musta tausta kaikissa infolaatikossa) yritä rautakiihdytyksen pois kytkemistä",
+    "notifications": {
+      "resetCache": {
+        "content": "Ohjelman välimuisti tyhjennetty, uudelleenkäynnistä RaceLab.",
+        "title": "Asetukset"
+      }
+    },
+    "startMinimized": "Avaa pienennettynä",
+    "startWithWindows": "Avaa Windowsin käynnistyessä"
+  },
+  "connectionSettingsPage": {
+    "info1": "Tämä on yhteysportti simulaattoriin.",
+    "info2": "Lähes jokainen simulaattori määrittelee portin johon RaceLab voi yhdistää. Tämä porttinumero sinun pitää määritellä ohjelmalle, että se pystyy ottamaan yhteyden simulaattoriin.",
+    "info3": "Löydät tämän arvon yleensä simulaattorin asetuksista tai tietystä sijainnista tiedostonhallinnastasi.",
+    "info4": "Jos et ole varma, että mikä tämä arvo on, tarkista ensin tukisivusto - ensimmäiset askeleet löytääksesi tämän arvon valitsemastasi simulaattorista.",
+    "linkLabel": "linkki",
+    "notifications": {
+      "simCommandPassChanged": {
+        "content": "'komentoSalasana' asetukset ovat vaihtuneet. Käynnistä RaceLab uudestaan muutosten käyttöönottamiseksi.",
+        "title": "Asetukset"
+      },
+      "simConnPassChanged": {
+        "content": "'yhdistämisSalasana' asetukset ovat vaihtuneet. Käynnistä RaceLab uudestaan muutosten käyttöönottamiseksi.",
+        "title": "Asetukset"
+      },
+      "simPortChanged": {
+        "content": "Yhdistämisen porttiasetukset ovat vaihtuneet. Käynnistä RaceLab uudestaan muutosten käyttöönottamiseksi.",
+        "title": "Asetukset"
+      }
+    }
+  },
+  "keyAndButtonBindingsPage": {
+    "buttonBindings": {
+      "lockUnlockOverlays": "Lukitse/Vapauta infolaatikot",
+      "openCloseNamedOverlay": "Avaa/Sulje {{name}} infolaatikko",
+      "showHideOverlaysAndLayouts": "Näytä/Piilota infolaatikot ja ulkoasut",
+      "toggleVr": "kytke VR",
+      "cycledeltabarcomparisonmode": "vaihda delta-palkin vertailutilaa",
+      "recenterVr": "Keskitä VR uudelleen",
+      "toggleVrDescription": "VR-tilan päälle/pois -kytkentä",
+      "recenterVrDescription": "Keskitä HMD:n sijainti uudelleen",
+      "overlaySetCycleNext": "Selaa seuraavaan overlay-sarjaan",
+      "overlaySetCycleNextDescription": "Selaa overlay-sarjojen läpi",
+      "overlaySetX": "Overlay-sarja {{name}}",
+      "overlaySetXDescription": "Aktivoi overlay-sarja {{name}}",
+      "overlaySetCyclePreviousDescription": "Selaa overlay-sarjoja päinvastaisessa järjestyksessä",
+      "overlaySetCyclePrevious": "Selaa edelliseen overlay-sarjaan",
+      "pressAnyButton": "Paina mitä tahansa painiketta / näppäintä… 👀",
+      "chooseButton": "Klikkaa tunnistettua painiketta/näppäintä vahvistaaksesi:",
+      "bindingExistsToast": {
+        "title": "Pikanäppäin",
+        "content": "Painike on jo sidottu tähän komentoon"
+      },
+      "assign": "Aseta",
+      "resetGForceMeter": "Nollaa G-voimamittari",
+      "resetGForceMeterDescription": "Tyhjentää G-voimamittarin arvot"
+    },
+    "resetButtonBindingsBtnLabel": "Nollaa näppäinmääritykset",
+    "restartNeededAlert": "Uudelleenkäynnistä RaceLab ottaaksesi uudet pikanäppäimet käyttöön!"
+  },
+  "overlaySettingsPage": {
+    "livePositionsInputTitle": "Reaaliaikaiset sijoitukset",
+    "livePositionsOffInformation": "Sijoitukset muuttuvat vain kun ylität lähtö- / maaliviivan. Tämä asetus ei vaadi autojen määräksi 63 iRacingin asetuksissa, vaikkakin se on vahvasti suositeltavaa.",
+    "livePositionsOffTitle": "Reaaliaikaiset sijoitukset pois:",
+    "livePositionsOnInformation": "Reaaliaikaiset sijoitukset näyttävät sinulle sijoitusten muuttumisen heti kilpailun aikana. Se tarkoittaa, ettei sinun tarvitse odottaa nähdäksesi sijoitustasi jos ohitat jonkun. Tämän ominaisuuden toimimiseksi oikein sinun pitää määrittää iRacingistä autojen määräksi 63.",
+    "livePositionsOnTitle": "Reaaliaikaiset sijoitukset päällä:",
+    "nativeSimRelativesOffInformation": "Käytä tätä, jos haluat Racelabin suhteellisen etäisyyslaskennan olevan käytössä. Jotkut simulaattorit käyttävät simulaattorin telemetriaa suhteellisen etäisyyden laskemiseen autojen välillä, jotkut simulaattorit eivät. Racelabissa on oma implementaatio suhteelliselle etäisyyslaskulle siltä varalta, että simulaattorissa ei ole sitä. Laskemiseen ei ole oikeita tai vääriä vastauksia, mutta on hyvä tietää että simulaattorin ja Racelabin laskemat suhteelliset etäisyydet eivät ole koskaan 100% samat. Se ei johdu Racelabin laskelmien epätarkkuudesta, vaan suhteellisen etäisyyslaskennan haasteista itsestään. Se ei ole koskaan täysin eksakti yksikkö (kuten metrit tai kilogrammat), vaan se on laskutoimitus joka perustuu moniin eri muuttujiin, jonka lopputuloksena on autojen välinen \"suhteellisen etäisyys sekunneissa\".",
+    "nativeSimRelativesOffTitle": "Natiivi suhteellinen etäisyyslaskenta pois:",
+    "nativeSimRelativesOnInformation": "Käytä tätä, jos haluat simulaattorin suhteellisen etäisyyslaskennan olevan käytössä (jos se on saatavilla).",
+    "nativeSimRelativesOnTitle": "Natiivi suhteellinen etäisyyslaskenta päällä:",
+    "nativeSimRelativesTitle": "Natiivi suhteellinen etäisyyslaskenta",
+    "notifications": {
+      "resetOverlayPositions": {
+        "content": "Infolaatikoiden sijainnit on nollattu vakioasetuksiinsa.",
+        "title": "Asetukset"
+      },
+      "resetOverlaySettings": {
+        "content": "Infolaatikoiden sijainnit on nollattu vakioasetuksiinsa.",
+        "title": "Asetukset"
+      },
+      "resetVrSettings": {
+        "content": "VR asetukset on nollattu vakioasetuksiinsa.",
+        "title": "Asetukset"
+      }
+    },
+    "resetOverlayPositionsBtnLabel": "Nollaa infolaatikoiden sijainnit",
+    "resetOverlaySettingsBtnLabel": "Nollaa infolaatikoiden asetukset",
+    "resetVrSettingsBtnLabel": "Nollaa VR-asetukset",
+    "telemetryRecordingInputTitle": "Telemetrian tallennus",
+    "telemetryRecordingOffInformation": "Telemeteriaa ei lähetetä palvelimelle, et näe telemetriaa nopeimmasta kierrosajastasi sessioissa, eivätkä ystäväsi myöskään näe telemetriaasi.",
+    "telemetryRecordingOffTitle": "Telemetrian tallennus pois:",
+    "telemetryRecordingOnInformation": "Nopeimman kierroksesi telemetria lähetetään palvelimelle, jotta voit ladata sen aina tarvittaessasi ja jakaa sen ystävillesi (käyttäen telemetrian vertailu -ominaisuutta).",
+    "telemetryRecordingOnTitle": "Telemetrian tallennus päällä:",
+    "addOverlay": "Lisää overlay"
+  },
+  "streamingPage": {
+    "instruction": {
+      "enableChatRoles": "Ota käyttöön <strong>chat:read</strong>, <strong>chat:edit</strong>",
+      "generateToken": "Generoi koodi",
+      "generateTokenBtn": "Generoi koodi",
+      "restartRacelab": "KÄYNNISTÄ RaceLab UUDELLEEN",
+      "setAccessTokenHere": "Aseta generoimasi koodi tähän",
+      "setChannelNameHere": "aseta kanavasi nimi (kaikki kirjaimet pienellä)",
+      "title": "Ohjeet saadaksesi pääsykoodin"
+    },
+    "twitchAccessTokenInput": "Twitch pääsykoodi",
+    "twitchChannelNameInput": "Twitch kanavan nimi"
+  },
+  "tabs": {
+    "appSettings": "Ohjelman asetukset",
+    "friends": "Ystävät",
+    "keyAndButtonBindings": "Näppäinmääritykset",
+    "streaming": "Streamaus"
+  },
+  "driverTagsPage": {
+    "savedDriversTitle": "tallennetut kuljettajat",
+    "lockedFeatureNotificationText": "Ilmaiskäyttäjät voivat tallentaa maksimissaan viisi kuljettajaa. Tallentaaksesi enemmän kuljettajia sinun pitää hankkia pro-jäsenyys.",
+    "youHaventSavedAnyDriversText": "Et ole tallentanut yhtään kuljettajaa.",
+    "clickToLearnHowToGetStarted": "Paina alla olevaa nappia oppiaksesi miten käyttää tätä ominaisuutta...",
+    "recentlySeenDriversTitle": "äskettäin nähty",
+    "haventRacedWithAnyoneRecently": "Et ole kilpaillut kenenkään kanssa äskettäin.",
+    "whenYouJoinAllDriversWillAppear": "Kun liityt sessioon kaikki kuljettajat näkyvät tässä listassa.",
+    "startTypingToFilter": "aloita kirjoittaminen suodattaaksesi…",
+    "cannotAddMoreDrivers": "Et voi lisätä enempää kuljettajia ilmaisjäsenenä",
+    "refreshListButtonLabel": "Päivitä lista",
+    "addDriverButtonLabel": "lisää kuljettaja",
+    "deleteButtonLabel": "poista",
+    "cancelButtonLabel": "peruuta",
+    "editButtonLabel": "muokkaa",
+    "saveButtonLabel": "tallenna",
+    "deleteNoteWarningMessage": "Oletko varma, että haluat poistaa tämän muistiinpanon? Poistettuasi et voi palauttaa sitä",
+    "deleteDriverWarningMessage": "Oletko varma, että haluat poistaa tämän kuljettajan? Poistettuasi et voi palauttaa sitä",
+    "notesSectionLabel": "Muistiinpanot",
+    "gettingStartedButtonLabel": "alkuunpääseminen tallennettujen kuljettajien kanssa"
+  },
+  "vrSettingsPage": {
+    "settings": "Asetukset",
+    "reset": "Nollaa VR-konfiguraatio",
+    "resetAll": "Nollaa kaikki",
+    "title": "VR-asetukset",
+    "download": "Lataa",
+    "subText": "Määritä VR-headsetissä näkyvät overlayt.",
+    "notInstalled": "<strong>RacelabVR</strong> ei ole asennettuna. Se on erillinen sovellus, joka vaaditaan VR-ominaisuuksien käyttöön.",
+    "overlaysX": "Overlayt {{name}}",
+    "overlays": "Overlayt",
+    "setX": "Sarja {{name}}",
+    "tab": {
+      "advancedSettings": "Lisäasetukset",
+      "keyBindings": "Pikanäppäimet"
+    },
+    "createNewSet": "Luo uusi sarja",
+    "selectOverlay": "Valitse overlay",
+    "duplicateSet": "Monista sarja",
+    "advancedSettings": {
+      "welcomeOverlayTitle": "Näytä tervetulo-overlay",
+      "welcomeOverlayDescription": "Näyttää tervetulo-overlayn kun VR käynnistyy. Häviää automaattisesti muutaman sekunnin jälkeen. Auttaa ensikäyttäjiä varmistamaan, että RaceLabVR on käynnissä, etenkin jos overlayt ovat aluksi näkymättömissä.",
+      "performanceAndScaling": "Suorituskyky ja skaalaus",
+      "fpsLimit": "FPS-raja",
+      "worldLockedPositionsTitle": "Käytä maailmaan lukittuja sijainteja (OpenXR)",
+      "worldLockedPositionsDescription": "Tämä asetus on oletuksena päällä. Pois kytkettynä se toimii kiertotapana Varjo Base v4.4 ja uudemmille, joissa on bugi joka aiheuttaa maailmaan lukittujen overlayjen näkyvän väärässä paikassa tai ei lainkaan.\n\nKun pois käytöstä, OpenXR-API-kerros muuntaa maailmasuhteiset sijainnit pääsuhteisiksi joka kuvassa, lähettäen overlayt päähän lukittuina.",
+      "fpsLimitDescription": "Rajoittaa overlayn renderöinnin FPS:ää. Ei vaikuta pelin FPS:ään.",
+      "mouse": "Hiiri",
+      "resolutionScale": "Resoluution skaala",
+      "resolutionScaleDescription": "Säätää overlayn resoluution skaalauskerrointa. Arvo 1 tarkoittaa ei skaalausta. Tämän arvon kasvattaminen skaalaa sekä leveyttä että korkeutta, mikä nostaa pikselien kokonaismäärää neliöllisesti — johtaen huomattavasti suurempaan VRAM-käyttöön. Yli 1 olevat arvot hyödyttävät pääasiassa Varjo-headsetin käyttäjiä, koska Varjo skaalaa overlayt huonolaatuisesti yhdistäessään niitä. Muissa headseteissä tämän arvon kasvattaminen voi parantaa tekstin selkeyttä ja terävyyttä, mutta sitä ei yleisesti suositella suuren VRAM-käytön takia.",
+      "invertYAxis": "Käännä Y-akseli",
+      "positionSensitivity": "Sijainnin herkkyys",
+      "enableOpenXRDescription": "Ota OpenXR-tuki käyttöön",
+      "invertYAxisDescription": "Käännä Y-akseli hiiren ohjauksessa (overlayjen sijoittelu)",
+      "positionSensitivityDescription": "Hiiren herkkyys overlayjen sijoittelussa",
+      "rotationSensitivity": "Pyörityksen herkkyys",
+      "rotationSensitivityDescription": "Hiiren herkkyys overlayjen pyörittämisessä",
+      "mouseWheelDelta": "Hiiren rullan delta",
+      "mouseWheelDeltaDescription": "Hiiren rullan herkkyys (läpinäkyvyyden säätö)",
+      "enableOpenXR": "Ota OpenXR käyttöön"
+    },
+    "typeToFilter": "kirjoita suodattaaksesi…",
+    "disable": "Poista käytöstä",
+    "delete": "Poista",
+    "enable": "Ota käyttöön",
+    "gazeBasedTransparency": "Katseeseen perustuva läpinäkyvyys",
+    "edit": "Muokkaa",
+    "gazeBasedTransparencySettings": {
+      "start": "Alku",
+      "end": "Loppu",
+      "title": "Alku-/loppumatka [m]",
+      "minimumOpacity": "Vähimmäisopasiteetti",
+      "description": "Overlayt muuttuvat läpinäkyvämmiksi, kun katsot kauemmas niistä. Aseta etäisyydet, joilla tämä alkaa ja päättyy. Läpinäkyvyys interpoloidaan alku- ja loppupisteiden välillä ja saavuttaa minimialfan loppumatkalla. Etäisyys on se, kuinka kaukana overlay on katsesäteesi keskeltä 3D-tilassa.",
+      "minimumOpacityDescription": "Asettaa kuinka läpinäkyväksi overlayt muuttuvat etäisyyden myötä. 0 → täysin läpinäkyvä (näkymätön)."
+    },
+    "emptyDescription": "Yhtään overlaytä ei ole vielä lisätty.",
+    "addSample": "Lisää esimerkki",
+    "empty": "Tyhjä",
+    "overlaySetActive": "Tämä sarja on <strong>aktiivinen</strong>",
+    "overlaySetsDescription": "Luo useita overlay-sarjoja ja vaihda niiden välillä helposti jopa kisan aikana. Aktivoi ne tästä tai käyttämällä <strong className=\"text-white/80\">pikanäppäimiä</strong>.",
+    "activate": "Aktivoi",
+    "disabled": "pois käytöstä",
+    "overlaySets": "Overlay-sarjat",
+    "autoStartVr": {
+      "title": "Käynnistä VR automaattisesti",
+      "description": "Käynnistää VR-sovelluksen automaattisesti, kun Racelab käynnistyy. Tämä tarkoittaa, että saat aiemmin määrittämäsi overlayt automaattisesti VR-headsettiisi ilman, että sinun tarvitsee manuaalisesti painaa VR-painiketta Racelabissa."
+    },
+    "addOverlay": "Lisää overlay",
+    "gettingStartedBtnLabel": "Aloittaminen VR:llä"
+  },
+  "keyBindingsSettingsPage": {
+    "initializingDevices": "alustetaan laitteita…",
+    "tabs": {
+      "overlayToggles": "Overlayn kytkimet",
+      "misc": "Muut",
+      "vr": "VR"
+    },
+    "title": "Pikanäppäimet",
+    "bindings": "Sidonnat",
+    "subtitle": "Sido tärkeät toiminnot rattiin, painikelaatikoihin, näppäimistöön tai mihin tahansa muuhun syötelaitteeseen.",
+    "stoppedDescription": "Ulkoinen näppäinsidontakomponentti on pysähtynyt. Sidonnat eivät toimi ennen uudelleenkäynnistystä.",
+    "resetAll": "Nollaa kaikki",
+    "stoppedTitle": "Varoitus:",
+    "devices": "Laitteet",
+    "noInputDevicesFound": "Syötelaitteita ei löytynyt. Vain näppäimistösidonnat ovat käytettävissä.",
+    "noDevices": "Ei laitteita",
+    "searchPlaceholder": "etsi…",
+    "restart": "Käynnistä uudelleen"
+  },
+  "raceevents": {
+    "title": "Race Events",
+    "enable": {
+      "title": "Ota Race Events käyttöön",
+      "text": "Kytke Race Events -ominaisuus päälle tai pois. Pois kytkettynä ikkuna piilotetaan ja kaikki taustakäsittely lopetetaan."
+    },
+    "subText": "Määritä perusasetukset",
+    "position": "Sijainti",
+    "gettingStartedBtnLabel": "Aloita",
+    "autoOpen": {
+      "text": "Avaa Race Events -ikkunan kun olet katsojana ja sulkee sen kun ajat.",
+      "title": "Avaa & sulje automaattisesti"
+    },
+    "welcomeDialog": {
+      "title": "Näytä tervetulodialogi",
+      "text": "Näytä tervetulodialogi uudelleen seuraavalla kerralla kun avaat Race Events -ikkunan."
+    },
+    "size": "Koko",
+    "windowPosition": {
+      "title": "Ikkunan sijainti"
+    },
+    "resetPosition": "Nollaa"
+  },
+  "gamebox": {
+    "folderDoesNotExist": "Kansiota ei ole olemassa",
+    "couldNotFindGameFolder": "Pelin kansiota ei löytynyt",
+    "error": "Virhe",
+    "gameNotDetected": "Peliä ei tunnistettu",
+    "setupComplete": "määritys valmis",
+    "instructions": "Ohjeet",
+    "setupIncomplete": "määritys kesken",
+    "gameRequiresManualSetup": "Peli vaatii manuaalisen määrityksen"
+  },
+  "gameSetupSettingsPage": {
+    "help": "Apua",
+    "title": "Pelin määritys",
+    "subText": "Määritä pelit, jotta racelab voi vastaanottaa dataa ja näyttää overlayt"
+  },
+  "configureButton": {
+    "documentation": "Dokumentaatio",
+    "openFolder": "Avaa kansio",
+    "recheck": "Tarkista määritys uudelleen",
+    "configure": "Määritä"
+  },
+  "checkTag": {
+    "tooltip": "Manuaalinen vaihe. Racelab ei voi automaattisesti tunnistaa tämän vaiheen tilaa. Klikkaa tagia saadaksesi lisätietoja. Kun olet suorittanut sen, voit jättää sen huomiotta."
+  },
+  "toolsManagerSettingsPage": {
+    "title": "Työkalujen hallinta",
+    "subText": "Anna RaceLabin hoitaa kolmannen osapuolen työkalujesi käynnistäminen ja sulkeminen puolestasi.",
+    "readGuide": "Lue opas",
+    "quickAdd": {
+      "label": "tunnistetut työkalut - pikalisäys"
+    },
+    "apps": {
+      "label": "sovellukset ({{count}})",
+      "description": "Tämän listan sovellukset käynnistää ja sulkee RaceLab määrittämälläsi aikataululla.",
+      "addBtn": "Lisää",
+      "emptyTitle": "Sovelluksia ei ole vielä määritetty",
+      "emptyDescription": "Klikkaa \"Lisää\" lisätäksesi sovelluksen käsin, tai käytä yllä olevaa pikalisäystä, jos työkaluja on tunnistettu.",
+      "freeLimitNotice": "{{count}} / {{limit}} Free-versiossa.",
+      "freeLimitTooltip": "Free-käyttäjät voivat määrittää enintään {{limit}} sovellusta. Päivitä Pro-versioon saadaksesi rajattoman määrän.",
+      "upgradeForUnlimited": "Päivitä saadaksesi rajattoman määrän"
+    },
+    "closeWhileDriving": {
+      "label": "suljetaan ajon aikana ({{count}})",
+      "description": "Tämän listan sovellukset suljetaan automaattisesti aina, kun simulaattori käynnistyy.",
+      "addBtn": "Lisää",
+      "emptyTitle": "Ajon aikana suljettavia sovelluksia ei ole vielä määritetty",
+      "emptyDescription": "Hyödyllinen sovelluksille, jotka eivät saa olla käynnissä simulaattorin ollessa päällä."
+    },
+    "card": {
+      "statusRunning": "Käynnissä",
+      "statusStopped": "Pysäytetty",
+      "statusNotRunning": "Ei käynnissä",
+      "triggerLabel": "Liipaisin",
+      "triggerCloseOnSim": "Suljetaan, kun simulaattori käynnistyy",
+      "startLabel": "Käynnistä",
+      "stopLabel": "Pysäytä",
+      "simsLabel": "Simut",
+      "instancesCount": "{{count}} instanssia",
+      "actionStart": "Käynnistä",
+      "actionStop": "Pysäytä",
+      "actionCloseNow": "Sulje nyt",
+      "actionNotRunning": "Ei käynnissä",
+      "actionEdit": "Muokkaa",
+      "actionDelete": "Poista",
+      "actionDrag": "Vedä järjestääksesi",
+      "delayBefore": "ennen käynnistystä",
+      "delayAfter": "käynnistyksen jälkeen",
+      "delayTooltip": "Tälle sovellukselle määritetyt automaattisen käynnistyksen viiveet"
+    },
+    "editDialog": {
+      "addTitle": "lisää sovellus",
+      "editTitle": "muokkaa sovellusta",
+      "tabGeneral": "Yleiset",
+      "tabAdvanced": "Lisäasetukset",
+      "name": "Nimi",
+      "namePlaceholder": "Työkalun nimi",
+      "enabled": "Käytössä",
+      "executablePath": "Suoritettavan tiedoston polku",
+      "executablePathPlaceholder": "Polku suoritettavaan tiedostoon",
+      "btnBrowse": "Selaa",
+      "btnFromRunning": "Käynnissä olevista...",
+      "autoStart": "Käynnistä automaattisesti",
+      "autoStop": "Sulje automaattisesti",
+      "simFilter": "Simusuodatin (tyhjä = kaikki simut)",
+      "cancel": "Peruuta",
+      "save": "Tallenna",
+      "arguments": "Argumentit",
+      "argumentsPlaceholder": "Komentoriviargumentit (valinnainen)",
+      "workingDirectory": "Työkansio",
+      "workingDirectoryPlaceholder": "Jätä tyhjäksi käyttääksesi suoritettavan tiedoston kansiota",
+      "terminationMode": "Sulkemistapa",
+      "terminationModeHelp": "Graceful on suositeltu, koska se antaa työkalun sulkeutua siististi. Jos työkalu ei vastaa, Force ja Force by name hoitavat homman.",
+      "sendCloseTwice": "Lähetä sulkemissignaali kahdesti",
+      "sendCloseTwiceHelp": "Jotkin työkalut pienenevät ilmaisinalueelle ensimmäisestä sulkemissignaalista. Ota tämä käyttöön lähettääksesi toisen sulkemisen viiveen jälkeen.",
+      "secondCloseDelay": "Viive ennen toista sulkemista (sekuntia)",
+      "autoMinimize": "Pienennä ikkuna automaattisesti",
+      "autoMinimizeHelp": "Pienennä työkalun ikkuna sen avauduttua.",
+      "autoMinimizeDelay": "Pienennysviive (sekuntia)",
+      "stopFlash": "Pysäytä tehtäväpalkin vilkkuminen",
+      "stopFlashHelp": "Pyyhi tehtäväpalkin vilkkuminen pienennyksen jälkeen.",
+      "stopFlashDelay": "Vilkkumisen pysäytysviive (sekuntia)",
+      "preStartDelay": "Käynnistystä edeltävä viive (ms)",
+      "preStartDelayHelp": "Odota tämän ajan ennen sovelluksen käynnistämistä. Hyödyllinen, jos se riippuu jostakin, joka tulee ensin esiin.",
+      "postStartDelay": "Käynnistyksen jälkeinen viive (ms)",
+      "postStartDelayHelp": "Odota tämän ajan käynnistämisen jälkeen ennen seuraavan sovelluksen käynnistämistä. Hyödyllinen työkaluille, jotka tarvitsevat hetken alustautumiseen.",
+      "protectedError": "RaceLab ei voi hallita itseään - valitse toinen sovellus."
+    },
+    "closeDialog": {
+      "addTitle": "lisää ajon aikana suljettava sovellus",
+      "editTitle": "muokkaa ajon aikana suljettavaa sovellusta",
+      "description": "Tämä sovellus suljetaan automaattisesti aina, kun simulaattori käynnistyy.",
+      "namePlaceholder": "Sovelluksen nimi",
+      "appToClose": "Suljettava sovellus",
+      "appToClosePlaceholder": "Polku suoritettavaan tiedostoon, tai pelkkä MyApp.exe",
+      "appToCloseHelp": "Tunnistetaan tiedostonimellä. Täyttä polkua ei vaadita.",
+      "terminationModeHelp": "Graceful on suositeltu. Käytä Force tai Force by name, jos sovellus ei vastaa.",
+      "protectedError": "RaceLab ei voi sulkea itseään - valitse toinen sovellus."
+    },
+    "startupMode": {
+      "manual": "Manuaalinen",
+      "withRacelab": "RaceLabin mukana",
+      "withSim": "Simulaattorin mukana"
+    },
+    "shutdownMode": {
+      "manual": "Manuaalinen (jätä käyntiin)",
+      "withRacelab": "RaceLabin mukana",
+      "withSim": "Simulaattorin mukana"
+    },
+    "terminationMode": {
+      "graceful": "Graceful (signaloi prosessia)",
+      "forceTree": "Force",
+      "forceByName": "Force by name"
+    },
+    "picker": {
+      "title": "valitse käynnissä oleva prosessi",
+      "searchPlaceholder": "Hae nimellä tai polulla...",
+      "loading": "Ladataan prosesseja...",
+      "loadError": "Prosessien listaaminen epäonnistui: {{error}}",
+      "noMatches": "Ei vastaavia prosesseja.",
+      "instancesCount": "{{count}} instanssia",
+      "pidLabel": "pid {{pid}}",
+      "pathNotAccessible": "Polku ei ole saatavilla (järjestelmäprosessi)",
+      "showSystemProcesses": "Näytä järjestelmäprosessit (ei polkua)",
+      "filteredCount": "{{filtered}} / {{total}}",
+      "cancel": "Peruuta"
+    }
+  }
+}

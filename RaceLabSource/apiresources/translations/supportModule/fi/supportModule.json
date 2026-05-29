@@ -1,0 +1,248 @@
+{
+  "discordBtnLabel": "discord-palvelin",
+  "helpOnDiscord": "Autamme Discord-palvelimellamme:",
+  "moduleInformation": "Tarvitko lisäapua, onko ehdotuksia?",
+  "topics": {
+    "FIRST_STEPS": {
+      "accContent": [
+        "Mitä minun pitää muuttaa ACC:ssa, jotta ohjelma on täysin yhteensopiva?",
+        "Seuraavat asetukset ovat erittäin tärkeitä, jotta ohjelma toimii ongelmitta.",
+        "ACC pyörimään ikkunassa (koko ruudun) tilassa. Tee seuraavat vaiheet:",
+        "Käynnistä ACC",
+        "Valitse <strong>options</strong>",
+        "Valitse <strong>video</strong>",
+        "Aseta Set FULLSCREEN kohtaan <strong>DISABLED</strong>",
+        "Ja viimeiseksi sinun pitää kytkeä päälle telemetria-datasi:",
+        "Avaa tiedostonhallintasi",
+        "Mene seuraavaan polkuun:",
+        "Avaa tiedosto ja muuta sen sisältö seuraavaksi:",
+        "Jos ACC oli käynnissä, ole hyvä ja sulje peli ja uudelleenkäynnistä myös RaceLab"
+      ],
+      "f1Content": [
+        "Mitä minun pitää muuttaa F1:ssä, jotta ohjelma on täysin yhteensopiva?",
+        "Seuraavat asetukset ovat erittäin tärkeitä, jotta ohjelma toimii ongelmitta.",
+        "F1 pyörimään ikkunassa (koko ruudun) tilassa. Tee seuraavat vaiheet:",
+        "Käynnistä F1-peli",
+        "Valitse <strong>Game options</strong>",
+        "Valitse <strong>Settings</strong>",
+        "Valitse <strong>Graphics Settings</strong>",
+        "Valitse <strong>Video Mode</strong>",
+        "Määritä <strong>Display Mode</strong> arvoon <strong>Windowed(fullscreen)</strong>",
+        "Ja viimeiseksi sinun pitää kytkeä päälle telemetria-datasi:",
+        "Käynnistä F1-peli",
+        "Valitse <strong>Game options</strong>",
+        "Valitse <strong>Settings</strong>",
+        "Valitse <strong>Telemetry Settings</strong>",
+        "Määritä <strong>UDP Format</strong> viimeisimpään UPD-versioon. Jos käytössäsi on F1 2023, määritä UDP-versioksi <strong>2022</strong>",
+        "Määritä <strong>UDP Rate</strong> arvoon <strong>60Hz</strong>"
+      ],
+      "iRacingContent": [
+        "Mitä minun pitää muuttaa iRacingissa, jotta ohjelma on täysin yhteensopiva?",
+        "Seuraavat asetukset ovat erittäin tärkeitä, jotta ohjelma toimii ongelmitta.",
+        "Aseta iRacing ikkunoituun ja reunuksettomaan tilaan. Löydät sen pelistä <strong>graphics</strong>-valikosta. Kytke pois <strong>Full Screen</strong> ja <strong>Border</strong> asetukset. (Visuaalisesti tämä ei eroa koko näytön tilasta vaan peli näyttää täysin samalta. Käynnistäthän iRacingin uudestaan muutoksen jälkeen)",
+        "Aseta <strong>Max Cars</strong> arvoon <strong>63</strong> (tämä ei aiheuta muutoksia suorituskyvyssä, tämä asetus on pelkästään määrittämään, että kuinka monelta kuljettajasta saat dataa iRacingista)",
+        "Jos sinulla on ongelmia tuloksien ja kuljettajien sijoituksien kanssa, varmista että olet asettanut oikean verkon nopeuden iRacingin tunnusasetuksissa. Löydät sen iRacingin verkkosivulta <i>account</i> -sivulta. Aseta <i>Connection Type</i> arvoon 1Mbit/sec."
+      ],
+      "title": "Ensimmäiset askeleet",
+      "rfactor2Content": [
+        "Mitä minun pitää tehdä saadakseni Rfactor2:sta täysin yhteensopivan?",
+        "Seuraavat asetukset ovat erittäin tärkeitä saadaksesi ohjelman toimimaan ongelmitta.",
+        "Lataa dll-tiedosto:",
+        "Kopioi tiedosto Steam-kansioosi seuraavaan polkuun:",
+        "Avaa Rfactor2-peli",
+        "Klikkaa asetukset-ikonia",
+        "Varmista että olet GAMEPLAY-välilehdellä",
+        "PLUGINS-osiossa käännä <strong>rFactor2SharedMemoryMapPlugin.dll</strong> päälle",
+        "Mene GRAPHICS-osioon",
+        "DISPLAY-osiossa valitse videomoodiksi <strong>borderless</strong>",
+        "Käynnistä Rfactor2 uudelleen"
+      ],
+      "assettocorsa": {
+        "title": "Mitä minun pitää tehdä saadakseni Racelabin Assetto Corsaan?",
+        "step2": {
+          "content5": "Käynnistä Assetto Corsa uudelleen",
+          "content": "Avaa Assetto Corsa -peli ja klikkaa 'Main Menu':",
+          "titl": "Pelin asetus: Aktivoi lisäosa",
+          "content2": "Klikkaa valikkoa asetukset:",
+          "content3": "Klikkaa alavalikkoa yleiset:",
+          "content4": "Aktivoi RacelabLib-lisäosa:"
+        },
+        "step1": {
+          "title": "Racelabin kirjaston lisäosan asennus",
+          "content": "Lataa AC-lisäosa tästä:",
+          "content2": "Pura ja kopioi se seuraavaan kansioon koneellasi:"
+        }
+      },
+      "lmu": {
+        "title": "Mitä muutoksia minun pitää tehdä, jotta ohjelma on täysin Le Mans Ultimate yhteensopiva?",
+        "copyToSteamFolder": "Kopioi tiedosto Steam-kansioosi seuraavaan polkuun:",
+        "saveAndStartGame": "Varmista, että tiedosto on tallennettu, ja käynnistä peli.",
+        "subtitle": "Seuraavat asetukset ovat välttämättömiä, jotta ohjelma toimii ilman ongelmia.",
+        "findAndEdit": "Etsi ja avaa seuraava tiedosto muokkausta varten:",
+        "downloadDll": "Lataa dll-tiedosto:",
+        "addRacelabPlugin": "Lisää racelab-lisäosa tiedostoon seuraavasti:",
+        "goToGraphicsMenu": "Klikkaa grafiikka-menua",
+        "clickOnSettingsMenu": "Klikkaa asetukset-ikonia",
+        "restartGame": "uudelleenkäynnistä peli",
+        "windowModeToBorderless": "Aseta ikkunan tila reunuksettomaksi",
+        "verticalSyncToVideo": "aseta pystytahdistus videoon",
+        "removeRfactor2Plugin": "Tärkeää! Tarkista, onko 'rFactor2SharedMemoryMapPlugin64' listattuna konfiguraatiotiedostossasi.",
+        "downloadCustomPluginConfig": "(valinnainen) Jos sinulla ei ole tätä tiedostoa, voit ladata sen seuraavasta linkistä:",
+        "removeRfactor2PluginOption1": "Jos ei ole, mitään toimenpiteitä ei tarvita",
+        "removeRfactor2PluginOption2": "Jos se on, sinun täytyy poistaa se käytöstä asettamalla Enable = 0 tai poistaa se kokonaan"
+      },
+      "ams2Content": [
+        "Mitä minun pitää muuttaa AMS2:ssa, jotta ohjelma on täysin yhteensopiva?",
+        "Aseta reunukseton tila grafiikka-asetuksissa",
+        "Klikkaa 'Options'-valikkoa",
+        "Klikkaa 'Graphics & Performance' -vaihtoehtoa",
+        "Aseta 'Window Mode' arvoon 'Borderless'",
+        "Aseta UPD- ja Shared Memory -asetukset seuraavasti",
+        "Klikkaa 'Options'-valikkoa",
+        "Klikkaa 'System'-vaihtoehtoa",
+        "Aseta 'Used Shared Memory' arvoon 'Project CARS 2'",
+        "Aseta 'UDP Frequency' arvoon 'Off'",
+        "Aseta 'UDP Protocol Version' arvoon 'Project CARS 2'"
+      ]
+    },
+    "HOW_MUCH_RESOURCES_WE_USE": {
+      "contents": [
+        "Kuinka paljon resursseja/prosessoria tämä ohjelma käyttää?",
+        "Tämä ohjelma on rakennettu siten, että se käyttäisi prosessoria, muistia ja näytönohjainta mahdollisimman tehokkaasti.",
+        "Kaikki tietävät, että iRacing on raskas, joten on tärkeää että tämän kaltaiset ohjelmat käyttävät mahdollisimman vähän resursseja",
+        "Tällä hetkellä ohjelma ei käytä enempää kuin 1-5% prosessoria keskivertotilanteessa (i5-i7)",
+        "Tarkat mittaukset on tehty AMD 3950 -prosessorilla",
+        "<strong>Käyttämällä 3 infolaatikkoa</strong> (Sijoitukset, Suhteellinen ja Kehittynyt paneeli) tämänhetkinen <strong>prosessorin käyttö on noin 1.5%</strong>."
+      ],
+      "title": "Kuinka paljon resursseja/prosessoria tämä ohjelma käyttää?"
+    },
+    "HOW_TO_CONFIGURE": {
+      "contents": [
+        "Miten säädän infolaatikoita?",
+        "Jokainen infolaatikko on muokattavissa. Tämä tarkoittaa, että voit muuttaa mitä tietoa infolaatikossa on näkyvillä.",
+        "Jokainen infolaatikko näyttää esikatselun sivun yläosassa antaaksesi sinulle ajatuksen miten muutokset vaikuttavat infolaatikkoon. Korostettua alue on kohta, jossa esikatselu näkyy sivulla:",
+        "Jokainen infolaatikko sisältää muokkauspaneelin, jossa voit muuttaa infolaatikon käyttäytymistä. Tämä muokkauspaneeli on sijoitettu infolaatikkosivun alareunaan.<br />Käytetään esimerkkinä <strong>Suhteellisia sijoituksia</strong> . Korostetuilla alueilla voit tehdä muutoksia infolaatikoihisi:",
+        "Asetukset ovat yleensä hajautettu usealla välilehdelle, että löytäisit helpommin mitä tarvitset.",
+        "Joka kerta kun muutat asetuksia, muutokset astuvat välittömästi voimaan kaikkiin infolaatikoihin jotka sinulla on auki. Tämä tarkoittaa sitä, että sinun ei tarvitse sulkea ja avata uudelleen infolaatikoistasi, vaan voit kokeilla muutoksia lennosta."
+      ],
+      "title": "Miten voin säätää infolaatikoita?"
+    },
+    "HOW_TO_REPORT_BUG": {
+      "contents": [
+        "Miten voin raportoida bugin?",
+        "Mene Discord-palvelimellemme:",
+        "Racelab Discord-palvelin",
+        "Etsi <strong>#report-bug</strong> -kanava ja kerro meille löydöksistäsi. Yritä olla mahdollisimman tarkka."
+      ],
+      "title": "Miten voin raportoida bugin?"
+    },
+    "HOW_TO_SEND_SUGGESTIONS": {
+      "contents": [
+        "Miten voin lähettää ideoita tai ehdotuksia?",
+        "Helpoin tapa on käyttää Discord-palvelintamme:",
+        "Racelab Discord-palvelin",
+        "Etsi <strong>#suggestions</strong> -kanava ja lähetä ideasi tai ehdotuksesi.",
+        "Uskomme yhteisön voimaan, joten rohkaisemme jakamaan ideoitasi miten parantaa ohjelmaa."
+      ],
+      "title": "Miten voin lähettää ideoita tai ehdotuksia?"
+    },
+    "HOW_TO_UPDATE_THE_APP": {
+      "contents": [
+        "Miten päivitän RaceLabAppsin?",
+        "Päivittämiseen on käytännössä kaksi vaihtoehtoa, joko automaattisesti tai manuaalisesti.",
+        "<i>Automaattiset päivitykset:</i> Aina kun uusi versio on saatavilla ohjelma lataa sen automaattisesti taustalla. Kun uusi päivitys on saatavilla näet yläreunan ilmoituspalkissa ilmoituksen asiasta. Ohjelma aloittaa itsensä päivittämisen, kun painat latauspainiketta ilmoituspalkissa.",
+        "<i>Manuaaliset päivitykset:</i> Mene RaceLabin verkkosivustolle ja paina lataus-painiketta:",
+        "linkki"
+      ],
+      "title": "Miten päivitän ohjelman?"
+    },
+    "HOW_TO_USE_OVERLAYS": {
+      "hotToUseOverlayAsStreamer": [
+        "Miten käytän infolaatikoita streamaajana?",
+        "Paina <strong>Infolaatikko</strong>-valikkoa",
+        "Valitse infolaatikko (esim. <strong>Suhteellinen</strong>",
+        "Kopioi infolaatikkosivulla näkyvä verkko-osoite. Esimerkissämme seuraava:",
+        "Jos käytät kaksois-striimausta voit yksinkertaisesti muuttaa <strong>localhost</strong> tietokoneesi IP-osoitteeksi. Esimerkiksi jos epä-streamaavan tietokoneen IP-osoite on <strong>192.168.1.15</strong> sinun pitää avata infolaatikko streamaavalla tietokoneella seuraavalla verkko-osoitteella:",
+        "Jos käytät OBS:ää tai vastaavaa streamaus-ohjelmaa, voit yksinkertaisesti lisätä uuden selainlähteen ja liittää aiemmin kopioidun verkko-osoitteen siihen",
+        "Käynnistä peli (ja liity sessioon)",
+        "Infolaatikon pitäisi ilmestyä ruudullesi heti kun peli latautuu."
+      ],
+      "howToUseLayouts": [
+        "Miten käytän <strong>ulkoasuja</strong>?",
+        "Ulkoasut ovat mainio tapa organisoida infolaatikoitasi ja käyttää eri kombinaatioita infolaatikoista eri sessioissa. Ulkoasut antavat sinulle mahdollisuuden määrittää, että mitkä infolaatikot näkyvät missäkin sessiossa. Seuraavat askeleet ovat vain lyhyt esittely aiheesta. Ulkoasut ovat monimutkaisia ja sisältävät paljon ominaisuuksia, joten ehdotammekin että tutkin ominaisuuksia itseksesi ja/tai katsot opasvideon kuinka käyttää ulkoasuja.",
+        "linkki videoon",
+        "Paina <strong>Ulkoasut</strong>-valikkoa",
+        "Luo tai avaa ulkoasu listasta",
+        "Valitse millä näytöllä ulkoasun pitäisi näkyä",
+        "Määritä resoluutio tälle näytölle",
+        "Lisää tai siirrä haluamasi infolaatikko ulkoasun rakennustyökalussa.",
+        "Paina 'avaa ulkoasu' -painiketta avataksesi läpinäkyvä ulkoasuikkuna",
+        "Käynnistä peli (ja liity sessioon)",
+        "Ulkoasut ilmestyvät ruudulle kunhan peli on latautunut. Ulkoasut eivät ole liikuteltavissa, vaan ne ovat aina lukitussa tilassa."
+      ],
+      "howToUseOverlays": [
+        "Miten käytän infolaatikoita",
+        "Sinulla on kaksi tapaa käyttää infolaatikoita. Voit käyttää <strong>itsenäisiä</strong> infolaatikoita, tai käyttäen <strong>ulkoasut</strong>-ominaisuutta."
+      ],
+      "howToUseStandaloneOverlays": [
+        "Miten käytän <strong>itsenäisiä</strong> infolaatikoita?",
+        "Paina <strong>Infolaatikko</strong>-valikkoa",
+        "Valitse infolaatikko (esim. <strong>Suhteelliset sijoitukset</strong>)",
+        "Paina avaa infolaatikko -painiketta avataksesi läpinäkyvän ikkunan jossa infolaatikko suoritetaan",
+        "Avaa peli (ja liity sessioon)",
+        "Ulkoasut ilmestyvät ruudulle kunhan peli on latautunut. Voit klikata infolaatikkoa ja siirtää sitä hiirellä raahaamalla haluamaasi sijaintiin",
+        "Lukitse infolaatikon sijainti painamalla (lukitse / vapauta) painiketta."
+      ],
+      "title": "Miten käytän infolaatikoita?"
+    },
+    "HOW_TO_USE_VR_INTEGRATION": {
+      "credits": ["Täysi kunnia VR-versiosta:"],
+      "editMode": [
+        "Muokkaustila",
+        "Siirrä vasen - oikea - ylös - alas",
+        "Paina ja pidä hiiren vasenta nappia siirtääksesi laatikkoa vasemmalle, oikealla, ylös ja alas iRacingin näkökentässä. Samalla kun pidät hiiren vasenta nappia, paina keskinappia nollataksesi siirron ja syvyysmuokkaukset.",
+        "Paina keskinappia nollataksesi siirron ja syvyysmuokkaukset.",
+        "Siirrä lähemmäs - kauemmas",
+        "Samalla kun pidät vasenta nappia siirtotilassa, pidä pohjassa hiiren oikeaa nappia. Reunukset muuttuvat ORANSSIKSI ja voit muokata infolaatikon syvyysuuntaista säätöä iRacingin näkökentässä.",
+        "Sitten siirrä hiirtä ylös ja alas siirtääksesi infolaatikkoa edestakaisin.",
+        "Nollataksesi siirtotilassa pidä hiiren vasenta nappia pohjassa ja paina keskinappia. Kaikki siirrot ja syvyysmuutokset nollautuvat.",
+        "Pyöritys",
+        "Mene pyöritystilaan, paina hiiren keskimmäistä painiketta ja infolaatikon reunat muuttuvat PINKIKSI.",
+        "Liikuta hiirtä samalla kun painat keskinappia muuttaaksesi infolaatikon kiertoa ja kallistusta.",
+        "Voit nollata pyörityksesi klikkaamalla hiiren oikeaa painiketta samalla kun painat keskipainiketta."
+      ],
+      "howToUseIt": [
+        "Miten käytän",
+        "VR-moodin aktivointi",
+        "Ensiksi sinun pitää aktivoida VR-tila.",
+        "VR-tila on tällä hetkellä yleinen asetus. Se tarkoittaa sitä, että kun kytket sen päälle, se on aktivoituna myös muille infolaatikoille. Tarkoituksena on myöhemmin tehdä tästä muokattavampi.",
+        "Ensimmäinen käynnistys",
+        "Kun käytät tätä ensimmäistä kertaa infolaatikot ilmestyvät näkökentän keskelle.",
+        "Muutostila",
+        "Muokataksesi infolaatikoita tuplapaina TAB-painiketta.",
+        "Keltaiset reunukset tulevat näkyville infolaatikon ympärille kun siirryt muutostilaan.",
+        "Valitaksesi seuraava laatikko paina TAB-painiketta. Ohjelma poistuu muutostilasta kun painat TABia viimeisessä infolaatikossa."
+      ],
+      "howToUseOverlaysInVr": ["Miten käytän infolaatikoita VR-tilassa?", "Lyhyt selostus videolla:"],
+      "installation": [
+        "Asennus",
+        "Vain yksi vaatimus:",
+        "Varmista että seuraava ohjelmisto on asennettu koneellesi ennen VR-tilan käyttämistä:"
+      ],
+      "tips": [
+        "Vinkkejä",
+        "VR-tilan laatu",
+        "Saadaksesi parhaan laadun VR-tilassa määritä infolaatikon 'fonttikoko' asetuksista maksimiin."
+      ],
+      "title": "Miten käytän infolaatikoita VR-tilassa?"
+    },
+    "WHAT_KEYBOARD_SHORTCUTS_AVAILABLE": {
+      "contents": [
+        "Mitä näppäinoikoteitä ohjelmassa on?",
+        "Voit löytää ja muuttaa oikoteitä ja näppäinmäärityksiä asetukset-sivulla näppäinmääritysten kohdalta:",
+        "linkki"
+      ],
+      "title": "Mitä näppäinoikoteitä ohjelmassa on?"
+    }
+  }
+}

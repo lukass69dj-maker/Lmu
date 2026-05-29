@@ -1,0 +1,35 @@
+{
+  "calendar": {
+    "toolip": "{{date}} - {{raceCount}} гонки"
+  },
+  "gainedAndLostIratingGraph": {
+    "gainedLabel": "отыграно",
+    "lostLabel": "потеряно"
+  },
+  "goodAndBadStats": {
+    "bestCar": "Лучшая машина",
+    "bestQualy": "Лучшая квалификация",
+    "bestResult": "Лучшая гонка",
+    "bestTrack": "Лучшая трасса",
+    "leastIncidents": "inc наименьшее",
+    "mostIncidents": "inc наибольшее",
+    "mostPositionsGained": "Наиб. поз. отыграно",
+    "mostPositionsLost": "Наиб. поз. потеряно",
+    "worstCar": "Худшая машина",
+    "worstQualy": "Худшая квалификация",
+    "worstResult": "Худший результат",
+    "worstTrack": "Худшая трасса"
+  },
+  "iratingChartGraphTitle": "iRating",
+  "raceStats": {
+    "averageFinish": "ср. финиш",
+    "averageStart": "ср. старт",
+    "poles": "поулов",
+    "races": "гонок",
+    "top5": "топ-5",
+    "win": "побед",
+    "winPercent": "% побед",
+    "wins": "победы"
+  },
+  "weeklyIratingChangesGraphTitle": "еженедельное изменение iRating"
+}

@@ -1,0 +1,15 @@
+{
+  "gopromodule": {
+    "content": "Get extra features and customization with a pro membership. You’ll also be supporting the team to bring more great features to the app.",
+    "title": "support the app, go pro!"
+  },
+  "rlroadmap": {
+    "title": "racelab roadmap",
+    "description": "Submit your feedback and feature ideas! Get involved over on our development Roadmap."
+  },
+  "giftmembership": {
+    "title": "Give the gift of racelab membership",
+    "description": "Gift 3 month, 6 months or 1 year to any of your friends with our new gifting feature",
+    "giftButtonLabel": "gift membership"
+  }
+}
